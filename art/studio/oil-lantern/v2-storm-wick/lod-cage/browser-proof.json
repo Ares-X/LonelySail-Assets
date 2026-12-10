@@ -1,0 +1,915 @@
+{
+  "fixture": "real standalone GLTFLoader/WebGL2/software, no gameplay/FPS claim",
+  "sha": [
+    "828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08",
+    "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e"
+  ],
+  "browser": "158.0.8127.0",
+  "maxCollarRadiusDeltaM": 0,
+  "deviceLightBudget": 0,
+  "imports": [
+    {
+      "bounds": [
+        [
+          -0.247314453125,
+          -0.48919677734375,
+          -0.26934814453125
+        ],
+        [
+          0.2476348876953125,
+          0.490386962890625,
+          0.270111083984375
+        ]
+      ],
+      "triangles": 12512,
+      "sub": {
+        "LanternHousing": [
+          10746,
+          "LanternHousing_AgedBronze",
+          [
+            0,
+            0,
+            0
+          ],
+          1,
+          "SeaOilLantern"
+        ],
+        "LanternGlass": [
+          570,
+          "LanternGlass_SmokyClear",
+          [
+            0,
+            0,
+            0
+          ],
+          0.37,
+          "SeaOilLantern"
+        ],
+        "LanternWick": [
+          752,
+          "LanternWick_CharredCotton",
+          [
+            0,
+            0,
+            0
+          ],
+          1,
+          "WickAnchor"
+        ],
+        "LanternFlame": [
+          444,
+          "LanternFlame_Off",
+          [
+            0,
+            0,
+            0
+          ],
+          0,
+          "WickAnchor"
+        ]
+      },
+      "points": []
+    },
+    {
+      "bounds": [
+        [
+          -0.247314453125,
+          -0.48919677734375,
+          -0.26934814453125
+        ],
+        [
+          0.2476348876953125,
+          0.490386962890625,
+          0.270111083984375
+        ]
+      ],
+      "triangles": 3712,
+      "sub": {
+        "LanternHousing": [
+          3105,
+          "LanternHousing_AgedBronze",
+          [
+            0,
+            0,
+            0
+          ],
+          1,
+          "SeaOilLantern"
+        ],
+        "LanternGlass": [
+          153,
+          "LanternGlass_SmokyClear",
+          [
+            0,
+            0,
+            0
+          ],
+          0.37,
+          "SeaOilLantern"
+        ],
+        "LanternWick": [
+          314,
+          "LanternWick_CharredCotton",
+          [
+            0,
+            0,
+            0
+          ],
+          1,
+          "WickAnchor"
+        ],
+        "LanternFlame": [
+          140,
+          "LanternFlame_Off",
+          [
+            0,
+            0,
+            0
+          ],
+          0,
+          "WickAnchor"
+        ]
+      },
+      "points": []
+    }
+  ],
+  "state": {
+    "original": [
+      {
+        "power": 0,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": false,
+        "flameOpacity": 0,
+        "flameEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassOpacity": 0.37,
+        "glassEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassIntensity": 0,
+        "lights": 0,
+        "pointIntensity": 0
+      },
+      {
+        "power": 0,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": false,
+        "flameOpacity": 0,
+        "flameEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassOpacity": 0.37,
+        "glassEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassIntensity": 0,
+        "lights": 0,
+        "pointIntensity": 0
+      }
+    ],
+    "lodOnlyLit": [
+      {
+        "power": 0,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": false,
+        "flameOpacity": 0,
+        "flameEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassOpacity": 0.37,
+        "glassEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassIntensity": 0,
+        "lights": 0,
+        "pointIntensity": 0
+      },
+      {
+        "power": 1,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": true,
+        "flameOpacity": 0.8242065990590611,
+        "flameEmissive": [
+          1,
+          0.4969329950515914,
+          0.1878207722902346
+        ],
+        "glassOpacity": 0.445,
+        "glassEmissive": [
+          0.7835377915215659,
+          0.2788942634659966,
+          0.03954623527052923
+        ],
+        "glassIntensity": 0.15782679556450108,
+        "lights": 0,
+        "pointIntensity": 0
+      }
+    ],
+    "reset": [
+      {
+        "power": 0,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": false,
+        "flameOpacity": 0,
+        "flameEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassOpacity": 0.37,
+        "glassEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassIntensity": 0,
+        "lights": 0,
+        "pointIntensity": 0
+      },
+      {
+        "power": 0,
+        "anchor": [
+          0,
+          -0.092,
+          0
+        ],
+        "flameVisible": false,
+        "flameOpacity": 0,
+        "flameEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassOpacity": 0.37,
+        "glassEmissive": [
+          0,
+          0,
+          0
+        ],
+        "glassIntensity": 0,
+        "lights": 0,
+        "pointIntensity": 0
+      }
+    ]
+  },
+  "shots": {
+    "day-near": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          false,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "day-near--full.png",
+        "sha": "505e46a5e61c4b36b0eb92cf0f6362b48979101a983c3ab2cb1093dee04a752f"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          false,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "day-near--lod.png",
+        "sha": "15dbbdb66681deaf1e1ec0688223f7cf2ec4cb6dfa300164df52ef43a9ffe19d"
+      }
+    ],
+    "day-far": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          true,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "day-far--full.png",
+        "sha": "43214dbb518bdd5c6ae5d6aeaa91ee5e719f0e43d091e533ab23cee5fdd4618a"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          true,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "day-far--lod.png",
+        "sha": "63be94b4cc0526056ea0caa7ee0552bd8b4a525f0d7cc74901975edbe240123e"
+      }
+    ],
+    "day-rear-far": [
+      {
+        "baseline": 0,
+        "dim": [
+          2.91,
+          true,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "day-rear-far--full.png",
+        "sha": "2ac914223449e756e875df0f457fcd3e15c9e7cad0089244e7694c2ae41fe211"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          2.91,
+          true,
+          false,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "day-rear-far--lod.png",
+        "sha": "64bb3f00780e2edd0d0e61a398e86d25c0419d56af2cffb325f0052d6d4c7f7b"
+      }
+    ],
+    "night-near-off": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          false,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "night-near-off--full.png",
+        "sha": "d3766a1164ceaeb3e0f7dbb61e2efbf82788e26f43b059e29fd7905f0881dff0"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          false,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "night-near-off--lod.png",
+        "sha": "b260d9d1980d51d879ec2d0e4205135f0f5957e3458697615043335836e9557f"
+      }
+    ],
+    "night-near-on": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          false,
+          true,
+          1
+        ],
+        "state": {
+          "power": 1,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": true,
+          "flameOpacity": 0.8242065990590611,
+          "flameEmissive": [
+            1,
+            0.4969329950515914,
+            0.1878207722902346
+          ],
+          "glassOpacity": 0.445,
+          "glassEmissive": [
+            0.7835377915215659,
+            0.2788942634659966,
+            0.03954623527052923
+          ],
+          "glassIntensity": 0.15782679556450108,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12956,
+        "draws": 5,
+        "error": 0,
+        "file": "night-near-on--full.png",
+        "sha": "ab54b51598e1bf3d34c80cd31c018a4e85852a0873383e8f876d1716966f2fc4"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          false,
+          true,
+          1
+        ],
+        "state": {
+          "power": 1,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": true,
+          "flameOpacity": 0.8242065990590611,
+          "flameEmissive": [
+            1,
+            0.4969329950515914,
+            0.1878207722902346
+          ],
+          "glassOpacity": 0.445,
+          "glassEmissive": [
+            0.7835377915215659,
+            0.2788942634659966,
+            0.03954623527052923
+          ],
+          "glassIntensity": 0.15782679556450108,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3852,
+        "draws": 5,
+        "error": 0,
+        "file": "night-near-on--lod.png",
+        "sha": "a79784b590e7c8a0528cb83cd01f16ec0daf054d9f00e8f995e65abf70598756"
+      }
+    ],
+    "night-far-off": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          true,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "night-far-off--full.png",
+        "sha": "96fddad7c2270fd0fb306275479bb423774f96fd17ef59415ebc44b6287fa932"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          true,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "night-far-off--lod.png",
+        "sha": "46bc1ad43fb9ef3ea0e657b1107c3a75a6ea0e8061a65ddf7576955157a1a188"
+      }
+    ],
+    "night-far-on": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          true,
+          true,
+          1
+        ],
+        "state": {
+          "power": 1,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": true,
+          "flameOpacity": 0.8242065990590611,
+          "flameEmissive": [
+            1,
+            0.4969329950515914,
+            0.1878207722902346
+          ],
+          "glassOpacity": 0.445,
+          "glassEmissive": [
+            0.7835377915215659,
+            0.2788942634659966,
+            0.03954623527052923
+          ],
+          "glassIntensity": 0.15782679556450108,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12956,
+        "draws": 5,
+        "error": 0,
+        "file": "night-far-on--full.png",
+        "sha": "7b251cec81b61bf36af7598ddfe10dfc7c652d5afcd5d88487c4eb1105823ef4"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          true,
+          true,
+          1
+        ],
+        "state": {
+          "power": 1,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": true,
+          "flameOpacity": 0.8242065990590611,
+          "flameEmissive": [
+            1,
+            0.4969329950515914,
+            0.1878207722902346
+          ],
+          "glassOpacity": 0.445,
+          "glassEmissive": [
+            0.7835377915215659,
+            0.2788942634659966,
+            0.03954623527052923
+          ],
+          "glassIntensity": 0.15782679556450108,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3852,
+        "draws": 5,
+        "error": 0,
+        "file": "night-far-on--lod.png",
+        "sha": "31c36b94cdd64b1f0f9652c4a8b2679a4aa9e94ba0cf64c0d13f71e0730f2405"
+      }
+    ],
+    "night-far-reset": [
+      {
+        "baseline": 0,
+        "dim": [
+          0.67,
+          true,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 12068,
+        "draws": 3,
+        "error": 0,
+        "file": "night-far-reset--full.png",
+        "sha": "96fddad7c2270fd0fb306275479bb423774f96fd17ef59415ebc44b6287fa932"
+      },
+      {
+        "baseline": 1,
+        "dim": [
+          0.67,
+          true,
+          true,
+          0
+        ],
+        "state": {
+          "power": 0,
+          "anchor": [
+            0,
+            -0.092,
+            0
+          ],
+          "flameVisible": false,
+          "flameOpacity": 0,
+          "flameEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassOpacity": 0.37,
+          "glassEmissive": [
+            0,
+            0,
+            0
+          ],
+          "glassIntensity": 0,
+          "lights": 0,
+          "pointIntensity": 0
+        },
+        "triangles": 3572,
+        "draws": 3,
+        "error": 0,
+        "file": "night-far-reset--lod.png",
+        "sha": "46bc1ad43fb9ef3ea0e657b1107c3a75a6ea0e8061a65ddf7576955157a1a188"
+      }
+    ]
+  },
+  "errors": []
+}

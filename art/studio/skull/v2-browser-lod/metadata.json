@@ -1,0 +1,131 @@
+{
+  "version": "v2-browser-lod",
+  "source": {
+    "path": "art/studio/skull/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "b54aafd9915c72cfb4aeafabaddecb1b5a58ffff61f32d7a7c6cbe5ce4bd100e",
+    "triangles": 1001262,
+    "bytes": 7599088
+  },
+  "triangles": 70000,
+  "vertices": 47099,
+  "faces": 70000,
+  "bytes": 3979848,
+  "sha256": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "metal"
+  ],
+  "images": [
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Color",
+      "width": 2048,
+      "height": 2048,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "Y-up, +X face forward, metres, static decoder-free standard GLB",
+  "size_m": {
+    "width": 1.0,
+    "height": 0.76,
+    "depth": 0.656,
+    "space": "glTF Y-up; unchanged source origin"
+  },
+  "material": "original textures; resized and recompressed only",
+  "lods": {
+    "model.glb": {
+      "sha256": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
+      "triangles": 70000,
+      "vertices": 47099,
+      "bytes": 3979848,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "images": [
+        {
+          "name": "Normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 2048,
+          "height": 2048,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        }
+      ],
+      "boundsMin": [
+        -0.49957603216171265,
+        -0.37973305583000183,
+        -0.3280175030231476
+      ],
+      "boundsMax": [
+        0.49937039613723755,
+        0.379908949136734,
+        0.3280870020389557
+      ]
+    },
+    "lod-2.glb": {
+      "sha256": "5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b",
+      "triangles": 48000,
+      "vertices": 33923,
+      "bytes": 2382888,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "images": [
+        {
+          "name": "Normal",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        }
+      ],
+      "boundsMin": [
+        -0.4997650980949402,
+        -0.3836665153503418,
+        -0.3281361162662506
+      ],
+      "boundsMax": [
+        0.5006692409515381,
+        0.38014844059944153,
+        0.3295789957046509
+      ]
+    }
+  }
+}

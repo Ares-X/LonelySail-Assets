@@ -1,0 +1,74 @@
+{
+  "p0-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 10801
+  },
+  "p0-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "p0-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 9517
+  },
+  "p1-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 5725
+  },
+  "p1-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "p1-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 5459
+  },
+  "face-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 1448
+  },
+  "face-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "face-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 4702
+  },
+  "star-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 3497
+  },
+  "star-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "star-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 1013
+  },
+  "p2-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 4702
+  },
+  "p2-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "p2-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 12632
+  },
+  "p3-star": {
+    "exactPng": false,
+    "pixelChangedGT8": 2881
+  },
+  "p3-rest": {
+    "exactPng": true,
+    "pixelChangedGT8": 0
+  },
+  "p3-port": {
+    "exactPng": false,
+    "pixelChangedGT8": 26663
+  }
+}

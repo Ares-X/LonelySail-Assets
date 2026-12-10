@@ -1,0 +1,12 @@
+{
+  "port_saddle": {
+    "samples": 99,
+    "minGapMillimetres": 0.5446597933769226,
+    "maxGapMillimetres": 4.106421023607254
+  },
+  "aft_saddle": {
+    "samples": 99,
+    "minGapMillimetres": 0.5385391414165497,
+    "maxGapMillimetres": 2.625100314617157
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "sourceSHA": "073c8e7ddb820ad725e17ff75806b3444ce971926cfd2112962eb0fbad458117",
+  "uvTexelsBeforeGutter": 1046899,
+  "detail": {
+    "triangles": 76000,
+    "vertices": 51559,
+    "bytes": 3437868,
+    "bounds": [
+      [
+        -0.4898737668991089,
+        -0.24164265394210815,
+        -0.39482465386390686
+      ],
+      [
+        0.49034231901168823,
+        0.24234126508235931,
+        0.39468032121658325
+      ]
+    ],
+    "sha256": "38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8",
+    "seat": [
+      0.0,
+      -0.2072601318359375,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0,
+    "strictContourCropWeathering": {
+      "requestedPlanes": [
+        {
+          "axis": 0,
+          "plane": -0.4899292,
+          "selectedNativePlaneFaces": 176,
+          "movedPositions": 202,
+          "maxInset": 0.01758081465959549,
+          "usedFaceNormal": true
+        },
+        {
+          "axis": 2,
+          "plane": -0.39489746,
+          "selectedNativePlaneFaces": 115,
+          "movedPositions": 148,
+          "maxInset": 0.017642632126808167,
+          "usedFaceNormal": true
+        },
+        {
+          "axis": 2,
+          "plane": 0.39477539,
+          "selectedNativePlaneFaces": 167,
+          "movedPositions": 193,
+          "maxInset": 0.018227839842438698,
+          "usedFaceNormal": true
+        }
+      ],
+      "protectedWindingVetoes": 361,
+      "actuallyDisplaced": 184
+    }
+  },
+  "distance": {
+    "triangles": 18000,
+    "vertices": 15767,
+    "bytes": 910576,
+    "bounds": [
+      [
+        -0.48986414074897766,
+        -0.24162141978740692,
+        -0.39482581615448
+      ],
+      [
+        0.4906603693962097,
+        0.2419404834508896,
+        0.3944544494152069
+      ]
+    ],
+    "sha256": "746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9",
+    "seat": [
+      0.0,
+      -0.2072601318359375,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0,
+    "strictContourCropWeathering": {
+      "requestedPlanes": [
+        {
+          "axis": 0,
+          "plane": -0.4899292,
+          "selectedNativePlaneFaces": 51,
+          "movedPositions": 93,
+          "maxInset": 0.014398817904293537,
+          "usedFaceNormal": true
+        },
+        {
+          "axis": 2,
+          "plane": -0.39489746,
+          "selectedNativePlaneFaces": 43,
+          "movedPositions": 73,
+          "maxInset": 0.017551222816109657,
+          "usedFaceNormal": true
+        },
+        {
+          "axis": 2,
+          "plane": 0.39477539,
+          "selectedNativePlaneFaces": 54,
+          "movedPositions": 92,
+          "maxInset": 0.014969409443438053,
+          "usedFaceNormal": true
+        }
+      ],
+      "protectedWindingVetoes": 118,
+      "actuallyDisplaced": 141
+    }
+  }
+}

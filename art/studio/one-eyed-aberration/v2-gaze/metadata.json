@@ -1,0 +1,142 @@
+{
+  "version": "v2-gaze",
+  "source": {
+    "path": "art/studio/one-eyed-aberration/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "1f0e8dd1d5fef9252d7d69d04f47d8203bdc35c52ac08bae1c52af4c66065bbe",
+    "triangles": 11986,
+    "vertices": 7832,
+    "bytes": 1891096
+  },
+  "triangles": 11986,
+  "vertices": 7832,
+  "faces": 11986,
+  "bytes": 947880,
+  "sha256": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
+  "textured": true,
+  "maps": [
+    "base",
+    "metal",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Color",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 1,
+  "gltf": "Y-up, +Z forward, metres, decoder-free and self-contained",
+  "size_m": {
+    "width": 0.708,
+    "height": 0.911,
+    "depth": 1.0,
+    "space": "glTF Y-up"
+  },
+  "motion": {
+    "clip": "Survey",
+    "loopSeconds": 9,
+    "morphTargets": [
+      "CorneaYaw",
+      "CorneaPitch"
+    ],
+    "movedVerticesPerLOD": 53,
+    "kind": "original fused corneal patch; no separate eye, no eyelid/blink",
+    "identicalProtectedNearFarCap": true
+  },
+  "lods": {
+    "model.glb": {
+      "sha256": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
+      "triangles": 11986,
+      "vertices": 7832,
+      "materialCount": 1,
+      "materialPrimitives": 1,
+      "bytes": 947880,
+      "minXYZ": [
+        -0.353851318359375,
+        -0.456756591796875,
+        -0.499298095703125
+      ],
+      "maxXYZ": [
+        0.35430908203125,
+        0.454193115234375,
+        0.5003662109375
+      ],
+      "images": [
+        {
+          "name": "Color",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "Normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        }
+      ]
+    },
+    "lod-2.glb": {
+      "sha256": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
+      "triangles": 4800,
+      "vertices": 3697,
+      "materialCount": 1,
+      "materialPrimitives": 1,
+      "bytes": 359220,
+      "minXYZ": [
+        -0.3549887537956238,
+        -0.4544677734375,
+        -0.4996919631958008
+      ],
+      "maxXYZ": [
+        0.35418701171875,
+        0.4548022150993347,
+        0.5003662109375
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        }
+      ]
+    }
+  }
+}

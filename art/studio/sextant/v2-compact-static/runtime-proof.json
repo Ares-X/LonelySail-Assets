@@ -1,0 +1,295 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "sha": {
+    "original": "d884664fca06516c16621aa20d56f9c80a059aa66e892ffee65c8e00035b72a0",
+    "model": "83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77",
+    "small": "c9f27acf5ca81c79b1358834546a6f4f0b2b241335c4779173d6a07a357ba01e"
+  },
+  "models": {
+    "original": {
+      "tris": 23156,
+      "box": [
+        [
+          -0.49905744194984436,
+          -0.3001374900341034,
+          -0.3975810706615448
+        ],
+        [
+          0.4997483193874359,
+          0.30041202902793884,
+          0.3987378478050232
+        ]
+      ],
+      "mapSizes": [
+        [
+          4096,
+          4096
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "mapsThenDispose": [
+        0,
+        1
+      ]
+    },
+    "opt": {
+      "tris": 23156,
+      "box": [
+        [
+          -0.49905744194984436,
+          -0.3001374900341034,
+          -0.3975810706615448
+        ],
+        [
+          0.4997483193874359,
+          0.30041202902793884,
+          0.3987378478050232
+        ]
+      ],
+      "mapSizes": [
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "mapsThenDispose": [
+        0,
+        1
+      ]
+    },
+    "lite": {
+      "tris": 23156,
+      "box": [
+        [
+          -0.49905744194984436,
+          -0.3001374900341034,
+          -0.3975810706615448
+        ],
+        [
+          0.4997483193874359,
+          0.30041202902793884,
+          0.3987378478050232
+        ]
+      ],
+      "mapSizes": [
+        [
+          1024,
+          1024
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "mapsThenDispose": [
+        0,
+        1
+      ]
+    }
+  },
+  "modes": {
+    "hero": {
+      "render": {
+        "original": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "opt": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "lite": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        }
+      },
+      "opt": {
+        "pixels": 52302,
+        "mae": 0.42742788676022586,
+        "p95": 1,
+        "max": 14,
+        "channelFractionOver4": 0.0001465845793022574,
+        "channelFractionOver12": 0.000006373242578359018
+      },
+      "lite": {
+        "pixels": 52302,
+        "mae": 0.9553936751940653,
+        "p95": 3,
+        "max": 57,
+        "channelFractionOver4": 0.022784342217633487,
+        "channelFractionOver12": 0.0012300358176232905
+      }
+    },
+    "face": {
+      "render": {
+        "original": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "opt": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "lite": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        }
+      },
+      "opt": {
+        "pixels": 125280,
+        "mae": 0.6343204555129842,
+        "p95": 2,
+        "max": 23,
+        "channelFractionOver4": 0.002288207747977863,
+        "channelFractionOver12": 0.00005587484035759898
+      },
+      "lite": {
+        "pixels": 125280,
+        "mae": 1.342134951042997,
+        "p95": 4,
+        "max": 33,
+        "channelFractionOver4": 0.04682311621966794,
+        "channelFractionOver12": 0.001207960834397616
+      }
+    },
+    "engraving": {
+      "render": {
+        "original": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "opt": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "lite": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        }
+      },
+      "opt": {
+        "pixels": 341295,
+        "mae": 1.0210941658487036,
+        "p95": 3,
+        "max": 63,
+        "channelFractionOver4": 0.02549114402496374,
+        "channelFractionOver12": 0.0005625631784819585
+      },
+      "lite": {
+        "pixels": 341295,
+        "mae": 1.936060202073475,
+        "p95": 7,
+        "max": 92,
+        "channelFractionOver4": 0.10532335174360402,
+        "channelFractionOver12": 0.0090625412033578
+      }
+    },
+    "back": {
+      "render": {
+        "original": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "opt": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "lite": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        }
+      },
+      "opt": {
+        "pixels": 69619,
+        "mae": 0.34559531162470014,
+        "p95": 1,
+        "max": 14,
+        "channelFractionOver4": 0.001043776363732123,
+        "channelFractionOver12": 0.000014363894913744812
+      },
+      "lite": {
+        "pixels": 69619,
+        "mae": 0.8854958177125977,
+        "p95": 3,
+        "max": 43,
+        "channelFractionOver4": 0.03477977755114744,
+        "channelFractionOver12": 0.006344053586903958
+      }
+    },
+    "dusk": {
+      "render": {
+        "original": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "opt": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        },
+        "lite": {
+          "gl": 0,
+          "calls": 1,
+          "tris": 23156
+        }
+      },
+      "opt": {
+        "pixels": 104929,
+        "mae": 0.4809696715556869,
+        "p95": 1,
+        "max": 34,
+        "channelFractionOver4": 0.0005559314711217426,
+        "channelFractionOver12": 0.00002541401010842252
+      },
+      "lite": {
+        "pixels": 104929,
+        "mae": 1.0884216946697292,
+        "p95": 3,
+        "max": 30,
+        "channelFractionOver4": 0.02568721071708806,
+        "channelFractionOver12": 0.0009720858866471614
+      }
+    }
+  },
+  "requests": [
+    "/",
+    "/review.js",
+    "/model.glb",
+    "/original.glb",
+    "/small.glb",
+    "/model.glb"
+  ],
+  "errors": []
+}

@@ -1,0 +1,3 @@
+Independent cold rebuild: exact packaged position, textures and GLB bytes match both exports.
+fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac  model.glb
+b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00  lod-2.glb

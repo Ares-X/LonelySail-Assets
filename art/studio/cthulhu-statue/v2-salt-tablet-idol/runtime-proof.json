@@ -1,0 +1,400 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "hash": {
+    "original": "ac436b49352344e2b8a3dfbc6ab364927cf25a1c1bec394b282b496050ed3bce",
+    "detail": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43"
+  },
+  "load": {
+    "model": {
+      "original": {
+        "tris": 1465596,
+        "bounds": [
+          [
+            -0.369873047,
+            -0.5,
+            -0.290390015
+          ],
+          [
+            0.369873047,
+            0.5,
+            0.290390015
+          ]
+        ],
+        "seat": null,
+        "textures": [
+          4096,
+          0,
+          0
+        ]
+      },
+      "detail": {
+        "tris": 98000,
+        "bounds": [
+          [
+            -0.36994874477386475,
+            -0.4999718964099884,
+            -0.2903071343898773
+          ],
+          [
+            0.36986780166625977,
+            0.49995434284210205,
+            0.29035255312919617
+          ]
+        ],
+        "seat": [
+          0,
+          -0.4998,
+          0
+        ],
+        "textures": [
+          2560,
+          1706,
+          640
+        ]
+      }
+    },
+    "independentDisposal": [
+      0,
+      1
+    ],
+    "packedColor": [
+      0.8196078431372549,
+      1
+    ],
+    "decoderUsedForCandidate": false
+  },
+  "scenes": {
+    "neutral": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 232290,
+        "union": 232401,
+        "sourcePixels": 232352,
+        "candidatePixels": 232339,
+        "iou": 0.9995223772703216
+      }
+    },
+    "close": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 447493,
+        "union": 447698,
+        "sourcePixels": 447574,
+        "candidatePixels": 447617,
+        "iou": 0.9995421020420016
+      }
+    },
+    "reverse": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 273667,
+        "union": 273798,
+        "sourcePixels": 273730,
+        "candidatePixels": 273735,
+        "iou": 0.9995215450806799
+      }
+    },
+    "top": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 311333,
+        "union": 311495,
+        "sourcePixels": 311415,
+        "candidatePixels": 311413,
+        "iou": 0.9994799274466685
+      }
+    },
+    "fog": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1478281,
+          "calls": 6
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 110685,
+          "calls": 6
+        }
+      },
+      "sourceVsDetail": {
+        "both": 157411,
+        "union": 157493,
+        "sourcePixels": 157452,
+        "candidatePixels": 157452,
+        "iou": 0.9994793419390068
+      }
+    },
+    "entry": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 282915,
+        "union": 283028,
+        "sourcePixels": 282978,
+        "candidatePixels": 282965,
+        "iou": 0.9996007462159221
+      }
+    },
+    "detail": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 1465596,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 98000,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 564952,
+        "union": 565126,
+        "sourcePixels": 565038,
+        "candidatePixels": 565040,
+        "iou": 0.999692104061749
+      }
+    }
+  },
+  "errors": [],
+  "requests": [
+    "/",
+    "/review.js",
+    "/original.glb",
+    "/model.glb",
+    "/model.glb"
+  ],
+  "seating": [
+    {
+      "x": -0.14,
+      "z": -0.13,
+      "nativeUnder": -0.4999023758385574,
+      "underFixture": -0.4947007953747099,
+      "embeddedBy": 0.005201580463847499
+    },
+    {
+      "x": -0.14,
+      "z": -0.065,
+      "nativeUnder": -0.49991716999407415,
+      "underFixture": -0.49300865309239394,
+      "embeddedBy": 0.006908516901680206
+    },
+    {
+      "x": -0.14,
+      "z": 0,
+      "nativeUnder": -0.4999041417872117,
+      "underFixture": -0.49260060545041284,
+      "embeddedBy": 0.007303536336798866
+    },
+    {
+      "x": -0.14,
+      "z": 0.065,
+      "nativeUnder": -0.4998892124941129,
+      "underFixture": -0.49137280030704367,
+      "embeddedBy": 0.008516412187069222
+    },
+    {
+      "x": -0.14,
+      "z": 0.13,
+      "nativeUnder": -0.49986332593925736,
+      "underFixture": -0.49599796740362057,
+      "embeddedBy": 0.003865358535636798
+    },
+    {
+      "x": -0.07,
+      "z": -0.13,
+      "nativeUnder": -0.4999081570711939,
+      "underFixture": -0.4911988509021088,
+      "embeddedBy": 0.008709306169085107
+    },
+    {
+      "x": -0.07,
+      "z": -0.065,
+      "nativeUnder": -0.4999040729368713,
+      "underFixture": -0.4932846417927777,
+      "embeddedBy": 0.006619431144093579
+    },
+    {
+      "x": -0.07,
+      "z": 0,
+      "nativeUnder": -0.49992455631493604,
+      "underFixture": -0.4950031134269809,
+      "embeddedBy": 0.004921442887955152
+    },
+    {
+      "x": -0.07,
+      "z": 0.065,
+      "nativeUnder": -0.4998982999759379,
+      "underFixture": -0.4909623009754713,
+      "embeddedBy": 0.008935999000466599
+    },
+    {
+      "x": -0.07,
+      "z": 0.13,
+      "nativeUnder": -0.49985028632302886,
+      "underFixture": -0.4932698562177247,
+      "embeddedBy": 0.00658043010530418
+    },
+    {
+      "x": 0,
+      "z": -0.13,
+      "nativeUnder": -0.4998984690151657,
+      "underFixture": -0.49263342752769224,
+      "embeddedBy": 0.007265041487473478
+    },
+    {
+      "x": 0,
+      "z": -0.065,
+      "nativeUnder": -0.49994639698658017,
+      "underFixture": -0.49305953115088197,
+      "embeddedBy": 0.006886865835698197
+    },
+    {
+      "x": 0,
+      "z": 0,
+      "nativeUnder": -0.49990549197268275,
+      "underFixture": -0.4911413788795471,
+      "embeddedBy": 0.008764113093135628
+    },
+    {
+      "x": 0,
+      "z": 0.065,
+      "nativeUnder": -0.4999385044686222,
+      "underFixture": -0.4963844962787613,
+      "embeddedBy": 0.003554008189860902
+    },
+    {
+      "x": 0,
+      "z": 0.13,
+      "nativeUnder": -0.49994000092341007,
+      "underFixture": -0.48976356060908544,
+      "embeddedBy": 0.01017644031432463
+    },
+    {
+      "x": 0.07,
+      "z": -0.13,
+      "nativeUnder": -0.49988283604504086,
+      "underFixture": -0.49233807802463103,
+      "embeddedBy": 0.007544758020409825
+    },
+    {
+      "x": 0.07,
+      "z": -0.065,
+      "nativeUnder": -0.49984076483119577,
+      "underFixture": -0.49515907941975357,
+      "embeddedBy": 0.004681685411442205
+    },
+    {
+      "x": 0.07,
+      "z": 0,
+      "nativeUnder": -0.4998316587889232,
+      "underFixture": -0.49089237177225936,
+      "embeddedBy": 0.008939287016663855
+    },
+    {
+      "x": 0.07,
+      "z": 0.065,
+      "nativeUnder": -0.4998709736485311,
+      "underFixture": -0.492789784425245,
+      "embeddedBy": 0.0070811892232860996
+    },
+    {
+      "x": 0.07,
+      "z": 0.13,
+      "nativeUnder": -0.49989227698154415,
+      "underFixture": -0.4949325343962143,
+      "embeddedBy": 0.004959742585329829
+    },
+    {
+      "x": 0.14,
+      "z": -0.13,
+      "nativeUnder": -0.4998047023245018,
+      "underFixture": -0.4936606877822518,
+      "embeddedBy": 0.006144014542249998
+    },
+    {
+      "x": 0.14,
+      "z": -0.065,
+      "nativeUnder": -0.49986936130801746,
+      "underFixture": -0.4909627404521165,
+      "embeddedBy": 0.008906620855900937
+    },
+    {
+      "x": 0.14,
+      "z": 0,
+      "nativeUnder": -0.49979329675078493,
+      "underFixture": -0.49715335844873243,
+      "embeddedBy": 0.0026399383020525025
+    },
+    {
+      "x": 0.14,
+      "z": 0.065,
+      "nativeUnder": -0.49983982371961366,
+      "underFixture": -0.4896968747111512,
+      "embeddedBy": 0.010142949008462465
+    },
+    {
+      "x": 0.14,
+      "z": 0.13,
+      "nativeUnder": -0.4998230107169337,
+      "underFixture": -0.49457178138731495,
+      "embeddedBy": 0.005251229329618745
+    }
+  ]
+}

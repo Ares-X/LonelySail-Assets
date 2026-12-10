@@ -1,0 +1,23 @@
+05:23:39 | INFO: Data are loaded, start creating Blender stuff
+05:23:39 | INFO: Blender create Mesh node ancient-altar
+05:23:41 | INFO: glTF import finished in 2.55s
+welded identical source seam positions: 510353 -> 482675
+factored crop vertices and offset: 122883 0.1197508349855881 [33235, 25925, 31784, 31944]
+normalized exported mesh data detail False
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+05:24:10 | INFO: Starting glTF 2.0 export
+05:24:10 | INFO: Extracting primitive: CoastShrine_detail
+05:24:11 | INFO: Primitives created: 1
+05:24:11 | INFO: Finished glTF 2.0 export in 0.08963465690612793 s
+
+detail 26078 52000
+normalized exported mesh data distance False
+05:24:27 | INFO: Starting glTF 2.0 export
+05:24:27 | INFO: Extracting primitive: CoastShrine_distance
+05:24:27 | INFO: Primitives created: 1
+05:24:27 | INFO: Finished glTF 2.0 export in 0.020489215850830078 s
+
+distance 4981 10000
+Blender 4.3.2
+
+Blender quit

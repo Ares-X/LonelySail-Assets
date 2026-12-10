@@ -1,0 +1,44 @@
+{
+  "source": {
+    "tris": 9887,
+    "rawVertices": 8896,
+    "positionWelded": 4850,
+    "distinctTopologyComponents": 8,
+    "boundaryEdges": 3,
+    "nonmanifoldEdges": 0,
+    "largestWeldedVertexComponents": [
+      4808,
+      10,
+      9,
+      8,
+      4,
+      4,
+      4,
+      3
+    ],
+    "dimensions": [
+      [
+        -0.342193603515625,
+        -0.50146484375,
+        -0.490875244140625
+      ],
+      [
+        0.34051513671875,
+        0.500244140625,
+        0.491729736328125
+      ]
+    ]
+  },
+  "orthogonalFullDepth": {
+    "0": {
+      "samples": 20445,
+      "emptyWholeAxis": 8613,
+      "singleDepth": 208
+    },
+    "2": {
+      "samples": 20445,
+      "emptyWholeAxis": 4387,
+      "singleDepth": 69
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "stats": {
+    "tris": 8354,
+    "decoderProvided": false,
+    "preparedAndHttpPath": true,
+    "maps": [
+      1024,
+      1024,
+      1024
+    ],
+    "walkDatumAndSockets": true,
+    "packedColorRange": [
+      0.01568627450980392,
+      0.27450980392156865
+    ],
+    "textureDisposals": 1
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/new-pier.glb",
+    "/new-pier.glb"
+  ],
+  "pageErrors": []
+}

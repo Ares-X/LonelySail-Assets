@@ -1,0 +1,109 @@
+{
+  "sourceSHA": "5f676f2d1e3793c79d9727dd63d6a138aa6cedcc9d4be964f71b9f685d9c02ff",
+  "uvTexelsBeforeGutter": 741746,
+  "farNormalTransfer": {
+    "matchedFarNormals": 5673,
+    "farVertices": 5899,
+    "sourceAndUvNearest": true
+  },
+  "independentlyOwnedRoofPlaneNormals": [
+    {
+      "name": "nave roof",
+      "side": -1,
+      "protectedFarFaces": 35,
+      "sourceReferenceFaces": 75,
+      "nativeWeightedNormal": [
+        0.002098014811053872,
+        0.5726437568664551,
+        -0.8198016285896301
+      ]
+    },
+    {
+      "name": "nave roof",
+      "side": 1,
+      "protectedFarFaces": 11,
+      "sourceReferenceFaces": 72,
+      "nativeWeightedNormal": [
+        0.001046935678459704,
+        0.5730963945388794,
+        0.8194872736930847
+      ]
+    },
+    {
+      "name": "lower lean-to",
+      "side": -1,
+      "protectedFarFaces": 29,
+      "sourceReferenceFaces": 66,
+      "nativeWeightedNormal": [
+        0.0015184717485681176,
+        0.8005171418190002,
+        -0.5993078947067261
+      ]
+    },
+    {
+      "name": "lower lean-to",
+      "side": 1,
+      "protectedFarFaces": 26,
+      "sourceReferenceFaces": 61,
+      "nativeWeightedNormal": [
+        -0.0008166187908500433,
+        0.7969717383384705,
+        0.6040160655975342
+      ]
+    }
+  ],
+  "detail": {
+    "triangles": 9887,
+    "vertices": 8896,
+    "bytes": 900824,
+    "bounds": [
+      [
+        -0.342193603515625,
+        -0.50146484375,
+        -0.490875244140625
+      ],
+      [
+        0.34051513671875,
+        0.500244140625,
+        0.491729736328125
+      ]
+    ],
+    "sha256": "4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e",
+    "seat": [
+      0.0,
+      -0.50146484375,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0
+  },
+  "distance": {
+    "triangles": 5596,
+    "vertices": 6064,
+    "bytes": 394132,
+    "bounds": [
+      [
+        -0.342193603515625,
+        -0.50146484375,
+        -0.490875244140625
+      ],
+      [
+        0.3404541015625,
+        0.5000388026237488,
+        0.491729736328125
+      ]
+    ],
+    "sha256": "6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f",
+    "seat": [
+      0.0,
+      -0.50146484375,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0
+  }
+}

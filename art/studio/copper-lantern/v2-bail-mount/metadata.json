@@ -1,0 +1,59 @@
+{
+  "version": "v2-bail-mount",
+  "source": {
+    "path": "art/studio/copper-lantern/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "00a15a567338a64a2877253d12ae47d6e16ecaac4a740efc1e0d339b449f3b61",
+    "triangles": 10340,
+    "vertices": 7678,
+    "bytes": 15907476
+  },
+  "triangles": 10340,
+  "vertices": 7678,
+  "faces": 10340,
+  "bytes": 2086112,
+  "sha256": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "metal"
+  ],
+  "images": [
+    {
+      "name": "Color",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "Y-up, existing source origin in metres, static ordinary GLB",
+  "size_m": {
+    "width": 0.69873046875,
+    "height": 0.9786376953125,
+    "depth": 0.69915771484375
+  },
+  "materialPrimitives": 1,
+  "optionalGeometryMount": {
+    "path": "source/mount.mjs",
+    "measuredSpec": "mount-geometry.json",
+    "parts": 4,
+    "bakedIntoLantern": false
+  }
+}

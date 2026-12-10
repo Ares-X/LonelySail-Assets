@@ -1,0 +1,51 @@
+{
+  "sourceSHA": "c4f5e3e9854dbe138e1086a0120da767491d4f90c73a1439fea14b592b03b097",
+  "uvTexelsBeforeGutter": 899984,
+  "sourceNormalTransfer": {
+    "picked": 43351,
+    "candidateVertices": 43498,
+    "matchOriginalXyzAndUvCharts": true
+  },
+  "reprojectedPortalCharts": [
+    {
+      "chart": "ornate outer jamb",
+      "rawFaces": 11072,
+      "affectedFaces": 1093,
+      "nativeProjectionTexels": 170770
+    },
+    {
+      "chart": "true inner recess backing",
+      "rawFaces": 5823,
+      "affectedFaces": 118,
+      "nativeProjectionTexels": 398434
+    }
+  ],
+  "identicalPerTriangleCoordinatesAfterProjection": true,
+  "detail": {
+    "triangles": 68000,
+    "vertices": 44708,
+    "bytes": 2611844,
+    "bounds": [
+      [
+        -0.3888518214225769,
+        -0.39032360911369324,
+        -0.49999308586120605
+      ],
+      [
+        0.38867640495300293,
+        0.3904201090335846,
+        0.4999588131904602
+      ]
+    ],
+    "sha256": "4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e",
+    "seat": [
+      0.0,
+      -0.390289306640625,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0
+  }
+}

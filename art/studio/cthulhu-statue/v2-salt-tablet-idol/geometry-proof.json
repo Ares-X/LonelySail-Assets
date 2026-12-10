@@ -1,0 +1,31 @@
+{
+  "tablet": {
+    "paired": 47335,
+    "possible": 47403,
+    "absoluteDepthErrorPercentile": [
+      4.331767559051514e-05,
+      0.00015968980733305216,
+      0.00028197409119457006,
+      0.003979399800300598
+    ],
+    "nativeIncisedPixelEvidence": {
+      "count": 361,
+      "retained": 360,
+      "recall": 0.997229916897507,
+      "candidateVsSourceCorrelation": 0.9896804511826507
+    }
+  },
+  "wings": {
+    "agreeingNativeSurfacePresence": 208,
+    "comparisonProbes": 208,
+    "bothPhysicallyPresent": 202,
+    "depthP95": 0.00018410884239508025
+  },
+  "plinth": {
+    "underSurfaceSourceAndCandidateProbeMatches": 81,
+    "maximumDelta": 6.077413075888938e-05,
+    "allRelativeToOriginalLocalUnits": true
+  },
+  "note": "Exact static triangles, not a walking route, gameplay collision, source-language interpretation, or resonance effect.",
+  "exactCandidateSHA256": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43"
+}

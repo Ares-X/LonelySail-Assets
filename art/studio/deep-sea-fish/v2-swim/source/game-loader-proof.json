@@ -1,0 +1,25 @@
+{
+  "baseCommit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "requests": [
+    "/",
+    "/app.js",
+    "/near.glb",
+    "/far.glb"
+  ],
+  "errors": [],
+  "models": [
+    {
+      "triangles": 24000,
+      "joints": 7,
+      "loopSeconds": 2,
+      "templateTextureReleased": 1
+    },
+    {
+      "triangles": 7000,
+      "joints": 7,
+      "loopSeconds": 2,
+      "templateTextureReleased": 1
+    }
+  ],
+  "abortBeforeRequest": true
+}

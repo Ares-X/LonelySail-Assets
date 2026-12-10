@@ -1,0 +1,132 @@
+{
+  "sourceExpandedSha256": "c1c6d3ac66ad52d59157279476d31c9f31d187102cd4e7083db897c9238a124b",
+  "candidateSha256": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+  "triangles": 109982,
+  "candidateVertices": 75056,
+  "zeroAreaFaces": 0,
+  "views": {
+    "0.0": {
+      "exactRigMaskIoU": 0.9900053863187503,
+      "retainedThinMaskFraction": 0.9988864142538976,
+      "retainedOriginalMaskFraction": 0.9998193206456275,
+      "newOutsideOnePitch": 1,
+      "sourceThinCells": 2694,
+      "stockVisiblePeakY": 0.44079411764705895,
+      "candidateVisiblePeakY": 0.44079411764705895
+    },
+    "180.0": {
+      "exactRigMaskIoU": 0.9900053863187503,
+      "retainedThinMaskFraction": 0.9988864142538976,
+      "retainedOriginalMaskFraction": 0.9998193206456275,
+      "newOutsideOnePitch": 1,
+      "sourceThinCells": 2694,
+      "stockVisiblePeakY": 0.44079411764705895,
+      "candidateVisiblePeakY": 0.44079411764705895
+    },
+    "35.0": {
+      "exactRigMaskIoU": 0.9937814628368374,
+      "retainedThinMaskFraction": 0.9993238674780257,
+      "retainedOriginalMaskFraction": 0.999925686471222,
+      "newOutsideOnePitch": 0,
+      "sourceThinCells": 2958,
+      "stockVisiblePeakY": 0.45359803921568637,
+      "candidateVisiblePeakY": 0.45359803921568637
+    },
+    "145.0": {
+      "exactRigMaskIoU": 0.9919433490226011,
+      "retainedThinMaskFraction": 0.9997013142174432,
+      "retainedOriginalMaskFraction": 0.9999573706198311,
+      "newOutsideOnePitch": 0,
+      "sourceThinCells": 3348,
+      "stockVisiblePeakY": 0.45146405228758174,
+      "candidateVisiblePeakY": 0.45146405228758174
+    },
+    "-38.0": {
+      "exactRigMaskIoU": 0.9907418939677004,
+      "retainedThinMaskFraction": 0.9996884735202493,
+      "retainedOriginalMaskFraction": 0.9999582149423366,
+      "newOutsideOnePitch": 0,
+      "sourceThinCells": 3210,
+      "stockVisiblePeakY": 0.45146405228758174,
+      "candidateVisiblePeakY": 0.45146405228758174
+    },
+    "220.0": {
+      "exactRigMaskIoU": 0.9950749464668094,
+      "retainedThinMaskFraction": 1.0,
+      "retainedOriginalMaskFraction": 1.0,
+      "newOutsideOnePitch": 0,
+      "sourceThinCells": 2815,
+      "stockVisiblePeakY": 0.45146405228758174,
+      "candidateVisiblePeakY": 0.45146405228758174
+    }
+  },
+  "mastCorridors": {
+    "foremastCorridor": {
+      "stockVisibleRows": 158,
+      "retainedRows": 158,
+      "testedRows": 158,
+      "ZSpanM": [
+        0.192,
+        0.269
+      ],
+      "YSpanM": [
+        -0.177,
+        0.161
+      ]
+    },
+    "mainmastCorridor": {
+      "stockVisibleRows": 278,
+      "retainedRows": 278,
+      "testedRows": 278,
+      "ZSpanM": [
+        -0.046,
+        0.061
+      ],
+      "YSpanM": [
+        -0.177,
+        0.417
+      ]
+    },
+    "aftmastCorridor": {
+      "stockVisibleRows": 142,
+      "retainedRows": 142,
+      "testedRows": 142,
+      "ZSpanM": [
+        -0.388,
+        -0.242
+      ],
+      "YSpanM": [
+        -0.177,
+        0.127
+      ]
+    }
+  },
+  "screenGridHorizontalCells": 441,
+  "screenGridVerticalCells": 307,
+  "verticalStepM": 0.00213398692810457,
+  "horizontalStepM": 0.0024090909090909163,
+  "sourceBounds": [
+    [
+      -0.188629150390625,
+      -0.4381103515625,
+      -0.478515625
+    ],
+    [
+      0.1881256103515625,
+      0.454254150390625,
+      0.5
+    ]
+  ],
+  "candidateBounds": [
+    [
+      -0.188629150390625,
+      -0.43810781836509705,
+      -0.478485107421875
+    ],
+    [
+      0.18760983645915985,
+      0.454254150390625,
+      0.50001060962677
+    ]
+  ]
+}

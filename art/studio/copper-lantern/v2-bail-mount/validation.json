@@ -1,0 +1,211 @@
+{
+  "source": {
+    "path": "art/studio/copper-lantern/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "00a15a567338a64a2877253d12ae47d6e16ecaac4a740efc1e0d339b449f3b61",
+    "triangles": 10340,
+    "vertices": 7678,
+    "bytes": 15907476
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 1.6599013044301612
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 1.7066324976855236
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 1.6270142604577988
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 1.0908699349099025
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "other": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 1.652043641100798
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 1,
+          "meanRGBDelta": 2.41603994369904
+        },
+        "triangles": [
+          10340,
+          10340
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      }
+    },
+    "rejectedOriginal": "Error: THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files",
+    "bracket": {
+      "actualPinRadius": 0.01600000262260437,
+      "centerY": 0.4430721402168274,
+      "partCount": 4,
+      "lanternAndMountAndPostCalls": 6
+    },
+    "error": 0,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "independent": true,
+    "activeAfterRelease": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 3
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
+        "bytes": 2086112,
+        "triangles": 10340
+      }
+    }
+  },
+  "staticMount": {
+    "sha256": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
+    "originalGeometryStreamsIdentical": true,
+    "triangles": 10340,
+    "positions": 7678,
+    "width": 0.69873046875,
+    "height": 0.9786376953125,
+    "depth": 0.69915771484375,
+    "pin": {
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "xSpan": [
+        -0.59,
+        0.132
+      ],
+      "ySeat": 0.44307214039394627,
+      "zCenter": 0.006,
+      "radius": 0.016,
+      "facetCount": 64
+    },
+    "bracket": {
+      "plate": [
+        [
+          -0.61,
+          -0.564
+        ],
+        [
+          0.214,
+          0.572
+        ],
+        [
+          -0.113,
+          0.125
+        ]
+      ],
+      "braceStart": [
+        -0.577,
+        0.265,
+        0.006
+      ],
+      "braceEnd": [
+        -0.214,
+        0.44207214039394627,
+        0.006
+      ],
+      "braceRadius": 0.014,
+      "capStart": [
+        0.115,
+        0.44307214039394627,
+        0.006
+      ],
+      "capEnd": [
+        0.146,
+        0.44307214039394627,
+        0.006
+      ],
+      "capRadius": 0.022
+    },
+    "insertionPoses": 121,
+    "insertY": 0.431,
+    "intersectionsDuringInsertion": 0,
+    "loadedClearanceM": 5.50000135041695e-05,
+    "bodyIntersectionsAtSeat": 0,
+    "intersectProbeAboveSeatPairCount": 14,
+    "intersectProbeCrownBounds": [
+      [
+        -0.011528968811035156,
+        0.458770751953125,
+        -0.048000335693359375
+      ],
+      [
+        0.007000446319580078,
+        0.46484375,
+        0.042407989501953125
+      ]
+    ],
+    "bailTopConnectedComponentCount": 1,
+    "connectedBailToFootMinY": -0.48907470703125
+  },
+  "fullReproductionIdentical": true,
+  "gameIntegrated": false,
+  "browserEnvironment": "Chromium 158.0.8127.0 / Three r187 / ANGLE SwiftShader WebGL2, 768²",
+  "geometryTools": "Blender 4.3.2 mathutils BVH; stock meshopt decoder used for immutable v1 comparison"
+}

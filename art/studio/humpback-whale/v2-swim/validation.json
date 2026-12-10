@@ -1,0 +1,315 @@
+{
+  "compare": {
+    "side": {
+      "near": {
+        "iou": 1,
+        "basePixels": 67942,
+        "variantPixels": 67942,
+        "margin": 113
+      },
+      "far": {
+        "iou": 0.9947424073312577,
+        "basePixels": 67942,
+        "variantPixels": 67884,
+        "margin": 112
+      },
+      "triangles": [
+        18960,
+        18960,
+        4999
+      ],
+      "drawCalls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "quarter": {
+      "near": {
+        "iou": 1,
+        "basePixels": 57073,
+        "variantPixels": 57073,
+        "margin": 57
+      },
+      "far": {
+        "iou": 0.9939521062751268,
+        "basePixels": 57073,
+        "variantPixels": 57001,
+        "margin": 57
+      },
+      "triangles": [
+        18960,
+        18960,
+        4999
+      ],
+      "drawCalls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "dorsal": {
+      "near": {
+        "iou": 1,
+        "basePixels": 51186,
+        "variantPixels": 51186,
+        "margin": 43
+      },
+      "far": {
+        "iou": 0.994073149808937,
+        "basePixels": 51186,
+        "variantPixels": 51094,
+        "margin": 43
+      },
+      "triangles": [
+        18960,
+        18960,
+        4999
+      ],
+      "drawCalls": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "exactScale": [
+    10.065753975972019,
+    7.091778882492283,
+    16.69999937371834
+  ],
+  "nearMotion": {
+    "seamPairs": 7867,
+    "seamGap": 0,
+    "headSamples": 3472,
+    "tailSamples": 1768,
+    "finSamples": 1790,
+    "headM": 5.670328487320907e-07,
+    "tailYM": 1.666579307504799,
+    "tailXM": 1.146380150807147e-07,
+    "finM": 0.49192008623544836,
+    "minEdge": 0.7974200869974913,
+    "maxEdge": 1.2058734986528348,
+    "maxDisplacementM": 1.8164810629793922,
+    "finite": true,
+    "loopPoseDeltaM": 0,
+    "trackClosure": 0
+  },
+  "farMotion": {
+    "seamPairs": 4016,
+    "seamGap": 0,
+    "headSamples": 1425,
+    "tailSamples": 622,
+    "finSamples": 659,
+    "headM": 5.665536470296688e-07,
+    "tailYM": 1.6672928463165175,
+    "tailXM": 1.1009573164244557e-07,
+    "finM": 0.4864957409714085,
+    "minEdge": 0.8086487139206512,
+    "maxEdge": 1.189150678908231,
+    "maxDisplacementM": 1.8183939049533113,
+    "finite": true,
+    "loopPoseDeltaM": 0,
+    "trackClosure": 0
+  },
+  "manualMotion": [
+    {
+      "lod": "near",
+      "requested": [
+        -0.12,
+        -0.12
+      ],
+      "seamPairs": 7867,
+      "seamGap": 0,
+      "headSamples": 3472,
+      "tailSamples": 1768,
+      "finSamples": 1790,
+      "headM": 5.670328487320907e-07,
+      "tailYM": 1.666579307504799,
+      "tailXM": 1.146380150807147e-07,
+      "finM": 0.772323433447848,
+      "minEdge": 0.9033810671811716,
+      "maxEdge": 1.334013785362332,
+      "maxDisplacementM": 1.8164810629793922,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "far",
+      "requested": [
+        -0.12,
+        -0.12
+      ],
+      "seamPairs": 4016,
+      "seamGap": 0,
+      "headSamples": 1425,
+      "tailSamples": 622,
+      "finSamples": 659,
+      "headM": 5.665536470296688e-07,
+      "tailYM": 1.6672928463165175,
+      "tailXM": 1.1009573164244557e-07,
+      "finM": 0.7702449335566215,
+      "minEdge": 0.9037531168324803,
+      "maxEdge": 1.3118713248063127,
+      "maxDisplacementM": 1.8183939049533113,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "near",
+      "requested": [
+        -0.12,
+        0.12
+      ],
+      "seamPairs": 7867,
+      "seamGap": 0,
+      "headSamples": 3472,
+      "tailSamples": 1768,
+      "finSamples": 1790,
+      "headM": 5.670328487320907e-07,
+      "tailYM": 1.666579307504799,
+      "tailXM": 1.146380150807147e-07,
+      "finM": 0.7390650182524907,
+      "minEdge": 0.7156648755320449,
+      "maxEdge": 1.3073264458016303,
+      "maxDisplacementM": 1.8164810629793922,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "far",
+      "requested": [
+        -0.12,
+        0.12
+      ],
+      "seamPairs": 4016,
+      "seamGap": 0,
+      "headSamples": 1425,
+      "tailSamples": 622,
+      "finSamples": 659,
+      "headM": 5.665536470296688e-07,
+      "tailYM": 1.6672928463165175,
+      "tailXM": 1.1009573164244557e-07,
+      "finM": 0.7370760236259907,
+      "minEdge": 0.7445119290986688,
+      "maxEdge": 1.3118713248063127,
+      "maxDisplacementM": 1.8183939049533113,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "near",
+      "requested": [
+        0.12,
+        -0.12
+      ],
+      "seamPairs": 7867,
+      "seamGap": 0,
+      "headSamples": 3472,
+      "tailSamples": 1768,
+      "finSamples": 1790,
+      "headM": 5.670328487320907e-07,
+      "tailYM": 1.666579307504799,
+      "tailXM": 1.146380150807147e-07,
+      "finM": 0.7791985180601084,
+      "minEdge": 0.6847169461492297,
+      "maxEdge": 1.334013785362332,
+      "maxDisplacementM": 1.8164810629793922,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "far",
+      "requested": [
+        0.12,
+        -0.12
+      ],
+      "seamPairs": 4016,
+      "seamGap": 0,
+      "headSamples": 1425,
+      "tailSamples": 622,
+      "finSamples": 659,
+      "headM": 5.665536470296688e-07,
+      "tailYM": 1.6672928463165175,
+      "tailXM": 1.1009573164244557e-07,
+      "finM": 0.7706063823592912,
+      "minEdge": 0.7121482443334811,
+      "maxEdge": 1.3069517382761915,
+      "maxDisplacementM": 1.8183939049533113,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "near",
+      "requested": [
+        0.12,
+        0.12
+      ],
+      "seamPairs": 7867,
+      "seamGap": 0,
+      "headSamples": 3472,
+      "tailSamples": 1768,
+      "finSamples": 1790,
+      "headM": 5.670328487320907e-07,
+      "tailYM": 1.666579307504799,
+      "tailXM": 1.146380150807147e-07,
+      "finM": 0.7791985180601084,
+      "minEdge": 0.6847169461492297,
+      "maxEdge": 1.1107095597525136,
+      "maxDisplacementM": 1.8164810629793922,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    },
+    {
+      "lod": "far",
+      "requested": [
+        0.12,
+        0.12
+      ],
+      "seamPairs": 4016,
+      "seamGap": 0,
+      "headSamples": 1425,
+      "tailSamples": 622,
+      "finSamples": 659,
+      "headM": 5.665536470296688e-07,
+      "tailYM": 1.6672928463165175,
+      "tailXM": 1.1009573164244557e-07,
+      "finM": 0.7706063823592912,
+      "minEdge": 0.7121482443334811,
+      "maxEdge": 1.1023690062693392,
+      "maxDisplacementM": 1.8183939049533113,
+      "finite": true,
+      "loopPoseDeltaM": 0,
+      "trackClosure": 0
+    }
+  ],
+  "renderError": 0,
+  "shadowPixels": 23963,
+  "independent": {
+    "identicalB": true,
+    "distinctBones": true,
+    "remainingB": true
+  },
+  "pectoral": {
+    "manual": 0.05999999999999081,
+    "opposite": 0,
+    "noDrift": 0,
+    "returned": 0
+  },
+  "lifecycle": {
+    "preAborted": true,
+    "midFetchAborted": true,
+    "geometryReleased": 1,
+    "texturesReleased": 3,
+    "materialReleased": 1,
+    "objectDetached": true
+  },
+  "errors": []
+}

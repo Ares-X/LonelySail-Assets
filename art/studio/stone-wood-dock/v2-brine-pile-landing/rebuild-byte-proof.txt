@@ -1,0 +1,5 @@
+Independent Meshopt decode, Blender 4.3.2 -t 2 native weld/decimation, independent surface color and native board atlas bake.
+source-geometry.glb: byte-identical
+detail-geometry.glb: byte-identical
+model.glb: byte-identical
+09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547  model.glb

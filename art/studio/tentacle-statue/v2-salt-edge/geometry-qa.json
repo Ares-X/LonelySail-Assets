@@ -1,0 +1,116 @@
+[
+  {
+    "zeroArea": 0,
+    "sha256": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee",
+    "normal": false,
+    "bytes": 5290864,
+    "triangles": 37219,
+    "boundsMin": [
+      -0.26927319169044495,
+      -0.5001424551010132,
+      -0.2721632719039917
+    ],
+    "boundsMax": [
+      0.2694515287876129,
+      0.49983033537864685,
+      0.2704654335975647
+    ],
+    "protectedCount": 1332,
+    "exactProtectedRetained": 1332,
+    "footprintHits": 441,
+    "footprintSampleCount": 441,
+    "footVsOriginal": {
+      "common": 441,
+      "p95": 0.0,
+      "max": 0.0,
+      "over1cm": 0,
+      "lost": 0,
+      "gained": 0
+    },
+    "reliefSampleCount": 1248,
+    "reliefVsOriginal": {
+      "common": 1146,
+      "p95": 0.0,
+      "max": 0.0,
+      "over1cm": 0,
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  {
+    "zeroArea": 0,
+    "sha256": "0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79",
+    "normal": true,
+    "bytes": 2528500,
+    "triangles": 24000,
+    "boundsMin": [
+      -0.26927319169044495,
+      -0.5001424551010132,
+      -0.27214673161506653
+    ],
+    "boundsMax": [
+      0.2694122791290283,
+      0.49983033537864685,
+      0.27053821086883545
+    ],
+    "protectedCount": 1332,
+    "exactProtectedRetained": 1332,
+    "footprintHits": 441,
+    "footprintSampleCount": 441,
+    "footVsOriginal": {
+      "common": 441,
+      "p95": 1.9073486328125e-06,
+      "max": 5.3942203521728516e-06,
+      "over1cm": 0,
+      "lost": 0,
+      "gained": 0
+    },
+    "reliefSampleCount": 1248,
+    "reliefVsOriginal": {
+      "common": 1146,
+      "p95": 3.577768802642822e-05,
+      "max": 0.0002980232238769531,
+      "over1cm": 0,
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  {
+    "zeroArea": 0,
+    "sha256": "f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22",
+    "normal": true,
+    "bytes": 1065080,
+    "triangles": 9200,
+    "boundsMin": [
+      -0.26950302720069885,
+      -0.5001424551010132,
+      -0.272103875875473
+    ],
+    "boundsMax": [
+      0.2694076895713806,
+      0.4997851252555847,
+      0.2705184817314148
+    ],
+    "protectedCount": 1332,
+    "exactProtectedRetained": 1332,
+    "footprintHits": 441,
+    "footprintSampleCount": 441,
+    "footVsOriginal": {
+      "common": 441,
+      "p95": 1.9073486328125e-06,
+      "max": 5.3942203521728516e-06,
+      "over1cm": 0,
+      "lost": 0,
+      "gained": 0
+    },
+    "reliefSampleCount": 1248,
+    "reliefVsOriginal": {
+      "common": 1146,
+      "p95": 0.0007638558745384216,
+      "max": 0.0458034873008728,
+      "over1cm": 1,
+      "lost": 0,
+      "gained": 4
+    }
+  }
+]

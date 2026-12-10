@@ -1,0 +1,436 @@
+{
+  "source": {
+    "path": "art/studio/one-eyed-aberration/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "1f0e8dd1d5fef9252d7d69d04f47d8203bdc35c52ac08bae1c52af4c66065bbe",
+    "triangles": 11986,
+    "vertices": 7832,
+    "bytes": 1891096
+  },
+  "gameIntegrated": false,
+  "blender": "4.3.2",
+  "browserEnvironment": "Chromium 158.0.8127.0; Three r187; ANGLE SwiftShader WebGL2; 704×704",
+  "fullReproductionIdentical": true,
+  "geometry": {
+    "model.glb": {
+      "SHA256": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
+      "bytes": 947880,
+      "triangles": 11986,
+      "positions": 7832,
+      "posesChecked": 355,
+      "restPairsInAnimatedArea": 0,
+      "newNonAdjacentPairsPoses": [],
+      "edgeRatioRange": [
+        0.7592093056820766,
+        1.2457617801907501
+      ],
+      "faceAreaRatioRange": [
+        0.7187684620385907,
+        1.332525959390051
+      ],
+      "minimumNormalCosine": 0.9302062271584096,
+      "faceFlips": 0,
+      "movedVertices": 53,
+      "duplicateSeamVertices": 1848,
+      "maxSeamOffsetMeters": 0.0,
+      "fixedOutsidePatch": 7779,
+      "centerVertices": 11,
+      "peakMeshDeltasM": [
+        0.009391233977212848,
+        0.0078035007355027105
+      ],
+      "morphNames": [
+        "CorneaYaw",
+        "CorneaPitch"
+      ],
+      "durationSeconds": 9
+    },
+    "lod-2.glb": {
+      "SHA256": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
+      "bytes": 359220,
+      "triangles": 4800,
+      "positions": 3697,
+      "posesChecked": 355,
+      "restPairsInAnimatedArea": 0,
+      "newNonAdjacentPairsPoses": [],
+      "edgeRatioRange": [
+        0.7592093056820766,
+        1.2457617801907501
+      ],
+      "faceAreaRatioRange": [
+        0.7187684620385907,
+        1.332525959390051
+      ],
+      "minimumNormalCosine": 0.9302062271584096,
+      "faceFlips": 0,
+      "movedVertices": 53,
+      "duplicateSeamVertices": 1306,
+      "maxSeamOffsetMeters": 0.0,
+      "fixedOutsidePatch": 3644,
+      "centerVertices": 11,
+      "peakMeshDeltasM": [
+        0.009391233977212848,
+        0.0078035007355027105
+      ],
+      "morphNames": [
+        "CorneaYaw",
+        "CorneaPitch"
+      ],
+      "durationSeconds": 9
+    }
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 0.945044390637611
+        },
+        "far": {
+          "iou": 0.9833862790399178,
+          "meanArtChannelDelta": 9.099305243980368
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 1.010769730674914
+        },
+        "far": {
+          "iou": 0.9844222403764916,
+          "meanArtChannelDelta": 8.018063259236142
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 1.084455610672438
+        },
+        "far": {
+          "iou": 0.9858964100922815,
+          "meanArtChannelDelta": 8.997538225141485
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 0.6492875269433738
+        },
+        "far": {
+          "iou": 0.9848408046887376,
+          "meanArtChannelDelta": 8.397168653059474
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 1.1449242500027788
+        },
+        "far": {
+          "iou": 0.9920218782854024,
+          "meanArtChannelDelta": 6.549710348096525
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "eye": {
+        "near": {
+          "iou": 1,
+          "meanArtChannelDelta": 2.160196603822314
+        },
+        "far": {
+          "iou": 1,
+          "meanArtChannelDelta": 5.796202436294766
+        },
+        "triangles": [
+          11986,
+          11986,
+          4800
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "gl": 0,
+    "own": true,
+    "independent": true,
+    "activeAfterRelease": true,
+    "idempotent": true,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "loopOK": true,
+    "pauseOK": true,
+    "motion": {
+      "near": {
+        "left": {
+          "firstStep": 0.0020069370405010273,
+          "weight": [
+            -0.9975309677842564,
+            0
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              -0.009071633944929844,
+              0,
+              0.0004683526443101977
+            ]
+          }
+        },
+        "right": {
+          "firstStep": 0.08927553466531613,
+          "weight": [
+            0.995069199279683,
+            0
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              0.009049246406645943,
+              0,
+              -0.00046719681474094443
+            ]
+          }
+        },
+        "up": {
+          "firstStep": 0.06319876994716364,
+          "weight": [
+            0.0024562741273597938,
+            0.9975315544667465
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              2.233757193654271e-05,
+              0.007446459313314032,
+              -0.0004696852699441518
+            ]
+          }
+        },
+        "down": {
+          "firstStep": 0.08948718460951037,
+          "weight": [
+            6.063178880639832e-06,
+            -0.9950692021639368
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              5.513907951177928e-08,
+              -0.007428078134136478,
+              0.0004673726275470278
+            ]
+          }
+        },
+        "back": {
+          "firstStep": 0.04457795680594586,
+          "weight": [
+            1.496662680356906e-08,
+            -0.0024562741238131833
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              1.3610781413141742e-10,
+              -1.8335806264392825e-05,
+              1.1536838731800764e-06
+            ]
+          }
+        },
+        "diag": {
+          "firstStep": 0.044876726662812505,
+          "weight": [
+            0.7053613266504587,
+            0.7053552634346338
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              0.006414617651917311,
+              0.005265396615353879,
+              -0.0006624748463312434
+            ]
+          }
+        }
+      },
+      "far": {
+        "left": {
+          "firstStep": 0.0020069370405010273,
+          "weight": [
+            -0.9975309677842564,
+            0
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              -0.009071633944929844,
+              0,
+              0.0004683526443101977
+            ]
+          }
+        },
+        "right": {
+          "firstStep": 0.08927553466531613,
+          "weight": [
+            0.995069199279683,
+            0
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              0.009049246406645943,
+              0,
+              -0.00046719681474094443
+            ]
+          }
+        },
+        "up": {
+          "firstStep": 0.06319876994716364,
+          "weight": [
+            0.0024562741273597938,
+            0.9975315544667465
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              2.233757193654271e-05,
+              0.007446459313314032,
+              -0.0004696852699441518
+            ]
+          }
+        },
+        "down": {
+          "firstStep": 0.08948718460951037,
+          "weight": [
+            6.063178880639832e-06,
+            -0.9950692021639368
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              5.513907951177928e-08,
+              -0.007428078134136478,
+              0.0004673726275470278
+            ]
+          }
+        },
+        "back": {
+          "firstStep": 0.04457795680594586,
+          "weight": [
+            1.496662680356906e-08,
+            -0.0024562741238131833
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              1.3610781413141742e-10,
+              -1.8335806264392825e-05,
+              1.1536838731800764e-06
+            ]
+          }
+        },
+        "diag": {
+          "firstStep": 0.044876726662812505,
+          "weight": [
+            0.7053613266504587,
+            0.7053552634346338
+          ],
+          "central": {
+            "num": 7,
+            "delta": [
+              0.006414617651917312,
+              0.005265396615353879,
+              -0.0006624748463312434
+            ]
+          }
+        }
+      }
+    },
+    "leftRightClose": {
+      "changedInside": 77507,
+      "changedOutside": 15,
+      "changedRobust": 28893
+    },
+    "leftRightFull": {
+      "changedInside": 2954,
+      "changedOutside": 0,
+      "changedRobust": 1125
+    },
+    "upDownClose": {
+      "changedInside": 79479,
+      "changedOutside": 25,
+      "changedRobust": 28481
+    },
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 3
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
+        "bytes": 947880,
+        "triangles": 11986
+      },
+      "/lod-2.glb": {
+        "hash": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
+        "bytes": 359220,
+        "triangles": 4800
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "asset_id": "treasure-chest",
+  "version": "v2-saltworn-static",
+  "static_candidate": true,
+  "no_opening_animation": true,
+  "gltf_up": "+Y",
+  "front": "+Z",
+  "units": "meters",
+  "base_game_commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "source": {
+    "file": "art/studio/treasure-chest/v1/model.glb",
+    "sha256": "7b245f2896d61262487ce9bb23b07c0dfad89057384fe25694ad2e631f485b2b",
+    "bytes": 14584108,
+    "triangles": 98762
+  },
+  "models": {
+    "near": {
+      "file": "model.glb",
+      "sha256": "fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac",
+      "bytes": 3689836,
+      "triangles": 27998,
+      "vertices": 24448,
+      "skinCount": 0,
+      "animationCount": 0,
+      "material_primitives": 1,
+      "bounds_m": [
+        [
+          -0.4979146718978882,
+          0,
+          -0.3230593204498291
+        ],
+        [
+          0.49833497405052185,
+          0.6350637674331665,
+          0.3230784833431244
+        ]
+      ],
+      "dimensions_xyz_m": [
+        0.99624964594841,
+        0.6350637674331665,
+        0.6461378037929535
+      ],
+      "textures": [
+        {
+          "name": "Normal",
+          "mime": "image/jpeg",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "Color",
+          "mime": "image/jpeg",
+          "size": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "name": "ORM",
+          "mime": "image/png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    "far": {
+      "file": "lod-2.glb",
+      "sha256": "b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00",
+      "bytes": 1254128,
+      "triangles": 7996,
+      "vertices": 9462,
+      "skinCount": 0,
+      "animationCount": 0,
+      "material_primitives": 1,
+      "bounds_m": [
+        [
+          -0.4987853169441223,
+          -0.0008971867500804365,
+          -0.3227207660675049
+        ],
+        [
+          0.4989127814769745,
+          0.6362462639808655,
+          0.32210448384284973
+        ]
+      ],
+      "dimensions_xyz_m": [
+        0.9976980984210968,
+        0.6371434507309459,
+        0.6448252499103546
+      ],
+      "textures": [
+        {
+          "name": "Normal",
+          "mime": "image/jpeg",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "Color",
+          "mime": "image/jpeg",
+          "size": [
+            768,
+            768
+          ]
+        },
+        {
+          "name": "ORM",
+          "mime": "image/png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    }
+  }
+}

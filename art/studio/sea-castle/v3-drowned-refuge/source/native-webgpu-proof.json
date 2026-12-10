@@ -1,0 +1,30 @@
+{
+  "variants": [
+    {
+      "file": "/model.glb",
+      "signature": [
+        {
+          "indexed": true,
+          "triangles": 43582,
+          "tangents": false,
+          "colors": true,
+          "normal": true,
+          "uv": true,
+          "physical": true,
+          "hasMap": true,
+          "alpha": false
+        }
+      ],
+      "error": null,
+      "frames": [
+        {
+          "visible": 16641
+        },
+        {
+          "visible": 16641
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

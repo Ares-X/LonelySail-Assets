@@ -1,0 +1,234 @@
+{
+  "stats": {
+    "old": {
+      "bounds": [
+        [
+          -0.247314453125,
+          -0.48919677734375,
+          -0.26934814453125
+        ],
+        [
+          0.2476348876953125,
+          0.490386962890625,
+          0.270111083984375
+        ]
+      ],
+      "mat": [
+        "oil-lantern"
+      ],
+      "triangles": 11316
+    },
+    "new": {
+      "bounds": [
+        [
+          -0.247314453125,
+          -0.48919677734375,
+          -0.26934814453125
+        ],
+        [
+          0.2476348876953125,
+          0.490386962890625,
+          0.270111083984375
+        ]
+      ],
+      "mat": [
+        "LanternHousing_AgedBronze",
+        "LanternGlass_SmokyClear",
+        "LanternWick_CharredCotton",
+        "LanternFlame_Off"
+      ],
+      "triangles": 12512
+    },
+    "baked": {
+      "flameOpacity": 0,
+      "glassOpacity": 0.37,
+      "flameEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassEmissive": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unset": {
+      "power": 0,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": false,
+      "flameOpacity": 0,
+      "flameEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassOpacity": 0.37,
+      "glassEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassIntensity": 0,
+      "lights": 1,
+      "pointIntensity": 0
+    },
+    "lit": {
+      "power": 1,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": true,
+      "flameOpacity": 0.8242065990590611,
+      "flameEmissive": [
+        1,
+        0.4969329950515914,
+        0.1878207722902346
+      ],
+      "glassOpacity": 0.445,
+      "glassEmissive": [
+        0.7835377915215659,
+        0.2788942634659966,
+        0.03954623527052923
+      ],
+      "glassIntensity": 0.15782679556450108,
+      "lights": 1,
+      "pointIntensity": 0.11398601901880634
+    },
+    "dim": {
+      "power": 0.36,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": true,
+      "flameOpacity": 0.296714375661262,
+      "flameEmissive": [
+        1,
+        0.4969329950515914,
+        0.1878207722902346
+      ],
+      "glassOpacity": 0.397,
+      "glassEmissive": [
+        0.7835377915215659,
+        0.2788942634659966,
+        0.03954623527052923
+      ],
+      "glassIntensity": 0.05681764640322039,
+      "lights": 1,
+      "pointIntensity": 0.04103496684677028
+    },
+    "off": {
+      "power": 0,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": false,
+      "flameOpacity": 0,
+      "flameEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassOpacity": 0.37,
+      "glassEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassIntensity": 0,
+      "lights": 1,
+      "pointIntensity": 0
+    },
+    "otherBefore": {
+      "power": 0,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": false,
+      "flameOpacity": 0,
+      "flameEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassOpacity": 0.37,
+      "glassEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassIntensity": 0,
+      "lights": 0,
+      "pointIntensity": 0
+    },
+    "otherAfter": {
+      "power": 0,
+      "anchor": [
+        0,
+        -0.092,
+        0
+      ],
+      "flameVisible": false,
+      "flameOpacity": 0,
+      "flameEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassOpacity": 0.37,
+      "glassEmissive": [
+        0,
+        0,
+        0
+      ],
+      "glassIntensity": 0,
+      "lights": 0,
+      "pointIntensity": 0
+    }
+  },
+  "frames": {
+    "original-day": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 1
+    },
+    "candidate-day-off": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 3
+    },
+    "original-night": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 2
+    },
+    "candidate-night-off": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 4
+    },
+    "candidate-night-on": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 6
+    },
+    "candidate-night-on-rear": {
+      "errors": 0,
+      "isWebGL2": true,
+      "draws": 6
+    }
+  },
+  "errors": []
+}

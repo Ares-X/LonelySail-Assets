@@ -1,0 +1,67 @@
+{
+  "source_sha256": "58fa76f71cb5e2a8144052337659b0762d13a8276f8dbdcb506ea8c57da25b23",
+  "sha256": "ad2c7c76ab9cee8b77fd16153441fca7bcceae027cec045554a87286d0e72c5c",
+  "source_vertices": 22849,
+  "source_triangles": 44140,
+  "vertices": 30963,
+  "triangles": 43582,
+  "rock_vertices": 13181,
+  "thresh_slate_vertices": 1400,
+  "matte_roughness": 0.91,
+  "draw_primitives": 1,
+  "source_bytes": 814280,
+  "bytes": 1377208,
+  "v2_color_format": "normalized uint8 RGBA linear",
+  "indexed_output_preserves_built_corners": true,
+  "real_geometry_edits": {
+    "fracture": {
+      "fractureRingNodes": 65,
+      "fractureLoops": [
+        65
+      ],
+      "removedFaces": 868,
+      "clippedFaces": 65,
+      "capTriangles": 65,
+      "bridgedSourceCrownGaps": []
+    },
+    "tideGate": {
+      "gateVertices": 636,
+      "baseY": [
+        -0.4242896917916749,
+        -0.47049447478044665
+      ],
+      "sourceRockY": [
+        -0.35297946195223445,
+        -0.3693639991850559
+      ],
+      "localLintelY": -0.28097946195223444,
+      "clearGapWidth": 0.04
+    }
+  },
+  "textured_wall_triangles": 9797,
+  "texture_edge": 512,
+  "source_bounds": [
+    [
+      -0.499755859375,
+      -0.496826171875,
+      -0.391845703125
+    ],
+    [
+      0.499755859375,
+      0.496826171875,
+      0.391845703125
+    ]
+  ],
+  "target_bounds": [
+    [
+      -0.499755859375,
+      -0.496826171875,
+      -0.391845703125
+    ],
+    [
+      0.499755859375,
+      0.30708178877830505,
+      0.391845703125
+    ]
+  ]
+}

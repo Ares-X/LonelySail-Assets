@@ -1,0 +1,3 @@
+An independent Blender 4.3.2 rebuild with two threads instead of three and a separate atlas bake reproduced both GLBs byte-for-byte.
+4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266  model.glb
+5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5  lod-distance.glb

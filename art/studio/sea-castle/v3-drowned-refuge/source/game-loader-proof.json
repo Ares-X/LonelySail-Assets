@@ -1,0 +1,38 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "stats": {
+    "triangles": 43582,
+    "runtimeVertices": 30963,
+    "gateRayMeters": {
+      "pass": [
+        0.09729
+      ],
+      "postL": [
+        0.03124,
+        0.06654
+      ],
+      "postR": [
+        0.03541,
+        0.06784
+      ],
+      "lintel": [
+        0.02792,
+        0.07828
+      ]
+    },
+    "normalizedPackedColors": 92889,
+    "colorMin": 0.00392156862745098,
+    "colorMax": 0.28627450980392155,
+    "finishKind": 7,
+    "preparedThenConsumed": true,
+    "independentReloadAndTextureDisposal": true,
+    "abortBeforeRequest": true
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/model-v1.glb",
+    "/model-v2.glb"
+  ],
+  "pageErrors": []
+}

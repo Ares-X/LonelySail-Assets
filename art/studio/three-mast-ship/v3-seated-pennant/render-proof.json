@@ -1,0 +1,91 @@
+{
+  "proof": [
+    {
+      "view": 0,
+      "calls": 1,
+      "stock": 109982,
+      "prototype": 110202,
+      "removed": 109982,
+      "changed": {
+        "changedPixels": 804,
+        "bounds": [
+          277,
+          117,
+          295,
+          262
+        ]
+      },
+      "rolledBack": {
+        "changedPixels": 0,
+        "bounds": null
+      }
+    },
+    {
+      "view": 315,
+      "calls": 1,
+      "stock": 109982,
+      "prototype": 110202,
+      "removed": 109982,
+      "changed": {
+        "changedPixels": 696,
+        "bounds": [
+          231,
+          119,
+          249,
+          262
+        ]
+      },
+      "rolledBack": {
+        "changedPixels": 0,
+        "bounds": null
+      }
+    },
+    {
+      "view": 285,
+      "calls": 1,
+      "stock": 109982,
+      "prototype": 110202,
+      "removed": 109982,
+      "changed": {
+        "changedPixels": 499,
+        "bounds": [
+          204,
+          108,
+          219,
+          255
+        ]
+      },
+      "rolledBack": {
+        "changedPixels": 0,
+        "bounds": null
+      }
+    },
+    {
+      "view": 332,
+      "calls": 1,
+      "stock": 109982,
+      "prototype": 110202,
+      "removed": 109982,
+      "changed": {
+        "changedPixels": 53,
+        "bounds": [
+          351,
+          195,
+          355,
+          225
+        ]
+      },
+      "rolledBack": {
+        "changedPixels": 0,
+        "bounds": null
+      }
+    }
+  ],
+  "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "three": "187",
+  "chromium": "158.0.8127.0",
+  "inputHashes": {
+    "source.glb": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+    "prototype.glb": "88700910b948827b1286947b3867819362317ea86824e8ec0cbe1d5e4f246327"
+  }
+}

@@ -1,0 +1,20 @@
+05:57:40 | INFO: Data are loaded, start creating Blender stuff
+05:57:40 | INFO: Blender create Mesh node ruined-lighthouse
+05:57:41 | INFO: glTF import finished in 1.38s
+seam weld positions 502742 467084
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+05:58:00 | INFO: Starting glTF 2.0 export
+05:58:00 | INFO: Extracting primitive: RuinedLighthouse_detail
+05:58:00 | INFO: Primitives created: 1
+05:58:00 | INFO: Finished glTF 2.0 export in 0.12112092971801758 s
+
+detail 27534 55999 True
+05:58:15 | INFO: Starting glTF 2.0 export
+05:58:15 | INFO: Extracting primitive: RuinedLighthouse_distance
+05:58:15 | INFO: Primitives created: 1
+05:58:15 | INFO: Finished glTF 2.0 export in 0.03031301498413086 s
+
+distance 4784 10499 True
+Blender 4.3.2
+
+Blender quit

@@ -1,0 +1,3 @@
+Blender 4.3.2 independently exported both one-sided near/far geometries at two threads, then separately baked/packed; both GLBs reproduced byte-for-byte.
+b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d  model.glb
+b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326  lod-distance.glb

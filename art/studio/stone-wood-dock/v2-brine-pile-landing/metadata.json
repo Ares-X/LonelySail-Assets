@@ -1,0 +1,40 @@
+{
+  "triangles": 32000,
+  "vertices": 28855,
+  "faces": 32000,
+  "bytes": 1910692,
+  "sha256": "09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547",
+  "textured": true,
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "primitives": 1,
+  "maps": [
+    "base",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Salt-worn wood and damp native stone",
+      "width": 2048,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Retained relief",
+      "width": 2048,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Dry and tidal roughness",
+      "width": 1024,
+      "height": 512,
+      "format": "JPEG"
+    }
+  ],
+  "gltf": "standard local +Y no decoder required",
+  "visualOnly": true,
+  "notes": "Eight real native stone feet. +X approach reference in mock shore only. No actor collision, navigation or map integration."
+}

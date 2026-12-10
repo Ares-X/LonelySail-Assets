@@ -1,0 +1,174 @@
+{
+  "views": {
+    "day-near": {
+      "silhouettePixels": [
+        44786,
+        43930
+      ],
+      "iou": 0.9716857428603178,
+      "cropBox": [
+        297,
+        128,
+        473,
+        503
+      ],
+      "interiorMeanAbsoluteRGB8": 8.852842957490722,
+      "interiorP90AbsRGB8": 26.0,
+      "edgeXorPixels": 1274,
+      "rgbP90overUnion": 27.0
+    },
+    "day-far": {
+      "silhouettePixels": [
+        2395,
+        2352
+      ],
+      "iou": 0.9705271897052719,
+      "cropBox": [
+        364,
+        270,
+        405,
+        355
+      ],
+      "interiorMeanAbsoluteRGB8": 9.0192968543484,
+      "interiorP90AbsRGB8": 25.0,
+      "edgeXorPixels": 71,
+      "rgbP90overUnion": 24.0
+    },
+    "day-rear-far": {
+      "silhouettePixels": [
+        2207,
+        2158
+      ],
+      "iou": 0.9724356077722549,
+      "cropBox": [
+        364,
+        270,
+        404,
+        355
+      ],
+      "interiorMeanAbsoluteRGB8": 6.830023828435266,
+      "interiorP90AbsRGB8": 22.0,
+      "edgeXorPixels": 61,
+      "rgbP90overUnion": 22.0
+    },
+    "night-near-off": {
+      "silhouettePixels": [
+        44786,
+        43930
+      ],
+      "iou": 0.9716857428603178,
+      "cropBox": [
+        297,
+        128,
+        473,
+        503
+      ],
+      "interiorMeanAbsoluteRGB8": 2.2093043855686356,
+      "interiorP90AbsRGB8": 6.0,
+      "edgeXorPixels": 1274,
+      "rgbP90overUnion": 6.599999999998545
+    },
+    "night-near-on": {
+      "silhouettePixels": [
+        45053,
+        44166
+      ],
+      "iou": 0.972344423565823,
+      "cropBox": [
+        297,
+        128,
+        473,
+        503
+      ],
+      "interiorMeanAbsoluteRGB8": 2.2481286241433844,
+      "interiorP90AbsRGB8": 6.0,
+      "edgeXorPixels": 1251,
+      "rgbP90overUnion": 7.0
+    },
+    "night-far-off": {
+      "silhouettePixels": [
+        2395,
+        2352
+      ],
+      "iou": 0.9705271897052719,
+      "cropBox": [
+        364,
+        270,
+        405,
+        355
+      ],
+      "interiorMeanAbsoluteRGB8": 2.194290245836638,
+      "interiorP90AbsRGB8": 6.0,
+      "edgeXorPixels": 71,
+      "rgbP90overUnion": 5.0
+    },
+    "night-far-on": {
+      "silhouettePixels": [
+        2422,
+        2380
+      ],
+      "iou": 0.9704554780467788,
+      "cropBox": [
+        364,
+        270,
+        405,
+        355
+      ],
+      "interiorMeanAbsoluteRGB8": 2.18280402788536,
+      "interiorP90AbsRGB8": 6.0,
+      "edgeXorPixels": 72,
+      "rgbP90overUnion": 6.0
+    }
+  },
+  "stateDifference": {
+    "near": [
+      {
+        "warmBrightenedPixels": 6832,
+        "outsideOriginalVeryLowAlphaPixels": 0,
+        "warmBox": [
+          346,
+          268,
+          444,
+          372
+        ],
+        "imageDifference": 7280
+      },
+      {
+        "warmBrightenedPixels": 6805,
+        "outsideOriginalVeryLowAlphaPixels": 0,
+        "warmBox": [
+          346,
+          270,
+          444,
+          371
+        ],
+        "imageDifference": 7228
+      }
+    ],
+    "far": [
+      {
+        "warmBrightenedPixels": 325,
+        "outsideOriginalVeryLowAlphaPixels": 0,
+        "warmBox": [
+          376,
+          303,
+          398,
+          324
+        ],
+        "imageDifference": 412
+      },
+      {
+        "warmBrightenedPixels": 323,
+        "outsideOriginalVeryLowAlphaPixels": 0,
+        "warmBox": [
+          376,
+          303,
+          398,
+          324
+        ],
+        "imageDifference": 405
+      }
+    ]
+  },
+  "imageSHA256": "8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df"
+}

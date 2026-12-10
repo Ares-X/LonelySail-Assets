@@ -1,0 +1,139 @@
+{
+  "version": "v2-crest",
+  "source": {
+    "path": "art/studio/spiked-tentacle-monster/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "c0760b50e40fa4ef802c3ab3b83cd5f22c222450d68aef7230a87a5a71d8fdde",
+    "bytes": 5969496,
+    "triangles": 804218
+  },
+  "triangles": 35667,
+  "vertices": 23949,
+  "faces": 35667,
+  "bytes": 2451688,
+  "sha256": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
+  "textured": true,
+  "maps": [
+    "base",
+    "metal",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Color",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 1,
+  "gltf": "Y-up, +Z forward, metres, self-contained; no decoder required",
+  "size_m": {
+    "width": 1.0,
+    "height": 0.441,
+    "depth": 0.866,
+    "space": "glTF Y-up"
+  },
+  "motion": {
+    "clip": "Crest",
+    "durationSeconds": 7,
+    "morphs": [
+      "SpineCrest"
+    ],
+    "nonAnimated": "body and all other limbs",
+    "lodPhaseCompatible": true
+  },
+  "lods": {
+    "model.glb": {
+      "sha256": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
+      "bytes": 2451688,
+      "triangles": 35667,
+      "vertices": 23949,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "boundsMinXYZ": [
+        -0.49936872720718384,
+        -0.22054876387119293,
+        -0.43302640318870544
+      ],
+      "boundsMaxXYZ": [
+        0.49999839067459106,
+        0.22063060104846954,
+        0.4327980577945709
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        }
+      ]
+    },
+    "lod-2.glb": {
+      "sha256": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
+      "bytes": 932600,
+      "triangles": 11667,
+      "vertices": 9583,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "boundsMinXYZ": [
+        -0.4973711669445038,
+        -0.22029775381088257,
+        -0.43372708559036255
+      ],
+      "boundsMaxXYZ": [
+        0.5007129311561584,
+        0.22038358449935913,
+        0.4337419867515564
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "stats": {
+    "closeTriangles": 4962,
+    "lowTriangles": 2324,
+    "materialsHaveMaps": true,
+    "decoderProvided": false,
+    "colorSpread": [
+      0,
+      0.8313725490196079
+    ],
+    "disposeCount": 1
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/model.glb",
+    "/lod-1.glb",
+    "/model.glb"
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,5 @@
+Independent pinned source decode, Blender 4.3.2 -t 2 weld and native reduction, original normal re-association, and front/recess native chart rebuild.
+source-geometry.glb: byte-identical
+detail-geometry.glb: byte-identical
+model.glb: byte-identical
+4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e  model.glb

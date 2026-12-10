@@ -1,0 +1,67 @@
+{
+  "result": {
+    "baseline": {
+      "as": [
+        {
+          "kind": "closed",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        }
+      ],
+      "release": true,
+      "hostOffset": [
+        0.000003428591698551031,
+        0.003509312869377279,
+        0
+      ]
+    },
+    "new": {
+      "as": [
+        {
+          "kind": "closed",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        },
+        {
+          "kind": "dryGuard",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        },
+        {
+          "kind": "up",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        },
+        {
+          "kind": "trail",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        },
+        {
+          "kind": "restore",
+          "gl": 0,
+          "calls": 5,
+          "triangles": 8158,
+          "casterGroups": 7
+        }
+      ],
+      "release": true,
+      "hostOffset": [
+        0.000003428591698551031,
+        0.003509312869377279,
+        0
+      ]
+    }
+  },
+  "standstillExact": true
+}

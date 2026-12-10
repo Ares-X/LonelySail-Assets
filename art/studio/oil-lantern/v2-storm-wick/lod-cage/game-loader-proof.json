@@ -1,0 +1,30 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "exactLoaderSourceBlobs": {
+    "asset-gltf.js": "55b0405ac894000d7d2028a34a343263dee15496",
+    "gltf-resource.js": "13674d85070ce2608188063747acdd3cd4f36418",
+    "cover-state.js": "c2a0b5b78bb675f6cb639e98bedab07a63b545e3"
+  },
+  "shaLOD": "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e",
+  "stats": {
+    "decoderProvided": false,
+    "preparedAndHttpPath": true,
+    "namedWick": "WickAnchor",
+    "mapSizes": [
+      512,
+      256,
+      256
+    ],
+    "realImportedOffDefaults": true,
+    "independentTextureDisposal": true,
+    "abortBeforeRequest": true,
+    "trianglesPerAsset": 3712
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/lantern.glb",
+    "/lantern.glb"
+  ],
+  "pageErrors": []
+}
