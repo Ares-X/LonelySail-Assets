@@ -121,6 +121,10 @@ async function buildStudio({directory = out} = {}) {
   const immutableOST = [...inputs.media.keys()].filter(url=>url.startsWith(ostCoverPrefix)||url.startsWith(ostAudioPrefix))
     .map(url=>'/' + url + '\n  Cache-Control: public, max-age=31536000, immutable\n').join('');
   write('_headers',Buffer.from('/\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex, nofollow\n/manifest.json\n  Cache-Control: no-cache\n/publication.json\n  Cache-Control: no-cache\n'+immutableOST));
+  if ([...inputs.media.keys()].some(url=>url.startsWith(ostAudioPrefix))) {
+    write('_worker.js',fs.readFileSync(path.join(__dirname,'asset-studio','ost-ranges.mjs')));
+    write('_routes.json',jsonBytes({version:1,include:['/'+ostAudioPrefix+'*'],exclude:[]}));
+  }
   const git=args=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
   const commit=process.env.GITHUB_SHA||git(['rev-parse','HEAD']);
   const manifest={commit,updatedAt:git(['show','-s','--format=%cI',commit]),assets:inputs.assets};

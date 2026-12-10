@@ -10,6 +10,6 @@
 node tools/asset-objects.cjs restore art/studio/soundtrack/v1-first-edition/audio/Sail_On_Lone_Sail_Instrumental.mp3
 ```
 
-现有 Asset Studio CI 将明确纳入公开播放的音频复制到同一 CDN 的 `/ost/audio/v1/<hash>.mp3`，封面继续使用 `/ost/covers/v1/<hash>.webp`。发布前验证完整响应哈希、Range 206 和 Wiki 实际播放；不是另建存储或分发服务。不会复制音频进游戏仓库、正式游戏素材清单、游戏首屏或离线包。旧游戏仓 [#515](https://github.com/Ares-X/LonelySail/pull/515) 仅用于定位已有版本，不覆盖历史。
+现有 Asset Studio CI 将明确纳入公开播放的音频复制到同一 CDN 的 `/ost/audio/v1/<hash>.mp3`，封面继续使用 `/ost/covers/v1/<hash>.webp`。现有 Pages 项目只在 OST MP3 路径处理单段 Range；模型、封面及其他路径继续走静态分发。发布前验证完整响应哈希、Range 206 和 Wiki 实际播放；不是另建存储或分发服务。不会复制音频进游戏仓库、正式游戏素材清单、游戏首屏或离线包。旧游戏仓 [#515](https://github.com/Ares-X/LonelySail/pull/515) 仅用于定位已有版本，不覆盖历史。
 
 14 首是剧情与少数特殊场景用的固定 OST；日常配乐仍由 JavaScript 和 Web Audio API 生成。这里不修改剧情和触发逻辑，也不宣称做过游戏实景混音验收。

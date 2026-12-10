@@ -71,6 +71,10 @@ test('Studio builds real catalog assets into an independent fingerprinted static
     assert.ok(headers.includes('/'+track.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
     assert.ok(!JSON.stringify(manifest).includes(track.url));
   }
+  const routes=JSON.parse(fs.readFileSync(path.join(directory,'_routes.json'),'utf8'));
+  assert.deepEqual(routes,{version:1,include:['/'+ostAudioPrefix+'*'],exclude:[]});
+  assert.equal(fs.readFileSync(path.join(directory,'_worker.js'),'utf8'),
+    fs.readFileSync(path.join(__dirname,'ost-ranges.mjs'),'utf8'));
   assert.ok(fs.existsSync(path.join(directory,'404.html')));
   const html=fs.readFileSync(path.join(directory,'index.html'),'utf8');
   const entry=html.match(/src="(static\/studio-[\w-]+\.js)"/);
@@ -179,4 +183,40 @@ test('the complete approved album publishes immutable audio without adding Studi
   const missing=structuredClone(i);delete missing[a[1].path];
   assert.throws(()=>ostAudioFiles(tracks,missing),/OST audio object/);
   assert.throws(()=>checkOstMP3(Buffer.from('<html>404</html>'),'invalid'),/Invalid OST MP3/);
+});
+
+
+test('OST Pages handler returns exact audio ranges and ignores unrelated paths',async()=>{
+  const {default:worker}=await import('./ost-ranges.mjs');
+  const url='https://assets.example/ost/audio/v1/'+'0'.repeat(64)+'.mp3';
+  const bytes=Buffer.from([0,1,2,3,4,5,6,7,8,9]);
+  const fixture={
+    last:undefined,
+    fetch(req) {
+      this.last=req;
+      if (new URL(req.url).pathname.endsWith('f.mp3')) return new Response(null,{status:404});
+      return new Response(req.method==='HEAD'?null:bytes,{status:200,headers:{
+        'content-length':String(bytes.length),'content-type':'audio/mpeg',
+        'cache-control':'public, max-age=31536000, immutable','etag':'"strong-tag"',
+        'access-control-allow-origin':'*'
+      }});
+    }
+  };
+  const get=(range,more={},to=url)=>worker.fetch(new Request(to,{headers:{range,...more}}),{ASSETS:fixture});
+  for (const [range,expect] of [['bytes=3-5',[3,4,5]],['bytes=7-',[7,8,9]],['bytes=-2',[8,9]],['bytes=8-999',[8,9]],['bytes=0-',[...bytes]]]) {
+    const result=await get(range);assert.equal(result.status,206);
+    assert.equal(result.headers.get('content-range'),'bytes '+expect[0]+'-'+expect.at(-1)+'/10');
+    assert.equal(result.headers.get('content-length'),String(expect.length));
+    assert.equal(result.headers.get('access-control-allow-origin'),'*');
+    assert.deepEqual([...new Uint8Array(await result.arrayBuffer())],expect);
+    assert.equal(fixture.last.headers.has('range'),false);
+  }
+  const out=await get('bytes=10-');assert.equal(out.status,416);assert.equal(out.headers.get('content-range'),'bytes */10');
+  assert.equal(out.headers.get('cache-control'),'no-store');
+  assert.equal((await get('bytes=2-3',{'if-range':'"wrong"'})).status,200);
+  assert.equal((await get('bytes=2-3',{'if-range':'"strong-tag"'})).status,206);
+  assert.equal((await get('bytes=1-2,6-7')).status,200);
+  assert.equal((await get('bytes=1-2',{},url.replace('0.mp3','f.mp3'))).status,404);
+  assert.equal((await get('bytes=1-2',{},'https://assets.example/media/unchanged.glb')).status,200);
+  assert.equal(fixture.last.headers.get('range'),'bytes=1-2');
 });

@@ -42,7 +42,7 @@ async function verify(deployment,full) {
   const previous=JSON.parse(fs.readFileSync(previousFile,'utf8'));
   const changed=[],unchanged=[];
   for(const [file,digest] of Object.entries(state.files)){
-    if (file==='_headers'||file==='404.html')continue;
+    if (['_headers','_worker.js','_routes.json','404.html'].includes(file)) continue;
     (digest===previous[file]?unchanged:changed).push([file,digest]);
   }
   const names=full?[...changed,...unchanged]:[...changed,...unchanged.filter(([name])=>name.startsWith('media/')||name.startsWith('releases/')).slice(0,3)];
