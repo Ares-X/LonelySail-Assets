@@ -287,6 +287,84 @@
     "bytes": 18568,
     "mime": "image/webp"
   },
+  "art/studio/soundtrack/v1-first-edition/audio/anchor-at-daybreak.mp3": {
+    "key": "sha256/6581046fe5da8fa2a6415123c8ab0b53fcc887e607cc4e7045478f15d09f5690.mp3",
+    "sha256": "6581046fe5da8fa2a6415123c8ab0b53fcc887e607cc4e7045478f15d09f5690",
+    "bytes": 4375651,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/rite-of-the-sunless-sea.mp3": {
+    "key": "sha256/733ddfde77c3d1a4e36373e6ef87d17c68eca41507759f182a104bedf99422e1.mp3",
+    "sha256": "733ddfde77c3d1a4e36373e6ef87d17c68eca41507759f182a104bedf99422e1",
+    "bytes": 4297284,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/sail-on-lone-sail.mp3": {
+    "key": "sha256/0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca.mp3",
+    "sha256": "0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca",
+    "bytes": 4944720,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/sails-against-the-horizon.mp3": {
+    "key": "sha256/6a60bc913b55eeb7bf11553f96271ad30267c2f1998908724f385c81e1576643.mp3",
+    "sha256": "6a60bc913b55eeb7bf11553f96271ad30267c2f1998908724f385c81e1576643",
+    "bytes": 4283491,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/salt-and-splintered-wood.mp3": {
+    "key": "sha256/b691b0591b58311d57efab0daf16aaf6cd5c73dd8d64e7386ae9b2a67808cd42.mp3",
+    "sha256": "b691b0591b58311d57efab0daf16aaf6cd5c73dd8d64e7386ae9b2a67808cd42",
+    "bytes": 4339289,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/salt-and-the-setting-sun.mp3": {
+    "key": "sha256/a5d46fea0e2032138b8570d881795bc1d6421e3a1488c99706c173e580e6e215.mp3",
+    "sha256": "a5d46fea0e2032138b8570d881795bc1d6421e3a1488c99706c173e580e6e215",
+    "bytes": 4322361,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/stars-below-the-surface.mp3": {
+    "key": "sha256/7dc72b803e1d35a16a2879df823269d23351b52f88e18cb02dd68938a56a549c.mp3",
+    "sha256": "7dc72b803e1d35a16a2879df823269d23351b52f88e18cb02dd68938a56a549c",
+    "bytes": 4340542,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-bronze-beneath-the-tide.mp3": {
+    "key": "sha256/ea1b68760a7276f23653e045ca6ff334c9f1e2fc7554727151b115c9de342804.mp3",
+    "sha256": "ea1b68760a7276f23653e045ca6ff334c9f1e2fc7554727151b115c9de342804",
+    "bytes": 4293522,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-candlelit-cabin.mp3": {
+    "key": "sha256/561fc6548a3960117289559a80771b5d108c6d09ecd8de93b9c5ee7fa0a9b268.mp3",
+    "sha256": "561fc6548a3960117289559a80771b5d108c6d09ecd8de93b9c5ee7fa0a9b268",
+    "bytes": 4311703,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-harbor-lantern.mp3": {
+    "key": "sha256/c9a32d8db009dd87e62fe4153aa40ae01a5458a45c045c54d345ddf0f15e8b2d.mp3",
+    "sha256": "c9a32d8db009dd87e62fe4153aa40ae01a5458a45c045c54d345ddf0f15e8b2d",
+    "bytes": 4268445,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-quiet-latitude.mp3": {
+    "key": "sha256/3e90f244c73c4f0be077300fa011947b76058f7a2c9458d7d7c1f6053608d487.mp3",
+    "sha256": "3e90f244c73c4f0be077300fa011947b76058f7a2c9458d7d7c1f6053608d487",
+    "bytes": 4245875,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-restless-main.mp3": {
+    "key": "sha256/0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f.mp3",
+    "sha256": "0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f",
+    "bytes": 3466488,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/tides-of-the-nameless.mp3": {
+    "key": "sha256/50944c5f071e9b3e0733bfb137c643ff749e7ff9d2f9ab54b6123d5ad2526faf.mp3",
+    "sha256": "50944c5f071e9b3e0733bfb137c643ff749e7ff9d2f9ab54b6123d5ad2526faf",
+    "bytes": 4266564,
+    "mime": "audio/mpeg"
+  },
   "art/studio/spiked-tentacle-monster/v1/model.glb": {
     "key": "sha256/c0760b50e40fa4ef802c3ab3b83cd5f22c222450d68aef7230a87a5a71d8fdde.glb",
     "sha256": "c0760b50e40fa4ef802c3ab3b83cd5f22c222450d68aef7230a87a5a71d8fdde",
