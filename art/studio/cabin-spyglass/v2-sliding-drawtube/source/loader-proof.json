@@ -1,0 +1,21 @@
+{
+  "match": false,
+  "tris": [
+    6964,
+    7412
+  ],
+  "controller": {
+    "independent": true,
+    "releaseIsolated": true,
+    "rejectsNaN": true
+  },
+  "vertices": [
+    26290,
+    6182
+  ],
+  "gl": 0,
+  "imagesEqual": [
+    false,
+    true
+  ]
+}

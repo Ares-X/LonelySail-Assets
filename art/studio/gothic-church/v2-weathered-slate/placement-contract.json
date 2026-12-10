@@ -1,0 +1,12 @@
+{
+  "asset": "optional independent static structure, not existing/official game terrain",
+  "axis": "+Y meters aligned to original scanned asset",
+  "visibleEntranceFaces": "+X",
+  "seatingAnchor": "GothicChurchSeat",
+  "seatingPosition": [0, -0.50146484375, 0],
+  "verifiedNativeFootPointPurpose": "wall and pier visual footing only; 21 local samples do not certify any walking surface",
+  "fixtureOmittedFromGLB": ["test shelf", "ocean", "fog"],
+  "navigationAndPlayerAccess": "not designed, not tested",
+  "voids": "some genuine holes retained, adjacent opaque scanned window intentionally unchanged",
+  "scope": "preview/install notes, no canonical scale, gameplay, detector, collider or map integration"
+}

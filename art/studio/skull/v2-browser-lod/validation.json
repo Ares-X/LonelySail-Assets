@@ -1,0 +1,385 @@
+{
+  "original": {
+    "path": "art/studio/skull/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "b54aafd9915c72cfb4aeafabaddecb1b5a58ffff61f32d7a7c6cbe5ce4bd100e",
+    "triangles": 1001262,
+    "bytes": 7599088
+  },
+  "geometry": {
+    "original": {
+      "sha256": "c5b806743907d5c27fff3e2e3c62feb4fc25af271deed9a0d372f906bdcffa59",
+      "bytes": 30799252,
+      "triangles": 1001262,
+      "vertices": 516766,
+      "normals": true,
+      "zeroArea": 174,
+      "minimumXYZ": [
+        -0.5,
+        -0.379974365234375,
+        -0.32818603515625
+      ],
+      "maximumXYZ": [
+        0.5,
+        0.3800048828125,
+        0.32818603515625
+      ]
+    },
+    "totalFocusedCavityRays": 5061,
+    "results": {
+      "model.glb": {
+        "sha256": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
+        "bytes": 3979848,
+        "triangles": 70000,
+        "vertices": 47099,
+        "normals": true,
+        "zeroArea": 0,
+        "minimumXYZ": [
+          -0.49957603216171265,
+          -0.37973305583000183,
+          -0.3280175030231476
+        ],
+        "maximumXYZ": [
+          0.49937039613723755,
+          0.379908949136734,
+          0.3280870020389557
+        ],
+        "cavities": {
+          "screenLeftOrbit": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.000446254014968872,
+            "maxFirstHitDeltaM": 0.0013994574546813965,
+            "deepCoreRays": 217,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightOrbit": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0004906475543975829,
+            "maxFirstHitDeltaM": 0.001414179801940918,
+            "deepCoreRays": 228,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenLeftNasal": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0007916927337646484,
+            "maxFirstHitDeltaM": 0.13625699281692505,
+            "deepCoreRays": 129,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightNasal": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0006651520729064938,
+            "maxFirstHitDeltaM": 0.11960184574127197,
+            "deepCoreRays": 83,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenLeftCheek": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0005244135856628417,
+            "maxFirstHitDeltaM": 0.20994096994400024,
+            "deepCoreRays": 152,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightCheek": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0005132436752319336,
+            "maxFirstHitDeltaM": 0.017575442790985107,
+            "deepCoreRays": 74,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "infraDentalRecess": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0008474707603454589,
+            "maxFirstHitDeltaM": 0.01328122615814209,
+            "deepCoreRays": 241,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          }
+        },
+        "originalOpenGapRays": 1005,
+        "openGapRaysRetained": 1004,
+        "deepCoreBlockedRays": 0
+      },
+      "lod-2.glb": {
+        "sha256": "5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b",
+        "bytes": 2382888,
+        "triangles": 48000,
+        "vertices": 33923,
+        "normals": true,
+        "zeroArea": 0,
+        "minimumXYZ": [
+          -0.4997650980949402,
+          -0.3836665153503418,
+          -0.3281361162662506
+        ],
+        "maximumXYZ": [
+          0.5006692409515381,
+          0.38014844059944153,
+          0.3295789957046509
+        ],
+        "cavities": {
+          "screenLeftOrbit": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0027203202247619625,
+            "maxFirstHitDeltaM": 0.46269160509109497,
+            "deepCoreRays": 217,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightOrbit": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0019944012165069576,
+            "maxFirstHitDeltaM": 0.5965510606765747,
+            "deepCoreRays": 228,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenLeftNasal": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0013259887695312497,
+            "maxFirstHitDeltaM": 0.17386728525161743,
+            "deepCoreRays": 129,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightNasal": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0015397965908050535,
+            "maxFirstHitDeltaM": 0.11960184574127197,
+            "deepCoreRays": 83,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenLeftCheek": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.002528804540634153,
+            "maxFirstHitDeltaM": 0.29152101278305054,
+            "deepCoreRays": 152,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "screenRightCheek": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.0019575119018554687,
+            "maxFirstHitDeltaM": 0.023885488510131836,
+            "deepCoreRays": 74,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          },
+          "infraDentalRecess": {
+            "tested": 723,
+            "common": 723,
+            "p95FirstHitDeltaM": 0.003062343597412109,
+            "maxFirstHitDeltaM": 0.5361113548278809,
+            "deepCoreRays": 241,
+            "deepCoreBlocked27mm": 0,
+            "deepCoreMissing": 0,
+            "sourceHitLost": 0,
+            "blockedRayYZX0X1": []
+          }
+        },
+        "originalOpenGapRays": 1005,
+        "openGapRaysRetained": 1002,
+        "deepCoreBlockedRays": 0
+      }
+    }
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 0.9993680411229323,
+          "meanRGBDelta": 2.8762793851128468
+        },
+        "far": {
+          "iou": 0.9965833436375351,
+          "meanRGBDelta": 6.541077313551095
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 0.9992354881469836,
+          "meanRGBDelta": 3.2613319676767176
+        },
+        "far": {
+          "iou": 0.9971348999987677,
+          "meanRGBDelta": 6.8620656273236404
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 0.9991779876040531,
+          "meanRGBDelta": 3.743876911151453
+        },
+        "far": {
+          "iou": 0.997016641121086,
+          "meanRGBDelta": 6.935895535362963
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 0.9993420023974566,
+          "meanRGBDelta": 3.0833034540456556
+        },
+        "far": {
+          "iou": 0.9971823470463449,
+          "meanRGBDelta": 5.216539089843232
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "other": {
+        "near": {
+          "iou": 0.9990542476738457,
+          "meanRGBDelta": 2.6271814464624477
+        },
+        "far": {
+          "iou": 0.9967522179974652,
+          "meanRGBDelta": 5.763921844665705
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 0.9991431534137423,
+          "meanRGBDelta": 3.162980523252109
+        },
+        "far": {
+          "iou": 0.996264159381323,
+          "meanRGBDelta": 5.689382907985446
+        },
+        "triangles": [
+          1001262,
+          70000,
+          48000
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "rejectedOriginal": "Error: THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files",
+    "error": 0,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "independent": true,
+    "activeAfterRelease": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 3
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
+        "bytes": 3979848,
+        "triangles": 70000
+      },
+      "/lod-2.glb": {
+        "hash": "5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b",
+        "bytes": 2382888,
+        "triangles": 48000
+      }
+    }
+  },
+  "gameIntegrated": false,
+  "fullReproductionIdentical": true,
+  "browserEnvironment": "Chromium 158.0.8127.0, Three r187, SwiftShader WebGL2, 768² independent test"
+}

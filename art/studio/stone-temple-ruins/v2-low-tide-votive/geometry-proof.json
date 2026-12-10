@@ -1,0 +1,111 @@
+{
+  "originalBounds": [
+    [
+      -0.388641357421875,
+      -0.390289306640625,
+      -0.5
+    ],
+    [
+      0.388671875,
+      0.390289306640625,
+      0.5
+    ]
+  ],
+  "nativeFaceWindingRetained": true,
+  "visibleFaceCornerPositionsUnchangedByTextureCorrection": true,
+  "nativeSeat": [
+    0,
+    -0.390289306640625,
+    0
+  ],
+  "isOpenFrontButBacked": true,
+  "outerStairsNotTraversalCertification": true,
+  "geometricTests": {
+    "open_front_recess_with_original_backing": {
+      "samples": 143,
+      "sourceConfirmed": 132,
+      "detailConfirmed": 132,
+      "sameAffirmativeSamples": 132,
+      "additionalAffirmative": 0,
+      "sourceDepthRange": [
+        -0.2533203919440371,
+        -0.2529296875
+      ],
+      "candidateDepthRange": [
+        -0.2533695563127939,
+        -0.2530185241118767
+      ],
+      "p95": 7.6738094995174e-05,
+      "max": 0.00012114214293884595
+    },
+    "seated_actual_side_jambs": {
+      "samples": 112,
+      "sourceConfirmed": 112,
+      "detailConfirmed": 112,
+      "sameAffirmativeSamples": 112,
+      "additionalAffirmative": 0,
+      "sourceDepthRange": [
+        0.10583583660992203,
+        0.11342514892502817
+      ],
+      "candidateDepthRange": [
+        0.10602769935382723,
+        0.11347279058340286
+      ],
+      "p95": 0.0001691711918808118,
+      "max": 0.00035899203419770265
+    },
+    "actual_top_cap_over_void": {
+      "samples": 45,
+      "sourceConfirmed": 45,
+      "detailConfirmed": 45,
+      "sameAffirmativeSamples": 45,
+      "additionalAffirmative": 0,
+      "sourceDepthRange": [
+        0.0726008817345959,
+        0.10407179029003044
+      ],
+      "candidateDepthRange": [
+        0.07275822078172939,
+        0.1040247889641572
+      ],
+      "p95": 0.0001617447002241812,
+      "max": 0.0009071723077213878
+    },
+    "native_rear_is_not_an_exit": {
+      "samples": 132,
+      "sourceConfirmed": 132,
+      "detailConfirmed": 132,
+      "sameAffirmativeSamples": 132,
+      "additionalAffirmative": 0,
+      "sourceDepthRange": [
+        -0.29339599609375,
+        -0.2928034501575116
+      ],
+      "candidateDepthRange": [
+        -0.2933783314012885,
+        -0.29277874087586786
+      ],
+      "p95": 6.561495454181218e-05,
+      "max": 0.00012190265622147312
+    },
+    "original_bearing_underside": {
+      "samples": 81,
+      "sourceConfirmed": 81,
+      "detailConfirmed": 81,
+      "sameAffirmativeSamples": 81,
+      "additionalAffirmative": 0,
+      "sourceDepthRange": [
+        -0.38934326171875,
+        -0.389312744140625
+      ],
+      "candidateDepthRange": [
+        -0.38933577934447283,
+        -0.3893137027437407
+      ],
+      "p95": 1.6130041544382134e-05,
+      "max": 2.1322828183012454e-05
+    }
+  },
+  "note": "Axis-aligned surface checks in both actual exported models; no scene collision, no human passage, no gameplay."
+}

@@ -1,0 +1,55 @@
+{
+  "fixedCamera": "transition neutral",
+  "wholeOverlap": {
+    "pixelPairs": 27350,
+    "meanMaxRgb255": 9.296088218688965,
+    "p95MaxRgb255": 32.0
+  },
+  "roofPrimaryRoi": [
+    425,
+    290,
+    485,
+    322
+  ],
+  "roof": {
+    "pixelPairs": 1920,
+    "meanMaxRgb255": 2.991666555404663,
+    "p95MaxRgb255": 5.0
+  },
+  "inherited_atlas_trial": {
+    "wholeOverlap": {
+      "pixelPairs": 27350,
+      "meanMaxRgb255": 10.351298332214355,
+      "p95MaxRgb255": 33.0
+    },
+    "roof": {
+      "pixelPairs": 1920,
+      "meanMaxRgb255": 10.714062690734863,
+      "p95MaxRgb255": 28.0
+    }
+  },
+  "vertex_color_trial": {
+    "wholeOverlap": {
+      "pixelPairs": 27346,
+      "meanMaxRgb255": 16.09789276123047,
+      "p95MaxRgb255": 51.0
+    },
+    "roof": {
+      "pixelPairs": 1920,
+      "meanMaxRgb255": 16.557811737060547,
+      "p95MaxRgb255": 36.0
+    }
+  },
+  "normal_only_trial": {
+    "wholeOverlap": {
+      "pixelPairs": 27350,
+      "meanMaxRgb255": 9.794698715209961,
+      "p95MaxRgb255": 32.0
+    },
+    "roof": {
+      "pixelPairs": 1920,
+      "meanMaxRgb255": 7.013020992279053,
+      "p95MaxRgb255": 18.0
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "stats": {
+    "decoderProvided": false,
+    "preparedAndHttpPath": true,
+    "namedWick": "WickAnchor",
+    "mapSizes": [
+      1024,
+      512,
+      512
+    ],
+    "realImportedOffDefaults": true,
+    "independentTextureDisposal": true,
+    "abortBeforeRequest": true
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/lantern.glb",
+    "/lantern.glb"
+  ],
+  "pageErrors": []
+}

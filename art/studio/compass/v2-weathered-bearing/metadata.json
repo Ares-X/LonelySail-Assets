@@ -1,0 +1,45 @@
+{
+  "triangles": 21962,
+  "faces": 21962,
+  "vertices": 12840,
+  "bytes": 916564,
+  "sha256": "75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2",
+  "textured": true,
+  "materialPrimitives": 5,
+  "images": [
+    {
+      "name": "Brushed Lathe Brass",
+      "width": 1024,
+      "height": 256,
+      "format": "JPEG"
+    },
+    {
+      "name": "Engraved Cold Dial",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "maps": [
+    "base",
+    "vertex-color"
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "size_m": {
+    "width": 1.0007259845733643,
+    "height": 0.8262999951839447,
+    "depth": 0.6679999828338623
+  },
+  "gltf": "glTF 2.0, Y-up, metres, self-contained",
+  "sourceSha256": "0c698bada552a02286339072c56b4f6d2ac398d5e1d5882ee2591db4f3c0471f",
+  "motion": {
+    "axis": "+Y",
+    "type": "rigid transform controlled by caller",
+    "node": "CompassNeedlePivot",
+    "north": "-Z",
+    "includesClip": false,
+    "noMagneticField": true
+  }
+}

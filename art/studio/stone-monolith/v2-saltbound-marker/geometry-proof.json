@@ -1,0 +1,24 @@
+{
+  ".": {
+    "oldVsDetail": {
+      "rays": 703,
+      "hitsInBoth": 703,
+      "nearOrFarUnpairedMiss": 0,
+      "rms": 0.0002637281296897469,
+      "median": 9.855465185423795e-05,
+      "p95": 0.00040863675758835965,
+      "max": 0.003362799309687581,
+      "throughSurfaceSlips": []
+    },
+    "detailVsDistance": {
+      "rays": 703,
+      "hitsInBoth": 703,
+      "nearOrFarUnpairedMiss": 0,
+      "rms": 0.0015746049304240493,
+      "median": 0.0007002404512880256,
+      "p95": 0.0031040619204194026,
+      "max": 0.01087262538813058,
+      "throughSurfaceSlips": []
+    }
+  }
+}

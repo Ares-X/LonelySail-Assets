@@ -1,0 +1,54 @@
+{
+  "triangles": 76000,
+  "vertices": 51559,
+  "faces": 76000,
+  "bytes": 3437868,
+  "sha256": "38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "occlusion"
+  ],
+  "images": [
+    {
+      "name": "Salt slaked granite and slate",
+      "width": 1536,
+      "height": 1536,
+      "format": "JPEG"
+    },
+    {
+      "name": "Carved chips and retained stone creases",
+      "width": 1536,
+      "height": 1536,
+      "format": "JPEG"
+    },
+    {
+      "name": "Retained stone cavities and tidal roughness",
+      "width": 768,
+      "height": 768,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "size_m": {
+    "width": 0.980216,
+    "depth": 0.789505,
+    "height": 0.483984,
+    "space": "glTF +Y local, no canon map scale"
+  },
+  "gltf": "Y-up, metres, standard GLB no external decoder",
+  "mount": "shore-inset-only",
+  "visualOnly": true,
+  "notes": "neutral art; gray headland and ocean in comparison only",
+  "lod": {
+    "file": "lod-distance.glb",
+    "triangles": 18000,
+    "vertices": 15767,
+    "bytes": 910576,
+    "sha256": "746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9"
+  }
+}

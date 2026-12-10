@@ -1,0 +1,203 @@
+{
+  "gl": 0,
+  "views": {
+    "front": {
+      "near": {
+        "iou": 0.9996858133506884,
+        "rgbaMargin": 106,
+        "meanChDelta": 4.35640112366102,
+        "lumaDelta": 0.45287182248720803,
+        "darkPixelFractionV1": 0.4544787450821014,
+        "darkPixelFractionV2": 0.4431217155210856
+      },
+      "far": {
+        "iou": 0.9987833185686892,
+        "rgbaMargin": 105,
+        "meanChDelta": 8.421381943032708,
+        "lumaDelta": 1.0403748955303014,
+        "darkPixelFractionV1": 0.4544227598201983,
+        "darkPixelFractionV2": 0.4256398093560118
+      },
+      "renderTriangles": [
+        98762,
+        27998,
+        7996
+      ],
+      "calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "quarter": {
+      "near": {
+        "iou": 0.9995861328973252,
+        "rgbaMargin": 63,
+        "meanChDelta": 4.509098156759203,
+        "lumaDelta": 0.08091956086597445,
+        "darkPixelFractionV1": 0.5049477001406296,
+        "darkPixelFractionV2": 0.4969564458678492
+      },
+      "far": {
+        "iou": 0.9987745598627507,
+        "rgbaMargin": 63,
+        "meanChDelta": 9.112246748802285,
+        "lumaDelta": -0.1958200410677582,
+        "darkPixelFractionV1": 0.5049794661190965,
+        "darkPixelFractionV2": 0.4861344969199179
+      },
+      "renderTriangles": [
+        98762,
+        27998,
+        7996
+      ],
+      "calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "rear": {
+      "near": {
+        "iou": 0.9996646096055809,
+        "rgbaMargin": 68,
+        "meanChDelta": 4.164878826056651,
+        "lumaDelta": -0.2656504352515701,
+        "darkPixelFractionV1": 0.7675357870559995,
+        "darkPixelFractionV2": 0.7667321660954909
+      },
+      "far": {
+        "iou": 0.9986952642734479,
+        "rgbaMargin": 68,
+        "meanChDelta": 8.562673348134853,
+        "lumaDelta": -2.1169847405224465,
+        "darkPixelFractionV1": 0.767627041271554,
+        "darkPixelFractionV2": 0.7683688502479613
+      },
+      "renderTriangles": [
+        98762,
+        27998,
+        7996
+      ],
+      "calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "end": {
+      "near": {
+        "iou": 0.9995803532331047,
+        "rgbaMargin": 71,
+        "meanChDelta": 2.92697908441519,
+        "lumaDelta": 0.36791810786493484,
+        "darkPixelFractionV1": 0.7555777953247517,
+        "darkPixelFractionV2": 0.755017720403254
+      },
+      "far": {
+        "iou": 0.9982862664308764,
+        "rgbaMargin": 70,
+        "meanChDelta": 6.393671296976854,
+        "lumaDelta": -0.45069032228429773,
+        "darkPixelFractionV1": 0.7556684550933411,
+        "darkPixelFractionV2": 0.7618330148463913
+      },
+      "renderTriangles": [
+        98762,
+        27998,
+        7996
+      ],
+      "calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "top": {
+      "near": {
+        "iou": 0.999699906023202,
+        "rgbaMargin": 30,
+        "meanChDelta": 3.928283759651029,
+        "lumaDelta": 0.23828805144429377,
+        "darkPixelFractionV1": 0.22289874886730363,
+        "darkPixelFractionV2": 0.2231451600082667
+      },
+      "far": {
+        "iou": 0.9983505772979457,
+        "rgbaMargin": 30,
+        "meanChDelta": 7.39935468647675,
+        "lumaDelta": -0.43200735402896917,
+        "darkPixelFractionV1": 0.22259339680418685,
+        "darkPixelFractionV2": 0.22913137194079236
+      },
+      "renderTriangles": [
+        98762,
+        27998,
+        7996
+      ],
+      "calls": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "aabb": {
+    "source": [
+      -0.49796006083488464,
+      0,
+      -0.323026329278946,
+      0.4983349740505218,
+      0.6350637674331665,
+      0.32314634323120117
+    ],
+    "near": [
+      -0.4979146718978882,
+      0,
+      -0.3230593204498291,
+      0.49833497405052185,
+      0.6350637674331665,
+      0.3230784833431244
+    ],
+    "far": [
+      -0.4987853169441223,
+      -0.0008971867500804365,
+      -0.3227207660675049,
+      0.4989127814769745,
+      0.6362462639808655,
+      0.32210448384284973
+    ]
+  },
+  "release": {
+    "geo": 1,
+    "mat": 1,
+    "tex": 3
+  },
+  "errors": [],
+  "glb": {
+    "/source.glb": {
+      "sha256": "7b245f2896d61262487ce9bb23b07c0dfad89057384fe25694ad2e631f485b2b",
+      "bytes": 14584108,
+      "triangles": 98762,
+      "vertices": 66369,
+      "skinCount": 0,
+      "animationCount": 0
+    },
+    "/model.glb": {
+      "sha256": "fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac",
+      "bytes": 3689836,
+      "triangles": 27998,
+      "vertices": 24448,
+      "skinCount": 0,
+      "animationCount": 0
+    },
+    "/lod-2.glb": {
+      "sha256": "b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00",
+      "bytes": 1254128,
+      "triangles": 7996,
+      "vertices": 9462,
+      "skinCount": 0,
+      "animationCount": 0
+    }
+  }
+}

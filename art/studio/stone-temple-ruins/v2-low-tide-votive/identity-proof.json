@@ -1,0 +1,56 @@
+{
+  "stone-temple-ruins": {
+    "sha256": "c4f5e3e9854dbe138e1086a0120da767491d4f90c73a1439fea14b592b03b097",
+    "bytes": 5778600,
+    "localExtents": [
+      [
+        -0.388656616,
+        -0.390289307,
+        -0.5
+      ],
+      [
+        0.388671875,
+        0.390304565,
+        0.5
+      ]
+    ],
+    "triangles": 939048,
+    "physicalRead": "single mostly roofed 3D vine-lined stone chapel/recess plus actual stair rows; no established gameplay purpose."
+  },
+  "forgotten-ruins": {
+    "sha256": "073c8e7ddb820ad725e17ff75806b3444ce971926cfd2112962eb0fbad458117",
+    "bytes": 19773792,
+    "localExtents": [
+      [
+        -0.489929199,
+        -0.241676331,
+        -0.394882202
+      ],
+      [
+        0.490264893,
+        0.242332458,
+        0.394775391
+      ]
+    ],
+    "triangles": 1851812,
+    "physicalRead": "dispersed open ruined colonnade and terraces, cut substrate; independent #465."
+  },
+  "ancient-altar": {
+    "sha256": "0e48ba9b457198f3143dda0c3876538f1a079b34a5a384a02523fec270fdeee5",
+    "bytes": 5332984,
+    "localExtents": [
+      [
+        -0.477859497,
+        -0.339370728,
+        -0.456283569
+      ],
+      [
+        0.5,
+        0.342315674,
+        0.477905273
+      ]
+    ],
+    "triangles": 965038,
+    "physicalRead": "cliff-embedded multi-arch shrine scene with foliage; independent #459."
+  }
+}

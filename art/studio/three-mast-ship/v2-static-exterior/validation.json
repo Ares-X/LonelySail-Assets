@@ -1,0 +1,277 @@
+{
+  "source": {
+    "path": "art/studio/three-mast-ship/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "005c9995e1b887e28f6833788c4504734e3da9c9ddfcd3fc400941b9080d5058",
+    "bytes": 6462284,
+    "triangles": 931450
+  },
+  "lockedSourceExterior": {
+    "coarseTriangles": 377611,
+    "outputTriangles": 109982,
+    "weldedPositionLockCount": 30255,
+    "removedDegenerateFaces": 0,
+    "removedDuplicateFaces": 17,
+    "blenderValidationCleaned": false,
+    "blenderValidationFacesRemoved": 0,
+    "builderVertices": 58658
+  },
+  "geometry": {
+    "sourceExpandedSha256": "c1c6d3ac66ad52d59157279476d31c9f31d187102cd4e7083db897c9238a124b",
+    "candidateSha256": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+    "triangles": 109982,
+    "candidateVertices": 75056,
+    "zeroAreaFaces": 0,
+    "views": {
+      "0.0": {
+        "exactRigMaskIoU": 0.9900053863187503,
+        "retainedThinMaskFraction": 0.9988864142538976,
+        "retainedOriginalMaskFraction": 0.9998193206456275,
+        "newOutsideOnePitch": 1,
+        "sourceThinCells": 2694,
+        "stockVisiblePeakY": 0.44079411764705895,
+        "candidateVisiblePeakY": 0.44079411764705895
+      },
+      "180.0": {
+        "exactRigMaskIoU": 0.9900053863187503,
+        "retainedThinMaskFraction": 0.9988864142538976,
+        "retainedOriginalMaskFraction": 0.9998193206456275,
+        "newOutsideOnePitch": 1,
+        "sourceThinCells": 2694,
+        "stockVisiblePeakY": 0.44079411764705895,
+        "candidateVisiblePeakY": 0.44079411764705895
+      },
+      "35.0": {
+        "exactRigMaskIoU": 0.9937814628368374,
+        "retainedThinMaskFraction": 0.9993238674780257,
+        "retainedOriginalMaskFraction": 0.999925686471222,
+        "newOutsideOnePitch": 0,
+        "sourceThinCells": 2958,
+        "stockVisiblePeakY": 0.45359803921568637,
+        "candidateVisiblePeakY": 0.45359803921568637
+      },
+      "145.0": {
+        "exactRigMaskIoU": 0.9919433490226011,
+        "retainedThinMaskFraction": 0.9997013142174432,
+        "retainedOriginalMaskFraction": 0.9999573706198311,
+        "newOutsideOnePitch": 0,
+        "sourceThinCells": 3348,
+        "stockVisiblePeakY": 0.45146405228758174,
+        "candidateVisiblePeakY": 0.45146405228758174
+      },
+      "-38.0": {
+        "exactRigMaskIoU": 0.9907418939677004,
+        "retainedThinMaskFraction": 0.9996884735202493,
+        "retainedOriginalMaskFraction": 0.9999582149423366,
+        "newOutsideOnePitch": 0,
+        "sourceThinCells": 3210,
+        "stockVisiblePeakY": 0.45146405228758174,
+        "candidateVisiblePeakY": 0.45146405228758174
+      },
+      "220.0": {
+        "exactRigMaskIoU": 0.9950749464668094,
+        "retainedThinMaskFraction": 1.0,
+        "retainedOriginalMaskFraction": 1.0,
+        "newOutsideOnePitch": 0,
+        "sourceThinCells": 2815,
+        "stockVisiblePeakY": 0.45146405228758174,
+        "candidateVisiblePeakY": 0.45146405228758174
+      }
+    },
+    "mastCorridors": {
+      "foremastCorridor": {
+        "stockVisibleRows": 158,
+        "retainedRows": 158,
+        "testedRows": 158,
+        "ZSpanM": [
+          0.192,
+          0.269
+        ],
+        "YSpanM": [
+          -0.177,
+          0.161
+        ]
+      },
+      "mainmastCorridor": {
+        "stockVisibleRows": 278,
+        "retainedRows": 278,
+        "testedRows": 278,
+        "ZSpanM": [
+          -0.046,
+          0.061
+        ],
+        "YSpanM": [
+          -0.177,
+          0.417
+        ]
+      },
+      "aftmastCorridor": {
+        "stockVisibleRows": 142,
+        "retainedRows": 142,
+        "testedRows": 142,
+        "ZSpanM": [
+          -0.388,
+          -0.242
+        ],
+        "YSpanM": [
+          -0.177,
+          0.127
+        ]
+      }
+    },
+    "screenGridHorizontalCells": 441,
+    "screenGridVerticalCells": 307,
+    "verticalStepM": 0.00213398692810457,
+    "horizontalStepM": 0.0024090909090909163,
+    "sourceBounds": [
+      [
+        -0.188629150390625,
+        -0.4381103515625,
+        -0.478515625
+      ],
+      [
+        0.1881256103515625,
+        0.454254150390625,
+        0.5
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -0.188629150390625,
+        -0.43810781836509705,
+        -0.478485107421875
+      ],
+      [
+        0.18760983645915985,
+        0.454254150390625,
+        0.50001060962677
+      ]
+    ]
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 0.9965671550297309,
+          "meanRGBDelta": 5.507960673350967
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 0.9940207087647659,
+          "meanRGBDelta": 6.115414710485133
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 0.9922906395791284,
+          "meanRGBDelta": 5.673657885961988
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 0.9962426770542588,
+          "meanRGBDelta": 3.5247302227490342
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "other": {
+        "near": {
+          "iou": 0.9951733474601212,
+          "meanRGBDelta": 4.463013347528637
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 0.9918167698263671,
+          "meanRGBDelta": 5.991348011717776
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      },
+      "distance": {
+        "near": {
+          "iou": 0.9923143102953829,
+          "meanRGBDelta": 5.804076835635705
+        },
+        "triangles": [
+          931450,
+          109982
+        ],
+        "calls": [
+          1,
+          1
+        ]
+      }
+    },
+    "rejectedOriginal": "Error: THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files",
+    "error": 0,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "independent": true,
+    "activeAfterRelease": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 1
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+        "bytes": 4119616,
+        "triangles": 109982
+      }
+    }
+  },
+  "fullReproductionIdentical": true,
+  "gameIntegrated": false,
+  "browserEnvironment": "Chromium 158.0.8127.0 / Three r187 / ANGLE SwiftShader software WebGL2, 768²"
+}

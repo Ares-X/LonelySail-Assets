@@ -1,0 +1,20 @@
+{
+  "view": "entry / neutral unchanged frame",
+  "cropXYXY": [
+    380,
+    304,
+    549,
+    535
+  ],
+  "maxRGBthreshold": 20,
+  "final": {
+    "iou": 0.9333292926844051,
+    "originalDarkPixels": 16143,
+    "candidateDarkPixels": 15755
+  },
+  "rejectedBeforeProjectedUv": {
+    "iou": 0.9176470588235294,
+    "originalDarkPixels": 16143,
+    "candidateDarkPixels": 15642
+  }
+}

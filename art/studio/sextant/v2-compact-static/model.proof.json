@@ -1,0 +1,74 @@
+{
+  "sourceSHA": "d884664fca06516c16621aa20d56f9c80a059aa66e892ffee65c8e00035b72a0",
+  "unchangedGeometryBuffers": [
+    {
+      "bufferView": 0,
+      "bytes": 209388,
+      "sha256": "bf394f2ef69962aea96f96bc9382fd48bd467ca30887ebce9678054c7a5c3262"
+    },
+    {
+      "bufferView": 1,
+      "bytes": 209388,
+      "sha256": "0c1dbd75ee5bf0312589ab02e84efe81733710983a02d8d9e9c3f3cc82ff297e"
+    },
+    {
+      "bufferView": 2,
+      "bytes": 139592,
+      "sha256": "f02e4d8bf2a532ce4eff253cdc8e4c9a80f81be5934dcd95ba510bec3626ba2c"
+    },
+    {
+      "bufferView": 3,
+      "bytes": 138936,
+      "sha256": "d2ff0b03ef9ae382df494a0a062597ec4fcd05a93c538f77136931664cfc1590"
+    }
+  ],
+  "images": [
+    {
+      "name": "Normal",
+      "before": [
+        2048,
+        2048
+      ],
+      "after": [
+        1024,
+        1024
+      ],
+      "beforeBytes": 444748,
+      "afterBytes": 438161,
+      "format": "JPEG"
+    },
+    {
+      "name": "Color",
+      "before": [
+        4096,
+        4096
+      ],
+      "after": [
+        2048,
+        2048
+      ],
+      "beforeBytes": 1138029,
+      "afterBytes": 853349,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "before": [
+        2048,
+        2048
+      ],
+      "after": [
+        512,
+        512
+      ],
+      "beforeBytes": 3481660,
+      "afterBytes": 291123,
+      "format": "PNG"
+    }
+  ],
+  "triangles": 23156,
+  "meshes": 1,
+  "beforeBytes": 5763420,
+  "afterBytes": 2281616,
+  "candidateSha256": "83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77"
+}

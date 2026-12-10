@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "sourceTriangles": 989908,
+    "candidateTriangles": 4962,
+    "instancesPlaced": 64,
+    "embedding": 0.005,
+    "maxMountWorldError": 5.842153554799122e-8,
+    "largestNormalXDeficit": 0.05823760797314936,
+    "borrowedMaterial": true
+  },
+  "frames": {
+    "old": {
+      "gl": 0,
+      "draws": 2,
+      "triangles": 1002466,
+      "isWebGL2": true
+    },
+    "new": {
+      "gl": 0,
+      "draws": 2,
+      "triangles": 17520,
+      "isWebGL2": true
+    },
+    "field-16": {
+      "gl": 0,
+      "draws": 2,
+      "triangles": 91950,
+      "isWebGL2": true
+    },
+    "field-64": {
+      "gl": 0,
+      "draws": 2,
+      "triangles": 330126,
+      "isWebGL2": true
+    }
+  },
+  "cleanup": {
+    "detached": true,
+    "accidentallyDestroyed": 0
+  },
+  "errors": []
+}

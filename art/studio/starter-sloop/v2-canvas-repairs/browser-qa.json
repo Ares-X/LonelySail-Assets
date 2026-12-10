@@ -1,0 +1,890 @@
+{
+  "from": "41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f",
+  "input": "7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5",
+  "browser": "158.0.8127.0",
+  "completed": true,
+  "releasedIndependent": true,
+  "aborted": true,
+  "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "holeCases": [
+    {
+      "variant": "old",
+      "weight": -1,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -1,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.95,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.95,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.9,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.9,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.85,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.85,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.8,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.8,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.75,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.75,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.7,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.7,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.65,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.65,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.6,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.6,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.55,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.55,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.5,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.5,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.45,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.45,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.4,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.4,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.35,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.35,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.3,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.3,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.25,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.25,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.2,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.2,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.15,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.15,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.1,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.1,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": -0.05,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": -0.05,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.05,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.05,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.1,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.1,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.15,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.15,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.2,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.2,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.25,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.25,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.3,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.3,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.35,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.35,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.4,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.4,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.45,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.45,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.5,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.5,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.55,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.55,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.6,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.6,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.65,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.65,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.7,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.7,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.75,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.75,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.8,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.8,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.85,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.85,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.9,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.9,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 0.95,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 0.95,
+      "totalHits": 0
+    },
+    {
+      "variant": "old",
+      "weight": 1,
+      "totalHits": 0
+    },
+    {
+      "variant": "bound",
+      "weight": 1,
+      "totalHits": 0
+    }
+  ],
+  "inventory": [
+    [
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 761
+      },
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 512
+      },
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 240
+      }
+    ],
+    [
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 761
+      },
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 512
+      },
+      {
+        "supported": [
+          1,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 240
+      }
+    ],
+    [
+      {
+        "supported": [
+          0,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 761
+      },
+      {
+        "supported": [
+          0,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 512
+      },
+      {
+        "supported": [
+          0,
+          0
+        ],
+        "roles": [
+          "WindPort",
+          "WindStarboard"
+        ],
+        "triangles": 240
+      }
+    ]
+  ],
+  "images": {
+    "before-face-star": {
+      "info": {
+        "frame": 1,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-face-star": {
+      "info": {
+        "frame": 2,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-face-rest": {
+      "info": {
+        "frame": 3,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-face-rest": {
+      "info": {
+        "frame": 4,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-face-port": {
+      "info": {
+        "frame": 5,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-face-port": {
+      "info": {
+        "frame": 6,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-star-star": {
+      "info": {
+        "frame": 7,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-star-star": {
+      "info": {
+        "frame": 8,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-star-rest": {
+      "info": {
+        "frame": 9,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-star-rest": {
+      "info": {
+        "frame": 10,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-star-port": {
+      "info": {
+        "frame": 11,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-star-port": {
+      "info": {
+        "frame": 12,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p0-star": {
+      "info": {
+        "frame": 13,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p0-star": {
+      "info": {
+        "frame": 14,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p0-rest": {
+      "info": {
+        "frame": 15,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p0-rest": {
+      "info": {
+        "frame": 16,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p0-port": {
+      "info": {
+        "frame": 17,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p0-port": {
+      "info": {
+        "frame": 18,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p1-star": {
+      "info": {
+        "frame": 19,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p1-star": {
+      "info": {
+        "frame": 20,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p1-rest": {
+      "info": {
+        "frame": 21,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p1-rest": {
+      "info": {
+        "frame": 22,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p1-port": {
+      "info": {
+        "frame": 23,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p1-port": {
+      "info": {
+        "frame": 24,
+        "calls": 6,
+        "triangles": 10368,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p2-star": {
+      "info": {
+        "frame": 25,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p2-star": {
+      "info": {
+        "frame": 26,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p2-rest": {
+      "info": {
+        "frame": 27,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p2-rest": {
+      "info": {
+        "frame": 28,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p2-port": {
+      "info": {
+        "frame": 29,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p2-port": {
+      "info": {
+        "frame": 30,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p3-star": {
+      "info": {
+        "frame": 31,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p3-star": {
+      "info": {
+        "frame": 32,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p3-rest": {
+      "info": {
+        "frame": 33,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p3-rest": {
+      "info": {
+        "frame": 34,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "before-p3-port": {
+      "info": {
+        "frame": 35,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    },
+    "after-p3-port": {
+      "info": {
+        "frame": 36,
+        "calls": 5,
+        "triangles": 10204,
+        "points": 0,
+        "lines": 0
+      },
+      "err": 0
+    }
+  }
+}

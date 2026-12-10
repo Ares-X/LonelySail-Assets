@@ -1,0 +1,428 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "hash": {
+    "original": "dce822fec7892e698560493cbc06cea7edc7e0829491984db72117546d5e0dd6",
+    "detail": "b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d",
+    "distance": "b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326"
+  },
+  "load": {
+    "model": {
+      "original": {
+        "tris": 935100,
+        "bounds": [
+          [
+            -0.383071899,
+            -0.499328613,
+            -0.37411499
+          ],
+          [
+            0.381469727,
+            0.5,
+            0.37121582
+          ]
+        ],
+        "seat": null,
+        "textures": [
+          2048,
+          0,
+          0
+        ]
+      },
+      "detail": {
+        "tris": 55999,
+        "bounds": [
+          [
+            -0.38297292590141296,
+            -0.49934548139572144,
+            -0.3740606904029846
+          ],
+          [
+            0.3815650939941406,
+            0.4999561309814453,
+            0.3709554672241211
+          ]
+        ],
+        "seat": [
+          0,
+          -0.49932861328125,
+          0
+        ],
+        "textures": [
+          1024,
+          1024,
+          512
+        ]
+      },
+      "distance": {
+        "tris": 10499,
+        "bounds": [
+          [
+            -0.38183528184890747,
+            -0.49973157048225403,
+            -0.3754582703113556
+          ],
+          [
+            0.38153961300849915,
+            0.49936434626579285,
+            0.3698109984397888
+          ]
+        ],
+        "seat": [
+          0,
+          -0.49932861328125,
+          0
+        ],
+        "textures": [
+          512,
+          0,
+          0
+        ]
+      }
+    },
+    "independentDisposal": [
+      0,
+      1
+    ],
+    "packedColor": [
+      0.6274509803921569,
+      0.9921568627450981
+    ],
+    "decoderUsedForCandidate": false
+  },
+  "scenes": {
+    "neutral": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 935100,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 55999,
+          "calls": 1
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 10499,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 161854,
+        "union": 162146,
+        "sourcePixels": 161995,
+        "candidatePixels": 162005,
+        "iou": 0.9981991538490003
+      },
+      "detailVsDistance": {
+        "both": 160861,
+        "union": 162671,
+        "sourcePixels": 162005,
+        "candidatePixels": 161527,
+        "iou": 0.9888732472290697
+      }
+    },
+    "close": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 935100,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 55999,
+          "calls": 1
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 10499,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 206951,
+        "union": 207284,
+        "sourcePixels": 207125,
+        "candidatePixels": 207110,
+        "iou": 0.998393508423226
+      },
+      "detailVsDistance": {
+        "both": 205889,
+        "union": 207927,
+        "sourcePixels": 207110,
+        "candidatePixels": 206706,
+        "iou": 0.9901984831214802
+      }
+    },
+    "back": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 935100,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 55999,
+          "calls": 1
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 10499,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 158294,
+        "union": 158593,
+        "sourcePixels": 158453,
+        "candidatePixels": 158434,
+        "iou": 0.9981146708871136
+      },
+      "detailVsDistance": {
+        "both": 157368,
+        "union": 159145,
+        "sourcePixels": 158434,
+        "candidatePixels": 158079,
+        "iou": 0.9888340821263627
+      }
+    },
+    "grain": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 935100,
+          "calls": 1
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 55999,
+          "calls": 1
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 10499,
+          "calls": 1
+        }
+      },
+      "sourceVsDetail": {
+        "both": 361033,
+        "union": 361688,
+        "sourcePixels": 361318,
+        "candidatePixels": 361403,
+        "iou": 0.9981890469133617
+      },
+      "detailVsDistance": {
+        "both": 359351,
+        "union": 363124,
+        "sourcePixels": 361403,
+        "candidatePixels": 361072,
+        "iou": 0.989609609940406
+      }
+    },
+    "fog": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 938027,
+          "calls": 15
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 58926,
+          "calls": 15
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 13426,
+          "calls": 15
+        }
+      },
+      "sourceVsDetail": {
+        "both": 120808,
+        "union": 121108,
+        "sourcePixels": 120948,
+        "candidatePixels": 120968,
+        "iou": 0.9975228721471744
+      },
+      "detailVsDistance": {
+        "both": 120073,
+        "union": 121619,
+        "sourcePixels": 120968,
+        "candidatePixels": 120724,
+        "iou": 0.987288170433896
+      }
+    },
+    "vista": {
+      "draw": {
+        "original": {
+          "gl": 0,
+          "renderTris": 938027,
+          "calls": 15
+        },
+        "detail": {
+          "gl": 0,
+          "renderTris": 58926,
+          "calls": 15
+        },
+        "distance": {
+          "gl": 0,
+          "renderTris": 13426,
+          "calls": 15
+        }
+      },
+      "sourceVsDetail": {
+        "both": 22111,
+        "union": 22176,
+        "sourcePixels": 22150,
+        "candidatePixels": 22137,
+        "iou": 0.9970689033189033
+      },
+      "detailVsDistance": {
+        "both": 21976,
+        "union": 22239,
+        "sourcePixels": 22137,
+        "candidatePixels": 22078,
+        "iou": 0.9881739286838437
+      }
+    }
+  },
+  "errors": [],
+  "requests": [
+    "/",
+    "/review.js",
+    "/original.glb",
+    "/model.glb",
+    "/model-lod.glb",
+    "/model.glb"
+  ],
+  "seating": [
+    {
+      "x": -0.094,
+      "z": -0.094,
+      "embedding": 0.026057981449868872
+    },
+    {
+      "x": -0.094,
+      "z": -0.049,
+      "embedding": 0.029711168224520912
+    },
+    {
+      "x": -0.094,
+      "z": 0,
+      "embedding": 0.026763567570953273
+    },
+    {
+      "x": -0.094,
+      "z": 0.049,
+      "embedding": 0.02481608375544725
+    },
+    {
+      "x": -0.094,
+      "z": 0.094,
+      "embedding": 0.02445060467343818
+    },
+    {
+      "x": -0.049,
+      "z": -0.094,
+      "embedding": 0.023394423839583123
+    },
+    {
+      "x": -0.049,
+      "z": -0.049,
+      "embedding": 0.02650095223624621
+    },
+    {
+      "x": -0.049,
+      "z": 0,
+      "embedding": 0.027866442595597618
+    },
+    {
+      "x": -0.049,
+      "z": 0.049,
+      "embedding": 0.026980676999206255
+    },
+    {
+      "x": -0.049,
+      "z": 0.094,
+      "embedding": 0.02777351247552584
+    },
+    {
+      "x": 0,
+      "z": -0.094,
+      "embedding": 0.029678793927700953
+    },
+    {
+      "x": 0,
+      "z": -0.049,
+      "embedding": 0.027013784254531936
+    },
+    {
+      "x": 0,
+      "z": 0,
+      "embedding": 0.028971757889650063
+    },
+    {
+      "x": 0,
+      "z": 0.049,
+      "embedding": 0.026501279713073256
+    },
+    {
+      "x": 0,
+      "z": 0.094,
+      "embedding": 0.024350574799257785
+    },
+    {
+      "x": 0.049,
+      "z": -0.094,
+      "embedding": 0.022181092753213616
+    },
+    {
+      "x": 0.049,
+      "z": -0.049,
+      "embedding": 0.03127968419789917
+    },
+    {
+      "x": 0.049,
+      "z": 0,
+      "embedding": 0.029715375582643477
+    },
+    {
+      "x": 0.049,
+      "z": 0.049,
+      "embedding": 0.02660769084594028
+    },
+    {
+      "x": 0.049,
+      "z": 0.094,
+      "embedding": 0.028852741384362002
+    },
+    {
+      "x": 0.094,
+      "z": -0.094,
+      "embedding": 0.033335779835974855
+    },
+    {
+      "x": 0.094,
+      "z": -0.049,
+      "embedding": 0.023906593801113707
+    },
+    {
+      "x": 0.094,
+      "z": 0,
+      "embedding": 0.03040532464459833
+    },
+    {
+      "x": 0.094,
+      "z": 0.049,
+      "embedding": 0.02015480793308083
+    },
+    {
+      "x": 0.094,
+      "z": 0.094,
+      "embedding": 0.025762308264427547
+    }
+  ]
+}

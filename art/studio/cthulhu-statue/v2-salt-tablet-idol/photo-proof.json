@@ -1,0 +1,41 @@
+{
+  "method": "uncorrected luminance high-pass diagnostics on a fixed camera; not a color equivalence or physical depth proof",
+  "scores": {
+    "central_native_incisions": {
+      "prior": {
+        "highPassSimilarity": 0.9259106524767868,
+        "featureThresholdPixels": 35389,
+        "highPassAbsDeltaP95": 13.063957900423318
+      },
+      "reprojected": {
+        "highPassSimilarity": 0.9424689767610801,
+        "featureThresholdPixels": 35389,
+        "highPassAbsDeltaP95": 12.01822503265923
+      }
+    },
+    "left_inner_wear_band": {
+      "prior": {
+        "highPassSimilarity": 0.9247253686924832,
+        "featureThresholdPixels": 8937,
+        "highPassAbsDeltaP95": 12.775348682657691
+      },
+      "reprojected": {
+        "highPassSimilarity": 0.9300953059349366,
+        "featureThresholdPixels": 8937,
+        "highPassAbsDeltaP95": 13.228544738056463
+      }
+    },
+    "plinth_seam_guard": {
+      "prior": {
+        "highPassSimilarity": 0.9199646470762666,
+        "featureThresholdPixels": 7383,
+        "highPassAbsDeltaP95": 10.132164082020909
+      },
+      "reprojected": {
+        "highPassSimilarity": 0.9046391910179914,
+        "featureThresholdPixels": 7383,
+        "highPassAbsDeltaP95": 10.382532215206856
+      }
+    }
+  }
+}

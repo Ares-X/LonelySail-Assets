@@ -1,0 +1,44 @@
+{
+  "sourceGeometry": "near-static.blend",
+  "triangles": 35988,
+  "points": 18030,
+  "upperCurl": {
+    "selectedWeldedVertices": 522,
+    "eligibleWeldedVertices": 774,
+    "seedPoint": [
+      -0.08883751183748245,
+      0.4542931616306305,
+      -0.18656669557094574
+    ],
+    "geodesicBoundaryVertices": 31,
+    "maxGeodesicDistance": 0.41463310202764736,
+    "peakDisplacementSourceUnits": 0.051177180653075374,
+    "movedVertices": 490
+  },
+  "lowerHook": {
+    "selectedWeldedVertices": 430,
+    "eligibleWeldedVertices": 501,
+    "seedPoint": [
+      0.009849919937551022,
+      -0.3772238492965698,
+      -0.3964199125766754
+    ],
+    "geodesicBoundaryVertices": 22,
+    "maxGeodesicDistance": 0.42481239752576355,
+    "peakDisplacementSourceUnits": 0.058014562915243435,
+    "movedVertices": 408
+  },
+  "originalNonAdjacentPairsInActiveArea": 0,
+  "activeTriangles": 1842,
+  "sampledPoses": 74,
+  "attempts": [
+    {
+      "amplitudeScale": 1.0,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.8715990361963488,
+      "maxEdgeRatio": 1.1736272942013286
+    }
+  ],
+  "selected": 1.0
+}

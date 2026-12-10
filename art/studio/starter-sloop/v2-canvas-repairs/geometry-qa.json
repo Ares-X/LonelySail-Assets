@@ -1,0 +1,524 @@
+{
+  "model": "7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5",
+  "signedGlobalWeights": [
+    -1,
+    1
+  ],
+  "posedNearestGapsMm": {
+    "-1.0": {
+      "original": {
+        "patch": {
+          "p50": 12.705171716500043,
+          "p95": 47.86361318903484,
+          "max": 63.49551834932483
+        },
+        "saddle": {
+          "p50": 10.566155416075649,
+          "p95": 16.843106744339913,
+          "max": 34.12197784084344
+        },
+        "frayTipsAndRoots": {
+          "p50": 14.684747616010336,
+          "p95": 45.54940904446268,
+          "max": 75.59787698001199
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 11.498215011211716,
+          "p95": 14.060542978773569,
+          "max": 15.121895210134149
+        },
+        "saddle": {
+          "p50": 11.778621195494509,
+          "p95": 16.632566138041078,
+          "max": 20.130201876607636
+        },
+        "frayTipsAndRoots": {
+          "p50": 14.684747616010336,
+          "p95": 45.54940904446268,
+          "max": 75.59787698001199
+        }
+      }
+    },
+    "-0.75": {
+      "original": {
+        "patch": {
+          "p50": 12.540534238654438,
+          "p95": 40.507207090594605,
+          "max": 52.35602806464754
+        },
+        "saddle": {
+          "p50": 10.576799408087489,
+          "p95": 16.623627564184655,
+          "max": 31.583625759952312
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.905557072326895,
+          "p95": 45.57998493599794,
+          "max": 68.136027677875
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 11.563014688166465,
+          "p95": 14.122192672333341,
+          "max": 15.129338819484028
+        },
+        "saddle": {
+          "p50": 11.848273935220593,
+          "p95": 16.623627564184655,
+          "max": 20.5117204322726
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.905557072326895,
+          "p95": 45.57998493599794,
+          "max": 68.136027677875
+        }
+      }
+    },
+    "-0.5": {
+      "original": {
+        "patch": {
+          "p50": 12.487030662699969,
+          "p95": 32.14148255260819,
+          "max": 40.094181396788954
+        },
+        "saddle": {
+          "p50": 10.66900537702053,
+          "p95": 16.611739258740737,
+          "max": 28.382287698667206
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.367942859394379,
+          "p95": 43.471131839791994,
+          "max": 55.20611874284936
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 11.820436967285337,
+          "p95": 14.439136364501719,
+          "max": 15.13190046039634
+        },
+        "saddle": {
+          "p50": 12.25279126330464,
+          "p95": 16.52304828900601,
+          "max": 20.87153726019446
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.367942859394379,
+          "p95": 43.471131839791994,
+          "max": 55.20611874284936
+        }
+      }
+    },
+    "-0.25": {
+      "original": {
+        "patch": {
+          "p50": 12.471560055040998,
+          "p95": 22.536483127633083,
+          "max": 27.155351008953364
+        },
+        "saddle": {
+          "p50": 11.96756984658446,
+          "p95": 16.458405557588183,
+          "max": 25.391315739117
+        },
+        "frayTipsAndRoots": {
+          "p50": 11.051228641686365,
+          "p95": 42.822130039339406,
+          "max": 46.95459426707091
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.034993510802781,
+          "p95": 14.588017938945656,
+          "max": 15.129572688622742
+        },
+        "saddle": {
+          "p50": 12.46380194591784,
+          "p95": 16.261898197550252,
+          "max": 21.204572380096508
+        },
+        "frayTipsAndRoots": {
+          "p50": 11.051228641686365,
+          "p95": 42.822130039339406,
+          "max": 46.95459426707091
+        }
+      }
+    },
+    "0.0": {
+      "original": {
+        "patch": {
+          "p50": 12.227889637407483,
+          "p95": 14.591670982381395,
+          "max": 15.122362612793658
+        },
+        "saddle": {
+          "p50": 12.673247070103349,
+          "p95": 16.30490860232623,
+          "max": 21.50565933619336
+        },
+        "frayTipsAndRoots": {
+          "p50": 8.514913740810549,
+          "p95": 42.66516229732657,
+          "max": 47.25127383960429
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.227889637407483,
+          "p95": 14.591670982381395,
+          "max": 15.122362612793658
+        },
+        "saddle": {
+          "p50": 12.673247070103349,
+          "p95": 16.30490860232623,
+          "max": 21.50565933619336
+        },
+        "frayTipsAndRoots": {
+          "p50": 8.514913740810549,
+          "p95": 42.66516229732657,
+          "max": 47.25127383960429
+        }
+      }
+    },
+    "0.25": {
+      "original": {
+        "patch": {
+          "p50": 12.180683866664484,
+          "p95": 22.208011459317515,
+          "max": 26.635984669881367
+        },
+        "saddle": {
+          "p50": 12.116661976976516,
+          "p95": 15.98463733392603,
+          "max": 18.644394928500077
+        },
+        "frayTipsAndRoots": {
+          "p50": 11.761659391250625,
+          "p95": 42.68639107967733,
+          "max": 47.57483197657611
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.303343187551103,
+          "p95": 14.653251518657175,
+          "max": 15.192687884818984
+        },
+        "saddle": {
+          "p50": 12.884558621968129,
+          "p95": 16.340180753578306,
+          "max": 21.76972091973396
+        },
+        "frayTipsAndRoots": {
+          "p50": 11.761659391250625,
+          "p95": 42.68639107967733,
+          "max": 47.57483197657611
+        }
+      }
+    },
+    "0.5": {
+      "original": {
+        "patch": {
+          "p50": 11.995977210831935,
+          "p95": 31.14370205570182,
+          "max": 38.64797237929411
+        },
+        "saddle": {
+          "p50": 10.924580543441508,
+          "p95": 16.183385456974143,
+          "max": 18.63715386867651
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.361123069139389,
+          "p95": 42.871175973002565,
+          "max": 47.924709576117685
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.444633770370388,
+          "p95": 14.780495646106598,
+          "max": 15.16454656113002
+        },
+        "saddle": {
+          "p50": 13.098891251995592,
+          "p95": 16.108990338892134,
+          "max": 21.991970664188788
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.361123069139389,
+          "p95": 42.871175973002565,
+          "max": 47.924709576117685
+        }
+      }
+    },
+    "0.75": {
+      "original": {
+        "patch": {
+          "p50": 12.274257694007819,
+          "p95": 40.31949469388862,
+          "max": 50.170908006334585
+        },
+        "saddle": {
+          "p50": 10.592457822945342,
+          "p95": 16.299001075239367,
+          "max": 18.626065855675872
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.466392909899,
+          "p95": 44.67664297810925,
+          "max": 52.895691726726845
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.408038688527899,
+          "p95": 14.759612180607128,
+          "max": 15.189767600267874
+        },
+        "saddle": {
+          "p50": 13.302456792540305,
+          "p95": 16.41283296429084,
+          "max": 22.168127964851855
+        },
+        "frayTipsAndRoots": {
+          "p50": 12.466392909899,
+          "p95": 44.67664297810925,
+          "max": 52.895691726726845
+        }
+      }
+    },
+    "1.0": {
+      "original": {
+        "patch": {
+          "p50": 12.459455228108364,
+          "p95": 49.221290316413906,
+          "max": 61.050071782401226
+        },
+        "saddle": {
+          "p50": 10.569903489966578,
+          "p95": 16.30331799685625,
+          "max": 18.611124937782
+        },
+        "frayTipsAndRoots": {
+          "p50": 15.199310124238671,
+          "p95": 45.89196635139649,
+          "max": 64.06739319838645
+        }
+      },
+      "bound": {
+        "patch": {
+          "p50": 12.313139244554401,
+          "p95": 14.632390725326447,
+          "max": 15.16457006420139
+        },
+        "saddle": {
+          "p50": 13.160698825671808,
+          "p95": 16.57538850351569,
+          "max": 22.294630502176368
+        },
+        "frayTipsAndRoots": {
+          "p50": 15.199310124238671,
+          "p95": 45.89196635139649,
+          "max": 64.06739319838645
+        }
+      }
+    }
+  },
+  "analyticProjectionClearance": {
+    "patch\u2192canvas": {
+      "projectedTrianglePairs": 3246,
+      "testPlaneVertices": 11002,
+      "restGlobalMinSignedClearMm": -139.88695647369317,
+      "originalMinSignedAcrossWeightsMm": -175.3843829386412,
+      "boundMinSignedAcrossWeightsMm": -144.3654079806452,
+      "originalNewCrossingVertices": 1381,
+      "boundNewCrossingVertices": 0,
+      "originalNewCrossingTriPairs": 554,
+      "boundNewCrossingTriPairs": 0,
+      "problemPairs": [],
+      "eitherSideOriginal": 562,
+      "eitherSideBound": 0,
+      "initiallyDisjointOriginal": 538,
+      "initiallyDisjointBound": 0,
+      "originalMaxAbsoluteDriftMm": 62.734446755966815,
+      "boundMaxAbsoluteDriftMm": 34.48391670441116
+    },
+    "saddle\u2192canvas": {
+      "projectedTrianglePairs": 860,
+      "testPlaneVertices": 2772,
+      "restGlobalMinSignedClearMm": -168.23556965765752,
+      "originalMinSignedAcrossWeightsMm": -193.28426084065853,
+      "boundMinSignedAcrossWeightsMm": -171.7398033441867,
+      "originalNewCrossingVertices": 216,
+      "boundNewCrossingVertices": 0,
+      "originalNewCrossingTriPairs": 89,
+      "boundNewCrossingTriPairs": 0,
+      "problemPairs": [],
+      "eitherSideOriginal": 91,
+      "eitherSideBound": 0,
+      "initiallyDisjointOriginal": 83,
+      "initiallyDisjointBound": 0,
+      "originalMaxAbsoluteDriftMm": 59.7302536241816,
+      "boundMaxAbsoluteDriftMm": 36.40738794136482
+    },
+    "saddle\u2192patch": {
+      "projectedTrianglePairs": 340,
+      "testPlaneVertices": 1254,
+      "restGlobalMinSignedClearMm": -90.83110802930528,
+      "originalMinSignedAcrossWeightsMm": -91.03899006465659,
+      "boundMinSignedAcrossWeightsMm": -91.63830413232918,
+      "originalNewCrossingVertices": 0,
+      "boundNewCrossingVertices": 0,
+      "originalNewCrossingTriPairs": 0,
+      "boundNewCrossingTriPairs": 0,
+      "problemPairs": [],
+      "eitherSideOriginal": 0,
+      "eitherSideBound": 0,
+      "initiallyDisjointOriginal": 0,
+      "initiallyDisjointBound": 0,
+      "originalMaxAbsoluteDriftMm": 4.090234444275232,
+      "boundMaxAbsoluteDriftMm": 3.7536230831487
+    },
+    "fray\u2192canvas": {
+      "projectedTrianglePairs": 224,
+      "testPlaneVertices": 804,
+      "restGlobalMinSignedClearMm": -1.2316492323470085,
+      "originalMinSignedAcrossWeightsMm": -36.21178122691844,
+      "boundMinSignedAcrossWeightsMm": -36.21178122691844,
+      "originalNewCrossingVertices": 114,
+      "boundNewCrossingVertices": 114,
+      "originalNewCrossingTriPairs": 35,
+      "boundNewCrossingTriPairs": 35,
+      "problemPairs": [
+        [
+          180,
+          585
+        ],
+        [
+          180,
+          636
+        ],
+        [
+          181,
+          585
+        ],
+        [
+          181,
+          636
+        ],
+        [
+          182,
+          585
+        ],
+        [
+          182,
+          636
+        ],
+        [
+          183,
+          585
+        ],
+        [
+          183,
+          636
+        ],
+        [
+          184,
+          588
+        ],
+        [
+          185,
+          588
+        ],
+        [
+          185,
+          638
+        ],
+        [
+          186,
+          638
+        ],
+        [
+          187,
+          638
+        ],
+        [
+          189,
+          614
+        ],
+        [
+          192,
+          597
+        ],
+        [
+          192,
+          598
+        ],
+        [
+          193,
+          597
+        ],
+        [
+          193,
+          598
+        ],
+        [
+          194,
+          646
+        ],
+        [
+          194,
+          648
+        ]
+      ],
+      "eitherSideOriginal": 35,
+      "eitherSideBound": 35,
+      "initiallyDisjointOriginal": 35,
+      "initiallyDisjointBound": 35,
+      "originalMaxAbsoluteDriftMm": 38.89910209115475,
+      "boundMaxAbsoluteDriftMm": 38.89910209115475
+    }
+  },
+  "maxConservativeDeviationFromAuthoredLiftMm": {
+    "patch": 3.51930594574602,
+    "saddle": 0.431562208697164,
+    "freeRelative": 35.99620086714647
+  },
+  "originalFringeMotionRetainedByteExact": false,
+  "signedGeometryShapes": {
+    "1": {
+      "original": {
+        "edgeRatioMin": 0.7235069851739255,
+        "edgeRatioMax": 1.4084744891788907,
+        "minAreaRatio": 0.9417565458105278,
+        "negativeNormalDotCounts": 0
+      },
+      "bound": {
+        "edgeRatioMin": 0.7860098932686802,
+        "edgeRatioMax": 1.2985252872556317,
+        "minAreaRatio": 0.9034402559326691,
+        "negativeNormalDotCounts": 0
+      }
+    },
+    "2": {
+      "original": {
+        "edgeRatioMin": 0.7275194846086186,
+        "edgeRatioMax": 1.4290452107296734,
+        "minAreaRatio": 0.7405849599190721,
+        "negativeNormalDotCounts": 0
+      },
+      "bound": {
+        "edgeRatioMin": 0.7275194846086186,
+        "edgeRatioMax": 1.4290452107296734,
+        "minAreaRatio": 0.7405849599190721,
+        "negativeNormalDotCounts": 0
+      }
+    }
+  }
+}

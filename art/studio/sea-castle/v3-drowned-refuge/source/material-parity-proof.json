@@ -1,0 +1,29 @@
+[
+  {
+    "view": 0,
+    "pixels": 47305,
+    "silhouetteIoU": 1.0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "max": 0,
+    "over5": 0
+  },
+  {
+    "view": 1,
+    "pixels": 46487,
+    "silhouetteIoU": 1.0,
+    "mean": 4.3022780562307744e-05,
+    "p95": 0.0,
+    "max": 1,
+    "over5": 0
+  },
+  {
+    "view": 2,
+    "pixels": 46696,
+    "silhouetteIoU": 1.0,
+    "mean": 0.0,
+    "p95": 0.0,
+    "max": 0,
+    "over5": 0
+  }
+]

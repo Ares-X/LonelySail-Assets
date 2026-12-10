@@ -608,5 +608,1278 @@
         "kind": "preview"
       }
     ]
+  },
+  {
+    "id": "sea-castle",
+    "version": "v3-drowned-refuge",
+    "title": "海堡 · 沉潮遗所",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "issue": 445,
+    "description": "断塔、冷灰绿潮蚀片岩及半淹石门。中远景静态遗迹候选，真实装载与雾海独立预览通过，未接入游戏。",
+    "model": "art/studio/sea-castle/v3-drowned-refuge/model.glb",
+    "images": [
+      {
+        "file": "art/studio/sea-castle/v3-drowned-refuge/preview-tide.webp",
+        "label": "雾海实际预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sea-castle/v3-drowned-refuge/preview-ab-tide.webp",
+        "label": "同机位雾海对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sea-castle/v3-drowned-refuge/preview-ab-harbor.webp",
+        "label": "同机位中性光对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sea-castle/v3-drowned-refuge/preview-harbor.webp",
+        "label": "原色与结构",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sea-castle/v3-drowned-refuge/preview-rear.webp",
+        "label": "背面预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "deep-sea-fish",
+    "version": "v2-swim",
+    "title": "深海鱼 · 游动 V2",
+    "category": "creatures",
+    "status": "待集成",
+    "publish": false,
+    "issue": 445,
+    "description": "2.4 万／7,000 面两档，真实尾部及胸鳍游动。原生 WebGPU 局部绘制及切档验证通过；未接入正式关卡。",
+    "model": "art/studio/deep-sea-fish/v2-swim/model.glb",
+    "images": [
+      {
+        "file": "art/studio/deep-sea-fish/v2-swim/preview.webp",
+        "label": "近景实绘",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/deep-sea-fish/v2-swim/preview-compare.webp",
+        "label": "原版与两级细节对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/deep-sea-fish/v2-swim/preview-swim.webp",
+        "label": "游动四帧",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/deep-sea-fish/v2-swim/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "starter-sloop",
+    "version": "v1-weathered",
+    "title": "开局破帆小船",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "issue": 445,
+    "description": "作者原小船的开局做旧候选。贯通裂帆、手缝补片、实装补板、独立换色和装卸旧桶；用当前项目加载器完成本地测试，尚未替换游戏开局船。",
+    "model": "art/studio/starter-sloop/v1-weathered/model.glb",
+    "images": [
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview.webp",
+        "label": "整船实绘",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview-ab.webp",
+        "label": "同机位原版对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview-cloth-ab.webp",
+        "label": "破帆和手缝补片近景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview-hull-ab.webp",
+        "label": "实装补板近景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview-wind.webp",
+        "label": "双向受风局部实绘",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v1-weathered/preview-rain.webp",
+        "label": "雨雾灯塔 · 独立氛围实绘",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "starter-sloop",
+    "version": "v2-canvas-repairs",
+    "title": "开局破帆小船 · 补布随风修复",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "issue": 445,
+    "description": "沿用 v1 破帆和旧木外观。只修补布及针脚的双向受风形态，原主帆、破口、毛边和船体不变；不替换游戏开局船。",
+    "model": "art/studio/starter-sloop/v2-canvas-repairs/model.glb",
+    "images": [
+      {
+        "file": "art/studio/starter-sloop/v2-canvas-repairs/preview.webp",
+        "label": "整船实绘",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v2-canvas-repairs/preview-compare.webp",
+        "label": "原版与修复版同机位近景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v2-canvas-repairs/preview-wind.webp",
+        "label": "双向风压与破口实绘",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "oil-lantern",
+    "version": "v2-storm-wick",
+    "title": "暴风油灯 · 可控灯芯",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "暗青铜、烟熏玻璃、实体灯芯与受控点亮。默认熄灭，解除 Meshopt 依赖，独立同光照及游戏装载器验证通过，未接入游戏。",
+    "model": "art/studio/oil-lantern/v2-storm-wick/model.glb",
+    "images": [
+      {
+        "file": "art/studio/oil-lantern/v2-storm-wick/preview-ab-day.webp",
+        "label": "固定日光 · 原版与新版",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/oil-lantern/v2-storm-wick/preview-switch-night.webp",
+        "label": "固定夜景 · 原版、熄灭、点亮",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/oil-lantern/v2-storm-wick/preview-candidate-day-off.webp",
+        "label": "暗青铜与烟熏玻璃",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/oil-lantern/v2-storm-wick/preview-candidate-night-on.webp",
+        "label": "点亮后的真实灯芯",
+        "kind": "preview"
+      }
+    ],
+    "issue": 445
+  },
+  {
+    "id": "humpback-whale",
+    "version": "v2-swim",
+    "title": "座头鲸 · 双档游动 V2",
+    "category": "creatures",
+    "status": "待集成",
+    "publish": false,
+    "issue": 445,
+    "description": "按原始鲸体与色纹制作两档慢游。尾叶竖向起伏、胸鳍可调、实际游戏加载器和独立动画验证通过。未替换游戏内座头鲸。",
+    "model": "art/studio/humpback-whale/v2-swim/model.glb",
+    "images": [
+      {
+        "file": "art/studio/humpback-whale/v2-swim/preview.webp",
+        "label": "近景实绘",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/humpback-whale/v2-swim/preview-compare.webp",
+        "label": "同视角原版与两档",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/humpback-whale/v2-swim/preview-swim.webp",
+        "label": "游动四个时相",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/humpback-whale/v2-swim/preview-shadow.webp",
+        "label": "独立投影测试",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/humpback-whale/v2-swim/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "barnacles",
+    "version": "v2-tide-colony",
+    "title": "潮线藤壶群",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "34 个钙壳分岔群落实体，潮线岩面或旧船壳小型静态候选。4962 三角面近档、2324 三角面远档，实际装载与实例绘制验证；未接入游戏。",
+    "model": "art/studio/barnacles/v2-tide-colony/model.glb",
+    "images": [
+      {
+        "file": "art/studio/barnacles/v2-tide-colony/preview-colony.webp",
+        "label": "湿岩表面近看",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/barnacles/v2-tide-colony/preview-ab.webp",
+        "label": "同机位原版/新模型",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/barnacles/v2-tide-colony/preview-field.webp",
+        "label": "实际 64 组近档实例",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/barnacles/v2-tide-colony/preview-field-lod.webp",
+        "label": "实际 64 组远档实例",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/barnacles/v2-tide-colony/lod-1.glb"
+      }
+    ]
+  },
+  {
+    "id": "wooden-pier",
+    "version": "v2-tideweather",
+    "title": "潮蚀木栈桥",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "端架镂空、双悬链绳栏和闭合悬灯吊环的旧木栈桥。8354 面、1 个图元，实际装载与通行净空验证通过；未接入地图。",
+    "model": "art/studio/wooden-pier/v2-tideweather/model.glb",
+    "images": [
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-structure.webp",
+        "label": "端架、双绳栏与木面",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-ab.webp",
+        "label": "同尺度原版对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-tide-ab.webp",
+        "label": "潮面同机位试装",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-walk.webp",
+        "label": "甲板磨耗及悬挂方式",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-hanger.webp",
+        "label": "闭合灯环细节",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/wooden-pier/v2-tideweather/preview-far.webp",
+        "label": "远视点",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "dagon",
+    "version": "v2-tideworn-idol",
+    "title": "达贡石像 · 潮蚀玄武岩",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "祭坛静态石像。保留卷尾、背鳍、肩纹与眼眶，以玄武岩、盐蚀及潮藻替代原蓝色生物材质；无骨骼，不接入既有剧情。",
+    "model": "art/studio/dagon/v2-tideworn-idol/model.glb",
+    "images": [
+      {
+        "file": "art/studio/dagon/v2-tideworn-idol/preview.webp",
+        "kind": "preview",
+        "label": "海雾 · 实渲"
+      },
+      {
+        "file": "art/studio/dagon/v2-tideworn-idol/preview-ab.webp",
+        "kind": "preview",
+        "label": "原版与石像 · 同相机"
+      },
+      {
+        "file": "art/studio/dagon/v2-tideworn-idol/preview-fog-ab.webp",
+        "kind": "preview",
+        "label": "原版与石像 · 同相机海雾"
+      },
+      {
+        "file": "art/studio/dagon/v2-tideworn-idol/preview-cheek.webp",
+        "kind": "preview",
+        "label": "眼下石纹 · 实渲裁切"
+      },
+      {
+        "file": "art/studio/dagon/v2-tideworn-idol/preview-lod-ab.webp",
+        "kind": "preview",
+        "label": "近 / 远模型 · 同相机"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/dagon/v2-tideworn-idol/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "stone-monolith",
+    "version": "v2-saltbound-marker",
+    "title": "潮站旧碑 · 盐蚀玄武岩",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "静态小型潮站碑；保留原版航海浮雕和轮廓。适合独立遗迹，不替换深渊独石、海蚀柱或其他现有地点。",
+    "model": "art/studio/stone-monolith/v2-saltbound-marker/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/preview.webp",
+        "label": "局部海雾 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/preview-ab.webp",
+        "label": "原版与候选 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/preview-fog-ab.webp",
+        "label": "原版与候选 · 同相机海雾",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/preview-relief.webp",
+        "label": "原版浮雕保留 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/preview-lod-ab.webp",
+        "label": "两档模型 · 同相机",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/stone-monolith/v2-saltbound-marker/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "ancient-altar",
+    "version": "v2-tidal-cliff-shrine",
+    "title": "潮砾崖龛 · 古老祭坛外景",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "贴崖石砌、台阶和拱室保留，原裁盒外坡实做层理与潮蚀。静态遗迹外景，不开放行走或替代现有叙事地点。",
+    "model": "art/studio/ancient-altar/v2-tidal-cliff-shrine/model.glb",
+    "images": [
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview.webp",
+        "label": "局部海雾 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-ab.webp",
+        "label": "原版与崖龛 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-rear-ab.webp",
+        "label": "原裁盒后侧与重建层理 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-fog-ab.webp",
+        "label": "原版与候选 · 同相机海雾",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-detail.webp",
+        "label": "拱廊台阶 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-lod-ab.webp",
+        "label": "近远档 · 同相机",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/ancient-altar/v2-tidal-cliff-shrine/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "compass",
+    "version": "v2-weathered-bearing",
+    "title": "风蚀铜罗盘 · 独立指针",
+    "status": "待审核",
+    "category": "props",
+    "publish": false,
+    "description": "实体舱内航具，旧铜盒、氧化盖、清晰读数和有实际轴心的独立针。接受外部盘面读数，不替代 HUD 或导航。",
+    "model": "art/studio/compass/v2-weathered-bearing/model.glb",
+    "images": [
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview.webp",
+        "label": "舱台灯色 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview-ab.webp",
+        "label": "翻盖与针 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview-top-ab.webp",
+        "label": "针与刻度 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview-cabin-ab.webp",
+        "label": "舱内台面 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview-headings.webp",
+        "label": "0、90、180、270° · 分别实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/compass/v2-weathered-bearing/preview-rear.webp",
+        "label": "背盖凸台 · 实渲",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "sextant",
+    "version": "v2-compact-static",
+    "title": "六分仪 · 保真轻量静态版",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原 23,156 面完整几何，仅压三张贴图。观测筒会干涉拟议指数臂，保持静态装饰；不接入导航，不把现有数字当真实角度。",
+    "model": "art/studio/sextant/v2-compact-static/model.glb",
+    "images": [
+      {
+        "file": "art/studio/sextant/v2-compact-static/preview.webp",
+        "label": "黄铜外观 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sextant/v2-compact-static/preview-ab.webp",
+        "label": "原版与轻量版 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sextant/v2-compact-static/preview-engraving-ab.webp",
+        "label": "刻纹近景 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/sextant/v2-compact-static/preview-dusk-ab.webp",
+        "label": "暮光 · 同相机",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "treasure-chest",
+    "version": "v2-saltworn-static",
+    "title": "宝箱 · 盐蚀船用静态版",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "封闭船用静态陈设，保留拱盖、锁扣及铆钉；盐蚀近景及远景两个档位。不带开箱动作或玩法。",
+    "model": "art/studio/treasure-chest/v2-saltworn-static/model.glb",
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/treasure-chest/v2-saltworn-static/lod-2.glb"
+      }
+    ],
+    "images": [
+      {
+        "file": "art/studio/treasure-chest/v2-saltworn-static/preview.webp",
+        "label": "接地预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/treasure-chest/v2-saltworn-static/preview-compare.webp",
+        "label": "同机位三档对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/treasure-chest/v2-saltworn-static/preview-detail.webp",
+        "label": "锁扣和铆钉近景",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "ruined-lighthouse",
+    "version": "v2-dormant-coast-tower",
+    "title": "断潮哨塔 · 静态破灯塔",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "原剥落灰泥、露砖、真窗洞和碎石保留。阴湿盐痕和不透光死灯房，只做静态远岸废弃塔，不替换灯岬或引航。",
+    "model": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/model.glb",
+    "images": [
+      {
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview.webp",
+        "label": "海雾岸景 · 实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-ab.webp",
+        "label": "原版与候选 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-fog-ab.webp",
+        "label": "同机位海雾",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-grain-ab.webp",
+        "label": "剥落灰泥和原底碎石 · 同相机",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-lod-ab.webp",
+        "label": "远景两档 · 同相机",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "low",
+        "file": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "kraken",
+    "version": "v2-drift",
+    "title": "海怪 · 双须漂动",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": false,
+    "description": "沿用蓝黑皮肤与吸盘的海怪，有两条实际触须末端及 8 秒漂动循环，含独立远档；非克苏鲁，未接入游戏或水动力。",
+    "model": "art/studio/kraken/v2-drift/model.glb",
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/kraken/v2-drift/lod-2.glb"
+      }
+    ],
+    "images": [
+      {
+        "file": "art/studio/kraken/v2-drift/preview.webp",
+        "label": "实际贴图渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/kraken/v2-drift/preview-compare.webp",
+        "label": "原件和近远档实渲",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/kraken/v2-drift/preview-motion.webp",
+        "label": "四个真实动作时相",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "forgotten-ruins",
+    "version": "v2-ebb-colonnade",
+    "title": "遗忘废墟 · 退潮柱廊",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "嵌入岸岩的静态柱廊与石阶。含两档和独立锚点；非正式地标，不支持进入。",
+    "model": "art/studio/forgotten-ruins/v2-ebb-colonnade/model.glb",
+    "images": [
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-ab.webp",
+        "label": "原版/新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-mount-ab.webp",
+        "label": "原版/新版本同一岸岩测试布景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-fog-ab.webp",
+        "label": "海雾布景对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-grain-ab.webp",
+        "label": "近景柱纹对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-lod-ab.webp",
+        "label": "距离双档对照",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/forgotten-ruins/v2-ebb-colonnade/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "gothic-church",
+    "version": "v2-weathered-slate",
+    "title": "哥特教堂 · 岸雾礼拜堂",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "冷灰湿板岩和斑驳盐石的静态礼拜堂。保留原窗拱、近远两档和墙脚锚；不是可进入建筑或正式地标。",
+    "model": "art/studio/gothic-church/v2-weathered-slate/model.glb",
+    "images": [
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview-ab.webp",
+        "label": "原版/新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview-gable-ab.webp",
+        "label": "实有花窗和拱口对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview-fog-ab.webp",
+        "label": "同一海岸测试布景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview-side-ab.webp",
+        "label": "原版/新版本侧壁",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/gothic-church/v2-weathered-slate/preview-lod-ab.webp",
+        "label": "实景距近远两档对照",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/gothic-church/v2-weathered-slate/lod-distance.glb"
+      }
+    ]
+  },
+  {
+    "id": "one-eyed-aberration",
+    "version": "v2-gaze",
+    "title": "独眼触须异形 · 转视",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": false,
+    "description": "原眼面轻微左看、右看、抬眼和低头。保留原闭合网格，不增加眨眼或独立眼球；近远两档。",
+    "model": "art/studio/one-eyed-aberration/v2-gaze/model.glb",
+    "images": [
+      {
+        "file": "art/studio/one-eyed-aberration/v2-gaze/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/one-eyed-aberration/v2-gaze/preview-compare.webp",
+        "label": "原版与近远两档同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/one-eyed-aberration/v2-gaze/preview-gaze.webp",
+        "label": "原眼面实绘四方向",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/one-eyed-aberration/v2-gaze/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "spiked-tentacle-monster",
+    "version": "v2-crest",
+    "title": "尖刺触须海怪 · 竖棘",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": false,
+    "description": "可抬起头部上方的刺钩，主体保持原位；近远两档。不是克苏鲁或巨型乌贼，也非全身绑定。",
+    "model": "art/studio/spiked-tentacle-monster/v2-crest/model.glb",
+    "images": [
+      {
+        "file": "art/studio/spiked-tentacle-monster/v2-crest/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/spiked-tentacle-monster/v2-crest/preview-compare.webp",
+        "label": "原版与近远两档同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/spiked-tentacle-monster/v2-crest/preview-crest.webp",
+        "label": "刺钩起伏实绘",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/spiked-tentacle-monster/v2-crest/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "two-mast-ship",
+    "version": "v2-fore-ensign",
+    "title": "二帆船 · 前桅旗",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "description": "原有旗布独立，实绑索保留前缘，可按表观风摆动或单独改色，非白鹭或黑珍珠替换。",
+    "model": "art/studio/two-mast-ship/v2-fore-ensign/model.glb",
+    "images": [
+      {
+        "file": "art/studio/two-mast-ship/v2-fore-ensign/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/two-mast-ship/v2-fore-ensign/preview-ab.webp",
+        "label": "原版与新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/two-mast-ship/v2-fore-ensign/preview-hoist-ab.webp",
+        "label": "原版悬空旗与新结绳同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/two-mast-ship/v2-fore-ensign/preview-motion.webp",
+        "label": "同机位反向表观风",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/two-mast-ship/v2-fore-ensign/preview-dusk-ab.webp",
+        "label": "同一测试海面夜雾",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "symmetrical-whale",
+    "version": "v2-glide-trim",
+    "title": "对称巨鲸 · 滑行配平",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原蓝鲸轮廓和喉褶，尾鳍和两侧胸鳍独立调整滑行姿态。不是座头鲸游动或游戏浮力。",
+    "model": "art/studio/symmetrical-whale/v2-glide-trim/model.glb",
+    "images": [
+      {
+        "file": "art/studio/symmetrical-whale/v2-glide-trim/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/symmetrical-whale/v2-glide-trim/preview-compare.webp",
+        "label": "原版与近远版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/symmetrical-whale/v2-glide-trim/preview-trim.webp",
+        "label": "滑行和侧倾实绘",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/symmetrical-whale/v2-glide-trim/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "stone-wood-dock",
+    "version": "v2-brine-pile-landing",
+    "title": "石木码头 · 盐潮登陆台",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "真实石脚的 L 形旧木登陆台。复原灰色占位木板材质，保留原支撑和窄缝；不是可行走碰撞体。",
+    "model": "art/studio/stone-wood-dock/v2-brine-pile-landing/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-ab.webp",
+        "label": "原版/新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-top-ab.webp",
+        "label": "原灰甲板对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-fog-ab.webp",
+        "label": "同一临时退潮岸岩布景",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-entry-ab.webp",
+        "label": "同一临时接岸座",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-seam-ab.webp",
+        "label": "细缝同机位近景",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "tentacle-statue",
+    "version": "v2-salt-edge",
+    "title": "触须石碑 · 盐雾",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原有刻纹、苔藓和石座，只在基座和外侧雨痕增加受海雾侵蚀的旧化层；近远两档。",
+    "model": "art/studio/tentacle-statue/v2-salt-edge/model.glb",
+    "images": [
+      {
+        "file": "art/studio/tentacle-statue/v2-salt-edge/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/tentacle-statue/v2-salt-edge/preview-compare.webp",
+        "label": "原版和近远档同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/tentacle-statue/v2-salt-edge/preview-finish.webp",
+        "label": "同网格材质前后实绘",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/tentacle-statue/v2-salt-edge/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "stone-temple-ruins",
+    "version": "v2-low-tide-votive",
+    "title": "覆藤石祠 · 低潮壁龛",
+    "category": "structures",
+    "status": "待审核",
+    "publish": false,
+    "description": "覆藤有顶的石祠；阶梯通向有背墙的真实凹龛，不是贯通路线或其他遗址替换。",
+    "model": "art/studio/stone-temple-ruins/v2-low-tide-votive/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-temple-ruins/v2-low-tide-votive/preview.webp",
+        "label": "独立同模型渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-ab.webp",
+        "label": "原版/新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-portal-ab.webp",
+        "label": "原门龛背墙与浮雕",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-fog-ab.webp",
+        "label": "同一退潮工装和海雾",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "skull",
+    "version": "v2-browser-lod",
+    "title": "头骨遗物 · 浏览器双档",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原旧骨材质和眼窝鼻孔深度，用无需额外解码器的浏览器近、远两档。静态素材，不作碰撞体。",
+    "model": "art/studio/skull/v2-browser-lod/model.glb",
+    "images": [
+      {
+        "file": "art/studio/skull/v2-browser-lod/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/skull/v2-browser-lod/preview-compare.webp",
+        "label": "原版和近远档同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/skull/v2-browser-lod/preview-apertures.webp",
+        "label": "原眼窝与鼻孔同机位细节",
+        "kind": "preview"
+      }
+    ],
+    "lods": [
+      {
+        "level": "lod2",
+        "file": "art/studio/skull/v2-browser-lod/lod-2.glb"
+      }
+    ]
+  },
+  {
+    "id": "cthulhu-statue",
+    "version": "v2-salt-tablet-idol",
+    "title": "克苏鲁石像 · 潮痕石板",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原石板凹刻、翼脊和环雕底座的轻量独立版；不是活动克苏鲁或触须柱，未接入游戏。",
+    "model": "art/studio/cthulhu-statue/v2-salt-tablet-idol/model.glb",
+    "images": [
+      {
+        "file": "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview.webp",
+        "label": "独立同模型渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-ab.webp",
+        "label": "原版/新版本同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-tablet-ab.webp",
+        "label": "同一原刻石碑特写",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-fog-ab.webp",
+        "label": "同一海雾、地台工装",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "copper-lantern",
+    "version": "v2-bail-mount",
+    "title": "铜船灯 · 固定挂架",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原八角灯体和铜锈；附独立可拆的挂架源码，不是可点亮油灯替换。",
+    "model": "art/studio/copper-lantern/v2-bail-mount/model.glb",
+    "images": [
+      {
+        "file": "art/studio/copper-lantern/v2-bail-mount/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/copper-lantern/v2-bail-mount/preview-compare.webp",
+        "label": "原版同机位",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/copper-lantern/v2-bail-mount/preview-mount.webp",
+        "label": "独立固定架和原提环",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "three-mast-ship",
+    "version": "v2-static-exterior",
+    "title": "浅帆三桅船 · 远景外观",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "description": "保持原浅色帆、桅杆和船壳轮廓，只作为远景静态船型；不含操帆、碰撞或可通行甲板。",
+    "model": "art/studio/three-mast-ship/v2-static-exterior/model.glb",
+    "images": [
+      {
+        "file": "art/studio/three-mast-ship/v2-static-exterior/preview.webp",
+        "label": "独立渲染",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/three-mast-ship/v2-static-exterior/preview-compare.webp",
+        "label": "原版同机位与细桅特写",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/three-mast-ship/v2-static-exterior/preview-distance.webp",
+        "label": "同距离同布景实绘",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "three-mast-ship",
+    "version": "v3-seated-pennant",
+    "title": "浅帆三桅船 · 尾旗杆试装",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "description": "在原船尾栏木上实装短旗杆与三道绑绳，保留原金尾旗、浅帆和船壳。静态外观候选；没有改原版本或接入游戏。",
+    "model": "art/studio/three-mast-ship/v3-seated-pennant/model.glb",
+    "images": [
+      {
+        "file": "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-whole.png",
+        "label": "同机位全船及复原",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-close.png",
+        "label": "尾旗杆与绑绳近景",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "rope-handled-chest",
+    "version": "v2-optional-lift",
+    "title": "绳柄船箱 · 可抬取箱盖",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "原港口船箱的可抬取候选。保留原箱身，盖底加贴合支承。通过港口货具模块与邻件检测，未替换游戏素材。",
+    "author": "James Ray Cock / Jurita Burger",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "model": "art/studio/rope-handled-chest/v2-optional-lift/model.glb",
+    "images": [
+      {
+        "file": "art/studio/rope-handled-chest/v2-optional-lift/preview.webp",
+        "label": "导出模型同机位对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/rope-handled-chest/v2-optional-lift/preview-harbour-ab.webp",
+        "label": "原港口货具模块本地渲染",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "landing-net",
+    "version": "v2-pouch-motion",
+    "title": "港口抄网 · 可下垂的网袋",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "原版弯木和麻绳抄网的独立形变候选；原静止外观保留。尚未替换起航港或玩家实际抄网。",
+    "author": "Tevy",
+    "license": "CC0-1.0",
+    "source": "https://tevy.dev/models/fishing-landing-net",
+    "model": "art/studio/landing-net/v2-pouch-motion/model.glb",
+    "images": [
+      {
+        "file": "art/studio/landing-net/v2-pouch-motion/preview.webp",
+        "label": "实际网袋形变预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/landing-net/v2-pouch-motion/preview-rest-fit.webp",
+        "label": "港口静止落位对照",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "cabin-spyglass",
+    "version": "v2-sliding-drawtube",
+    "title": "丹霞舱内望远镜 · 独立伸缩镜筒",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留木托架和旧铜壳，附可独立拉出的真实套筒。尚未接入正式船舱或望远镜相机逻辑。",
+    "author": "Grab3D",
+    "license": "CC0-1.0",
+    "source": "https://grab3d.com/models/props/spyglass/",
+    "model": "art/studio/cabin-spyglass/v2-sliding-drawtube/model.glb",
+    "images": [
+      {
+        "file": "art/studio/cabin-spyglass/v2-sliding-drawtube/preview.webp",
+        "label": "伸缩前后实渲",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "delivery-crate",
+    "version": "v2-linked-latch",
+    "title": "起航港交接箱 · 先解扣再开盖",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原贴图和三件模型。铜扣先向外让开，再开盖，尚未接入游戏交互。",
+    "author": "James Ray Cock / Poly Haven",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "model": "art/studio/delivery-crate/v2-linked-latch/model.glb",
+    "images": [
+      {
+        "file": "art/studio/delivery-crate/v2-linked-latch/preview.webp",
+        "label": "合盖、解扣和开盖实渲",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "old-oak-bucket",
+    "version": "v2-swinging-bail",
+    "title": "港口铁箍旧橡木桶 · 活动提手",
+    "category": "props",
+    "status": "待审核",
+    "publish": false,
+    "description": "保留原桶身、铁箍和贴图，修提手两端并允许在原扣耳上双向摆动。尚未接入游戏。",
+    "author": "Tevy",
+    "license": "CC0-1.0",
+    "source": "https://tevy.dev/models/old-oak-bucket",
+    "model": "art/studio/old-oak-bucket/v2-swinging-bail/model.glb",
+    "images": [
+      {
+        "file": "art/studio/old-oak-bucket/v2-swinging-bail/preview.webp",
+        "label": "本地前后摆动实渲",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "oak-barrel",
+    "version": "v2-removable-lid",
+    "title": "橡木桶 · 可拆盖",
+    "category": "props",
+    "status": "待集成",
+    "publish": false,
+    "description": "码头橡木桶原贴图保留；独立厚盖可上提，动态阴影待接线。",
+    "model": "art/studio/oak-barrel/v2-removable-lid/model.glb",
+    "images": [
+      {
+        "file": "art/studio/oak-barrel/v2-removable-lid/preview.webp",
+        "label": "提盖独立预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/oak-barrel/v2-removable-lid/preview-installed.webp",
+        "label": "原码头槽位对照",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "produce-crate",
+    "version": "v2-pickable-apple",
+    "title": "码头果箱 · 可拾取苹果",
+    "category": "props",
+    "status": "待集成",
+    "publish": false,
+    "description": "顶层苹果单独抬起，原材质保留；正式拾取逻辑待接线。",
+    "model": "art/studio/produce-crate/v2-pickable-apple/model.glb",
+    "images": [
+      {
+        "file": "art/studio/produce-crate/v2-pickable-apple/preview.webp",
+        "label": "抬起与实例隔离",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/produce-crate/v2-pickable-apple/preview-closed.webp",
+        "label": "原位复位与对照",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/produce-crate/v2-pickable-apple/preview-cargo-slot.webp",
+        "label": "码头槽位：原位／抬起",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "cabin-spyglass",
+    "version": "v2-liftable-lens",
+    "title": "丹霞舱内单筒望远镜 · 可分离镜筒",
+    "category": "props",
+    "status": "待集成",
+    "publish": false,
+    "description": "独立镜筒与贴合木托，可抬升、可复位，保留原配色和比例。",
+    "model": "art/studio/cabin-spyglass/v2-liftable-lens/model.glb",
+    "images": [
+      {
+        "file": "art/studio/cabin-spyglass/v2-liftable-lens/preview.webp",
+        "label": "抬升预览",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/cabin-spyglass/v2-liftable-lens/preview-rest.webp",
+        "label": "原位预览",
+        "kind": "preview"
+      }
+    ]
   }
 ]

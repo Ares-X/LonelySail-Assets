@@ -1,0 +1,112 @@
+{
+  "asset_id": "humpback-whale",
+  "version": "v2",
+  "candidate_only": true,
+  "base_game_commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "input": {
+    "path": "art/studio/humpback-whale/v1/model.glb",
+    "sha256": "aa9b27eb682fbe79ef44c92007e4a514c6c86afa7c773eaa54fa9fa89d6a9266",
+    "triangles": 18960,
+    "bytes": 7986108
+  },
+  "gltf_up": "+Y",
+  "forward": "+Z",
+  "units": "meters",
+  "rest_pose": "source surfacing arch, not a validated straight-cruise waterline",
+  "models": {
+    "near": {
+      "file": "model.glb",
+      "primitives": 1,
+      "bytes": 4159360,
+      "sha256": "d84413bde1b33124aeaefc4347998a5ea606d1d1c950de55cd3aa402af5c759e",
+      "triangles": 18960,
+      "vertices": 17351,
+      "min_xyz_m": [
+        -5.046360969543457,
+        -3.5492660999298096,
+        -9.300000190734863
+      ],
+      "max_xyz_m": [
+        5.019392490386963,
+        3.5425148010253906,
+        7.400000095367432
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "format": "image/jpeg",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "Color",
+          "format": "image/jpeg",
+          "resolution": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "name": "ORM",
+          "format": "image/png",
+          "resolution": [
+            1024,
+            1024
+          ]
+        }
+      ],
+      "animation": "Swim",
+      "duration_seconds": 5.7,
+      "joints": 7
+    },
+    "far": {
+      "file": "lod-2.glb",
+      "primitives": 1,
+      "bytes": 1328560,
+      "sha256": "b05f56f0aad0d5aeec8a30c7db222ea99fe5c0633ba6e463d4a70777cb7117c3",
+      "triangles": 4999,
+      "vertices": 6522,
+      "min_xyz_m": [
+        -5.030561923980713,
+        -3.5395917892456055,
+        -9.300689697265625
+      ],
+      "max_xyz_m": [
+        5.011338233947754,
+        3.531067132949829,
+        7.398582458496094
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "format": "image/jpeg",
+          "resolution": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "Color",
+          "format": "image/jpeg",
+          "resolution": [
+            768,
+            768
+          ]
+        },
+        {
+          "name": "ORM",
+          "format": "image/png",
+          "resolution": [
+            512,
+            512
+          ]
+        }
+      ],
+      "animation": "Swim",
+      "duration_seconds": 5.7,
+      "joints": 7
+    }
+  }
+}

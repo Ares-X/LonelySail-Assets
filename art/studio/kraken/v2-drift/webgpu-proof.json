@@ -1,0 +1,39 @@
+{
+  "info": {
+    "backend": "WebGPUBackend",
+    "nativeWebGPU": true,
+    "fallbackAdapter": true,
+    "vendor": "google"
+  },
+  "assets": [
+    {
+      "triangles": 35988,
+      "calls": 1,
+      "changedPixels24": 261,
+      "changedPixels26": 257,
+      "changedPixels04": 335,
+      "nonTransparentPixels": 18443
+    },
+    {
+      "triangles": 10978,
+      "calls": 1,
+      "changedPixels24": 260,
+      "changedPixels26": 261,
+      "changedPixels04": 330,
+      "nonTransparentPixels": 18432
+    }
+  ],
+  "errors": [],
+  "assetsHashes": {
+    "/model.glb": {
+      "hash": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
+      "bytes": 2895264,
+      "triangles": 35988
+    },
+    "/lod-2.glb": {
+      "hash": "12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f",
+      "bytes": 1110408,
+      "triangles": 10978
+    }
+  }
+}

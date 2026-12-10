@@ -1,0 +1,21 @@
+{
+  "match": false,
+  "tris": [
+    598,
+    598
+  ],
+  "test": {
+    "independence": true,
+    "separateRelease": true,
+    "rejectsNaN": true
+  },
+  "vertices": [
+    738,
+    738
+  ],
+  "gl": 0,
+  "imagesEqual": [
+    false,
+    true
+  ]
+}

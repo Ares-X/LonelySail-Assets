@@ -1,0 +1,149 @@
+{
+  "pin": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "sha": {
+    "source": "0c698bada552a02286339072c56b4f6d2ac398d5e1d5882ee2591db4f3c0471f",
+    "candidate": "75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2"
+  },
+  "load": {
+    "old": {
+      "meshes": 1,
+      "tris": 79978,
+      "bounds": [
+        [
+          -0.499954224,
+          -0.415023804,
+          -0.336303711
+        ],
+        [
+          0.50012207,
+          0.414962769,
+          0.336257935
+        ]
+      ]
+    },
+    "detail": {
+      "meshes": 5,
+      "tris": 21962,
+      "bounds": [
+        [
+          -0.4950000047683716,
+          -0.414000004529953,
+          -0.33399999141693115
+        ],
+        [
+          0.5057259798049927,
+          0.4122999906539917,
+          0.33399999141693115
+        ]
+      ]
+    },
+    "disposals": [
+      0,
+      1
+    ],
+    "opacity": 0.065,
+    "lensBlend": true,
+    "decoderUsedByGame": false,
+    "maps": [
+      1024,
+      256,
+      1024,
+      1024
+    ]
+  },
+  "frames": {
+    "old-hero-0": {
+      "gl": 0,
+      "tris": 79978,
+      "calls": 1
+    },
+    "old-top-0": {
+      "gl": 0,
+      "tris": 79978,
+      "calls": 1
+    },
+    "old-rear-0": {
+      "gl": 0,
+      "tris": 79978,
+      "calls": 1
+    },
+    "old-cabin-0": {
+      "gl": 0,
+      "tris": 79980,
+      "calls": 2
+    },
+    "new-hero-0": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6
+    },
+    "new-top-0": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6,
+      "readback": {
+        "samples": 1533,
+        "cosine": 0.9999683992666477
+      }
+    },
+    "new-rear-0": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6
+    },
+    "new-cabin-0": {
+      "gl": 0,
+      "tris": 22076,
+      "calls": 7
+    },
+    "new-top-90": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6,
+      "readback": {
+        "samples": 1502,
+        "cosine": 0.9999678398704211
+      }
+    },
+    "new-top-180": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6,
+      "readback": {
+        "samples": 1489,
+        "cosine": 0.9999480610106926
+      }
+    },
+    "new-top-270": {
+      "gl": 0,
+      "tris": 22074,
+      "calls": 6,
+      "readback": {
+        "samples": 1523,
+        "cosine": 0.9999522649425445
+      }
+    }
+  },
+  "errors": [],
+  "requests": [
+    "/",
+    "/preview.js",
+    "/original.glb",
+    "/model.glb",
+    "/model.glb"
+  ],
+  "mechanics": {
+    "samples": 721,
+    "radialRays": 2163,
+    "maxTipError": 2.3714374201337736e-16,
+    "staticDrift": 0,
+    "mountedLocalError": 1.9925036254153283e-16,
+    "radialClearance": 0.09641387385422534,
+    "glassClearance": 0.0037999848723411778,
+    "dialClearance": 0.012499989300966241,
+    "wrap": [
+      359.83450349525197,
+      0.16549650474797772
+    ]
+  }
+}

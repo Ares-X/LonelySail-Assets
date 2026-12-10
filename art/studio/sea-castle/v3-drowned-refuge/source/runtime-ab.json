@@ -1,0 +1,114 @@
+{
+  "v1": {
+    "meshCount": 1,
+    "vertices": 30595,
+    "triangles": 44140,
+    "usesColor": true,
+    "bounds": [
+      [
+        -0.499755859375,
+        -0.496826171875,
+        -0.391845703125
+      ],
+      [
+        0.499755859375,
+        0.496826171875,
+        0.391845703125
+      ]
+    ],
+    "clips": 0,
+    "frames": {
+      "harbor": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 44140,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "headland": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 44140,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "rear": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 44140,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "dusk": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 44140,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "tide": {
+        "gl": 0,
+        "calls": 2,
+        "triangles": 124140,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      }
+    }
+  },
+  "v2": {
+    "meshCount": 1,
+    "vertices": 30963,
+    "triangles": 43582,
+    "usesColor": true,
+    "bounds": [
+      [
+        -0.499755859375,
+        -0.496826171875,
+        -0.391845703125
+      ],
+      [
+        0.499755859375,
+        0.30708178877830505,
+        0.391845703125
+      ]
+    ],
+    "clips": 0,
+    "frames": {
+      "harbor": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 43582,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "headland": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 43582,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "rear": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 43582,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "dusk": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 43582,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      },
+      "tide": {
+        "gl": 0,
+        "calls": 2,
+        "triangles": 123582,
+        "isWebGL2": true,
+        "renderer": "WebKit WebGL"
+      }
+    }
+  }
+}

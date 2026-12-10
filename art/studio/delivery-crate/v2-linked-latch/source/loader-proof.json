@@ -1,0 +1,22 @@
+{
+  "match": true,
+  "tris": [
+    6576,
+    6576
+  ],
+  "controller": {
+    "checks": 608,
+    "independent": true,
+    "disposeIsolated": true,
+    "rejectsInvalid": true
+  },
+  "vertices": [
+    4686,
+    4686
+  ],
+  "gl": 0,
+  "imagesEqual": [
+    true,
+    true
+  ]
+}

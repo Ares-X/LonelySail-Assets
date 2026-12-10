@@ -1,0 +1,480 @@
+{
+  "gl2": true,
+  "renderer": "WebKit WebGL",
+  "models": {
+    "old": {
+      "bounds": [
+        [
+          -0.300842285,
+          -0.5,
+          -0.281845093
+        ],
+        [
+          0.300827026,
+          0.5,
+          0.281845093
+        ]
+      ],
+      "draw": 1,
+      "tris": 1000098,
+      "vertices": 532681,
+      "material": {
+        "metal": 1,
+        "rough": 1,
+        "emission": [
+          0,
+          0,
+          0
+        ],
+        "textures": [
+          2048,
+          2048
+        ],
+        "color": false
+      },
+      "seat": null
+    },
+    "near": {
+      "bounds": [
+        [
+          -0.30109208822250366,
+          -0.4996100962162018,
+          -0.2818848490715027
+        ],
+        [
+          0.30112671852111816,
+          0.49987155199050903,
+          0.2817501723766327
+        ]
+      ],
+      "draw": 1,
+      "tris": 41990,
+      "vertices": 29506,
+      "material": {
+        "metal": 0,
+        "rough": 0.89,
+        "emission": [
+          0,
+          0,
+          0
+        ],
+        "textures": [
+          1024,
+          1024
+        ],
+        "color": true
+      },
+      "seat": [
+        0,
+        -0.5,
+        0
+      ]
+    },
+    "far": {
+      "bounds": [
+        [
+          -0.2989949882030487,
+          -0.49806469678878784,
+          -0.2822873890399933
+        ],
+        [
+          0.29981333017349243,
+          0.4991154968738556,
+          0.28222569823265076
+        ]
+      ],
+      "draw": 1,
+      "tris": 6174,
+      "vertices": 6527,
+      "material": {
+        "metal": 0,
+        "rough": 0.89,
+        "emission": [
+          0,
+          0,
+          0
+        ],
+        "textures": [
+          512,
+          0
+        ],
+        "color": true
+      },
+      "seat": [
+        0,
+        -0.5,
+        0
+      ]
+    }
+  },
+  "comparisons": {
+    "front": {
+      "originalVsNear": {
+        "sourcePixelArea": 193397,
+        "candidatePixelArea": 193444,
+        "overlapPixels": 193325,
+        "unionPixels": 193516,
+        "iou": 0.9990130015089191
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 193444,
+        "candidatePixelArea": 193286,
+        "overlapPixels": 192857,
+        "unionPixels": 193873,
+        "iou": 0.9947594559324919
+      }
+    },
+    "portrait": {
+      "originalVsNear": {
+        "sourcePixelArea": 282191,
+        "candidatePixelArea": 282253,
+        "overlapPixels": 282111,
+        "unionPixels": 282333,
+        "iou": 0.9992136944671718
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 282253,
+        "candidatePixelArea": 282178,
+        "overlapPixels": 281584,
+        "unionPixels": 282847,
+        "iou": 0.9955346883650878
+      }
+    },
+    "side": {
+      "originalVsNear": {
+        "sourcePixelArea": 196571,
+        "candidatePixelArea": 196552,
+        "overlapPixels": 196448,
+        "unionPixels": 196675,
+        "iou": 0.9988458116181518
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 196552,
+        "candidatePixelArea": 195774,
+        "overlapPixels": 195505,
+        "unionPixels": 196821,
+        "iou": 0.99331372160491
+      }
+    },
+    "rear": {
+      "originalVsNear": {
+        "sourcePixelArea": 172579,
+        "candidatePixelArea": 172620,
+        "overlapPixels": 172509,
+        "unionPixels": 172690,
+        "iou": 0.9989518790896983
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 172620,
+        "candidatePixelArea": 172480,
+        "overlapPixels": 172131,
+        "unionPixels": 172969,
+        "iou": 0.9951552012210281
+      }
+    },
+    "fog": {
+      "originalVsNear": {
+        "sourcePixelArea": 130918,
+        "candidatePixelArea": 130950,
+        "overlapPixels": 130857,
+        "unionPixels": 131011,
+        "iou": 0.9988245261848242
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 130950,
+        "candidatePixelArea": 130835,
+        "overlapPixels": 130545,
+        "unionPixels": 131240,
+        "iou": 0.9947043584273088
+      }
+    },
+    "far": {
+      "originalVsNear": {
+        "sourcePixelArea": 35858,
+        "candidatePixelArea": 35871,
+        "overlapPixels": 35847,
+        "unionPixels": 35882,
+        "iou": 0.9990245805696449
+      },
+      "nearVsFar": {
+        "sourcePixelArea": 35871,
+        "candidatePixelArea": 35836,
+        "overlapPixels": 35766,
+        "unionPixels": 35941,
+        "iou": 0.9951309089897332
+      }
+    }
+  },
+  "frames": {
+    "old-front": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 1000098
+    },
+    "near-front": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 41990
+    },
+    "far-front": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 6174
+    },
+    "old-portrait": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 1000098
+    },
+    "near-portrait": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 41990
+    },
+    "old-side": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 1000098
+    },
+    "near-side": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 41990
+    },
+    "far-side": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 6174
+    },
+    "old-rear": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 1000098
+    },
+    "near-rear": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 41990
+    },
+    "far-rear": {
+      "gl": 0,
+      "calls": 1,
+      "tris": 6174
+    },
+    "old-fog": {
+      "gl": 0,
+      "calls": 20,
+      "tris": 1001270
+    },
+    "near-fog": {
+      "gl": 0,
+      "calls": 20,
+      "tris": 43162
+    },
+    "old-far": {
+      "gl": 0,
+      "calls": 20,
+      "tris": 1001270
+    },
+    "near-far": {
+      "gl": 0,
+      "calls": 20,
+      "tris": 43162
+    },
+    "far-far": {
+      "gl": 0,
+      "calls": 20,
+      "tris": 7346
+    }
+  },
+  "contextSeat": [
+    {
+      "offset": [
+        -0.083,
+        -0.079
+      ],
+      "embedding": 0.043809758219701234
+    },
+    {
+      "offset": [
+        -0.083,
+        -0.038
+      ],
+      "embedding": 0.03898974947765149
+    },
+    {
+      "offset": [
+        -0.083,
+        0
+      ],
+      "embedding": 0.03278773200323315
+    },
+    {
+      "offset": [
+        -0.083,
+        0.038
+      ],
+      "embedding": 0.030101831032870674
+    },
+    {
+      "offset": [
+        -0.083,
+        0.079
+      ],
+      "embedding": 0.030131987296431684
+    },
+    {
+      "offset": [
+        -0.041,
+        -0.079
+      ],
+      "embedding": 0.0413514268244734
+    },
+    {
+      "offset": [
+        -0.041,
+        -0.038
+      ],
+      "embedding": 0.03652461899319709
+    },
+    {
+      "offset": [
+        -0.041,
+        0
+      ],
+      "embedding": 0.03220458685602812
+    },
+    {
+      "offset": [
+        -0.041,
+        0.038
+      ],
+      "embedding": 0.03181202355762147
+    },
+    {
+      "offset": [
+        -0.041,
+        0.079
+      ],
+      "embedding": 0.03175032290654117
+    },
+    {
+      "offset": [
+        0,
+        -0.079
+      ],
+      "embedding": 0.03252448162892996
+    },
+    {
+      "offset": [
+        0,
+        -0.038
+      ],
+      "embedding": 0.031413719879468505
+    },
+    {
+      "offset": [
+        0,
+        0
+      ],
+      "embedding": 0.03078062093270606
+    },
+    {
+      "offset": [
+        0,
+        0.038
+      ],
+      "embedding": 0.03135885260622845
+    },
+    {
+      "offset": [
+        0,
+        0.079
+      ],
+      "embedding": 0.03232597041223578
+    },
+    {
+      "offset": [
+        0.041,
+        -0.079
+      ],
+      "embedding": 0.030536464687218323
+    },
+    {
+      "offset": [
+        0.041,
+        -0.038
+      ],
+      "embedding": 0.029749035303427818
+    },
+    {
+      "offset": [
+        0.041,
+        0
+      ],
+      "embedding": 0.02990856926978741
+    },
+    {
+      "offset": [
+        0.041,
+        0.038
+      ],
+      "embedding": 0.029918014424187123
+    },
+    {
+      "offset": [
+        0.041,
+        0.079
+      ],
+      "embedding": 0.031442025638794224
+    },
+    {
+      "offset": [
+        0.083,
+        -0.079
+      ],
+      "embedding": 0.028737444831670955
+    },
+    {
+      "offset": [
+        0.083,
+        -0.038
+      ],
+      "embedding": 0.02836234959492434
+    },
+    {
+      "offset": [
+        0.083,
+        0
+      ],
+      "embedding": 0.02901823782819174
+    },
+    {
+      "offset": [
+        0.083,
+        0.038
+      ],
+      "embedding": 0.0290257413781127
+    },
+    {
+      "offset": [
+        0.083,
+        0.079
+      ],
+      "embedding": 0.02961387018449363
+    }
+  ],
+  "relief": {
+    "originalVsNear": {
+      "bothHits": 135,
+      "depthDeltaRMS": 0.0001936389085203179,
+      "depthDeltaMax": 0.0006601871816274141
+    },
+    "nearVsFar": {
+      "bothHits": 135,
+      "depthDeltaRMS": 0.0014975585448003426,
+      "depthDeltaMax": 0.008638214989053594
+    }
+  },
+  "errors": []
+}

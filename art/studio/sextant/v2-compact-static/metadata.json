@@ -1,0 +1,47 @@
+{
+  "triangles": 23156,
+  "faces": 23156,
+  "vertices": 17449,
+  "bytes": 2281616,
+  "sha256": "83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77",
+  "textured": true,
+  "materialPrimitives": 1,
+  "images": [
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Color",
+      "width": 2048,
+      "height": 2048,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 512,
+      "height": 512,
+      "format": "PNG"
+    }
+  ],
+  "maps": [
+    "base",
+    "rough",
+    "normal",
+    "metal"
+  ],
+  "size_m": {
+    "width": 0.9988057613372803,
+    "height": 0.6005495190620422,
+    "depth": 0.796318918466568
+  },
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "Y-up, metres, self-contained",
+  "sourceSha256": "d884664fca06516c16621aa20d56f9c80a059aa66e892ffee65c8e00035b72a0",
+  "staticOnly": true,
+  "mechanicalArm": "Blocked by actual measured source geometry; no animated equivalent is included"
+}

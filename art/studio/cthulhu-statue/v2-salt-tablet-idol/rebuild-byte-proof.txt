@@ -1,0 +1,5 @@
+Independent exact raw Meshopt decode, Blender 4.3.2 -t 2 and final feathered native tablet chart re-bake all reproduced byte-for-byte.
+96315bc464645ba2929ea96d3fbbd47a470c174ff35c461a739590707b7c2e3c  source-geometry.glb
+a002b697092d106b7bc4d40abd49e7fb812bf9941f20e004cc47e5ab5bb5273f  source-base.jpg
+03e446755b1368132e67272f191cfd14e94a93ecb0edfb746ed7cdbc1ea589fd  detail-geometry.glb
+7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43  model.glb
