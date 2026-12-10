@@ -80,3 +80,11 @@ test('signature split across multiple tiny chunks is recognized',async()=>{
  const r=await worker.fetch(next('bytes=1-6'),mock(whole,{slice:1}));
  assert.deepEqual(new Uint8Array(await r.arrayBuffer()),whole.slice(1,7));
 });
+test('bounded seek path neither uses the stream pump nor returns a partial truncated file',async()=>{
+ const seek=createOstRangeHandler(lengths,class {constructor(){throw Error('unexpected streaming seek');}});
+ const result=await seek.fetch(next('bytes=3900-3939'),mock(whole));
+ assert.equal(result.status,206);
+ assert.deepEqual(new Uint8Array(await result.arrayBuffer()),whole.slice(3900,3940));
+ const broken=await seek.fetch(next('bytes=3900-3939'),mock(whole.slice(0,4000)));
+ assert.equal(broken.status,502);
+});

@@ -95,14 +95,29 @@ export function createOstRangeHandler(lengths, Fixed=globalThis.FixedLengthStrea
       headers.set('cache-control','no-store');
       return new Response(null,{status:416,headers});
     }
+    const [start,end]=span;
     const advertised=upstream.headers.get('content-length');
+    if(start>0){
+      // Pages does not reliably honor Range on ASSETS. Keep the existing
+      // bounded read path for seeks; the streaming pump is for initial play.
+      if(advertised!==null&&Number(advertised)!==length){
+        await upstream.body?.cancel().catch(()=>{});
+        return invalid('invalid-upstream-length');
+      }
+      let data;
+      try {data=await upstream.arrayBuffer();}
+      catch {return invalid('upstream-read-error');}
+      if(data.byteLength!==length||!mp3(new Uint8Array(data,0,Math.min(3,data.byteLength))))return invalid('invalid-upstream');
+      headers.set('content-range','bytes '+start+'-'+end+'/'+length);
+      headers.set('content-length',String(end+1-start));
+      return new Response(data.slice(start,end+1),{status:206,headers});
+    }
     const reader=upstream.body?.getReader();
     if(!reader)return invalid('no-upstream');
     if(advertised!==null&&Number(advertised)!==length){cancel(reader,'indexed length mismatch');return invalid('invalid-upstream-length');}
     let first;
     try {first=await initialBytes(reader);} catch(e) {cancel(reader,e);return invalid('upstream-read-error');}
     if(!first){cancel(reader,'invalid MP3 signature');return invalid('invalid-upstream');}
-    const [start,end]=span;
     headers.set('content-range','bytes '+start+'-'+end+'/'+length);
     headers.set('content-length',String(end+1-start));
     return new Response(rangeBody(reader,first,start,end,Fixed),{status:206,headers});
