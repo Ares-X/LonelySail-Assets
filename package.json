@@ -10,7 +10,7 @@
     "asset:release": "node tools/asset-studio/release.cjs",
     "asset:import": "node tools/asset-studio/register.cjs import",
     "asset:review": "node tools/asset-studio/register.cjs review",
-    "check:assets": "npm run asset:prepare && node --test tools/asset-studio/build.test.cjs tools/asset-studio/register.test.cjs tools/asset-objects.test.cjs"
+    "check:assets": "npm run asset:prepare && node --test tools/asset-studio/build.test.cjs tools/asset-studio/ost-ranges.test.mjs tools/asset-studio/register.test.cjs tools/asset-objects.test.cjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

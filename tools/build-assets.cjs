@@ -122,7 +122,14 @@ async function buildStudio({directory = out} = {}) {
     .map(url=>'/' + url + '\n  Cache-Control: public, max-age=31536000, immutable\n').join('');
   write('_headers',Buffer.from('/\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex, nofollow\n/manifest.json\n  Cache-Control: no-cache\n/publication.json\n  Cache-Control: no-cache\n'+immutableOST));
   if ([...inputs.media.keys()].some(url=>url.startsWith(ostAudioPrefix))) {
-    write('_worker.js',fs.readFileSync(path.join(__dirname,'asset-studio','ost-ranges.mjs')));
+    const audioLengths=Object.fromEntries([...inputs.media]
+      .filter(([url])=>url.startsWith(ostAudioPrefix))
+      .map(([url,{bytes}])=>['/'+url,bytes]));
+    const workerFile=path.join(__dirname,'asset-studio','ost-ranges.mjs');
+    const workerSource=fs.readFileSync(workerFile,'utf8');
+    const marker='/* @OST_LENGTHS@ */ {}';
+    if(workerSource.split(marker).length!==2)throw Error('Expected a single OST Workers size marker');
+    write('_worker.js',Buffer.from(workerSource.replace(marker,JSON.stringify(audioLengths))));
     write('_routes.json',jsonBytes({version:1,include:['/'+ostAudioPrefix+'*'],exclude:[]}));
   }
   const git=args=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
