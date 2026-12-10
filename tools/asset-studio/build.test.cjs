@@ -73,8 +73,10 @@ test('Studio builds real catalog assets into an independent fingerprinted static
   }
   const routes=JSON.parse(fs.readFileSync(path.join(directory,'_routes.json'),'utf8'));
   assert.deepEqual(routes,{version:1,include:['/'+ostAudioPrefix+'*'],exclude:[]});
-  assert.equal(fs.readFileSync(path.join(directory,'_worker.js'),'utf8'),
-    fs.readFileSync(path.join(__dirname,'ost-ranges.mjs'),'utf8'));
+  const workerBody=fs.readFileSync(path.join(directory,'_worker.js'),'utf8');
+  const workerTemplate=fs.readFileSync(path.join(__dirname,'ost-ranges.mjs'),'utf8');
+  const expectedAudioLengths=Object.fromEntries(audio.map(x=>['/'+x.url,x.bytes]));
+  assert.equal(workerBody,workerTemplate.replace('/* @OST_LENGTHS@ */ {}',JSON.stringify(expectedAudioLengths)));
   assert.ok(fs.existsSync(path.join(directory,'404.html')));
   const html=fs.readFileSync(path.join(directory,'index.html'),'utf8');
   const entry=html.match(/src="(static\/studio-[\w-]+\.js)"/);
@@ -187,9 +189,10 @@ test('the complete approved album publishes immutable audio without adding Studi
 
 
 test('OST Pages handler returns exact audio ranges and ignores unrelated paths',async()=>{
-  const {default:worker}=await import('./ost-ranges.mjs');
+  const {createOstRangeHandler}=await import('./ost-ranges.mjs');
   const url='https://assets.example/ost/audio/v1/'+'0'.repeat(64)+'.mp3';
   const bytes=Buffer.from([73,68,51,3,4,5,6,7,8,9]);
+  const worker=createOstRangeHandler({[new URL(url).pathname]:bytes.length},class extends TransformStream {constructor(){super();}});
   const fixture={
     last:undefined,
     fetch(req) {
