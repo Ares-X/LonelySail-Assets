@@ -1,4 +1,5 @@
 name: Verify OST streaming preview
+run-name: Preview OST streaming PR 4 at 8892765
 on:
   push:
     branches: [preview/ost-streaming-pr4-8892765]
