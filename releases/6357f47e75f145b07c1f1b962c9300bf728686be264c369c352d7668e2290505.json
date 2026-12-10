@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "assets/archaeology/kiln-wreck.glb",
+      "sha256": "ab8e5abee24f14e3428b3f1b57f7cabc37ad022c884f53ed9ec78c4c302a53f9",
+      "bytes": 153528,
+      "mime": "model/gltf-binary",
+      "url": "media/ab8e5abee24f14e3428b.glb"
+    },
+    {
+      "path": "assets/audio/camp-and-deck-foley.mp3",
+      "sha256": "74abfd3ffcda490242905066a124f7e73996d1ba454684d1047a77cf8fd1abff",
+      "bytes": 262593,
+      "mime": "audio/mpeg",
+      "url": "media/74abfd3ffcda49024290.mp3"
+    },
+    {
+      "path": "assets/audio/detail-foley.mp3",
+      "sha256": "bd0391d912b23f2ff7df437367c56dbaf082be6000fd56c904101eb343ca672d",
+      "bytes": 520893,
+      "mime": "audio/mpeg",
+      "url": "media/bd0391d912b23f2ff7df.mp3"
+    },
+    {
+      "path": "assets/audio/voyage-foley.mp3",
+      "sha256": "e16ceeda541101e33a40c06f4d82ca89d89162303fc7b57fbe9d24b93f61f2c0",
+      "bytes": 185265,
+      "mime": "audio/mpeg",
+      "url": "media/e16ceeda541101e33a40.mp3"
+    },
+    {
+      "path": "assets/camp/stone-fire-pit.glb",
+      "sha256": "f8a620acee444f46ec9cde95b119b40b230681ef0e135cfaafdc6d5baeed1302",
+      "bytes": 386172,
+      "mime": "model/gltf-binary",
+      "url": "media/f8a620acee444f46ec9c.glb"
+    },
+    {
+      "path": "assets/catalog.json",
+      "sha256": "469af373b5fd8de32c2664771fa04f935954b940404865811d74823d07989d3b",
+      "bytes": 13745,
+      "mime": "application/json",
+      "url": "media/469af373b5fd8de32c26.json"
+    },
+    {
+      "path": "assets/coast/bedrock-albedo.jpg",
+      "sha256": "bcdc0f646f85e4e6539ed0e848772f33b164eddcd280a90b77cbbdf1a502a2b7",
+      "bytes": 86326,
+      "mime": "image/jpeg",
+      "url": "media/bcdc0f646f85e4e6539e.jpg"
+    },
+    {
+      "path": "assets/coast/bedrock-normal.jpg",
+      "sha256": "a92423ce1643a43a86c2b7b2d93341941513c56f4e0f30c2aff1980e447b7817",
+      "bytes": 127830,
+      "mime": "image/jpeg",
+      "url": "media/a92423ce1643a43a86c2.jpg"
+    },
+    {
+      "path": "assets/coast/moss-albedo.jpg",
+      "sha256": "52206a8c71b7666a8cb8911ae0b3894a45e17463ad85185e15068ccc8c1d62fb",
+      "bytes": 66517,
+      "mime": "image/jpeg",
+      "url": "media/52206a8c71b7666a8cb8.jpg"
+    },
+    {
+      "path": "assets/coast/moss-normal.jpg",
+      "sha256": "8697c0b2a995c29208047ae8a1bdd6915372b2e2a5aecfe516104fb92b7f5061",
+      "bytes": 188122,
+      "mime": "image/jpeg",
+      "url": "media/8697c0b2a995c2920804.jpg"
+    },
+    {
+      "path": "assets/coast/strata-albedo.jpg",
+      "sha256": "2594542c7a79ce7e934d86ab7fa958b586c898dc0eb046b608592acc3338dd28",
+      "bytes": 65353,
+      "mime": "image/jpeg",
+      "url": "media/2594542c7a79ce7e934d.jpg"
+    },
+    {
+      "path": "assets/coast/strata-normal.jpg",
+      "sha256": "7b9582ce9f29eae96fd6285eefce7a9fb4460344354222435aae9be7ade70418",
+      "bytes": 148004,
+      "mime": "image/jpeg",
+      "url": "media/7b9582ce9f29eae96fd6.jpg"
+    },
+    {
+      "path": "assets/discover/aurora-sailing.webp",
+      "sha256": "ebd8675de9e2bd9d0938cf25d460fe1e23c922141c0b6769ccd9e43032b6b940",
+      "bytes": 23706,
+      "mime": "image/webp",
+      "url": "media/ebd8675de9e2bd9d0938.webp"
+    },
+    {
+      "path": "assets/discover/dusk-passage.mp4",
+      "sha256": "3a3c22b6a34d89f1f6e998da60ada0deee0994dd4929dbf704e7e875f8f8cf4f",
+      "bytes": 1217275,
+      "mime": "video/mp4",
+      "url": "media/3a3c22b6a34d89f1f6e9.mp4"
+    },
+    {
+      "path": "assets/discover/glass-lagoon.webp",
+      "sha256": "ded578a7fcf88ac939d047083ab22e293ddd08a3e98260ffca53f83f48192040",
+      "bytes": 49784,
+      "mime": "image/webp",
+      "url": "media/ded578a7fcf88ac939d0.webp"
+    },
+    {
+      "path": "assets/discover/lagoon-passage.mp4",
+      "sha256": "a0d7ae6255a9459b24280da1321a76d869cc5dfd30d6008735b10d0f4360321a",
+      "bytes": 1741093,
+      "mime": "video/mp4",
+      "url": "media/a0d7ae6255a9459b2428.mp4"
+    },
+    {
+      "path": "assets/discover/moon-arch.webp",
+      "sha256": "2f08c1acbf89a4cf8f5715a6dcb7777dcf206530da6faae0cdca5d6add518e02",
+      "bytes": 46024,
+      "mime": "image/webp",
+      "url": "media/2f08c1acbf89a4cf8f57.webp"
+    },
+    {
+      "path": "assets/discover/pearl-dusk.webp",
+      "sha256": "2b93467c0f4589ff021d98dd6e511f4b269dd51bec809c8f3e03f90292ad8729",
+      "bytes": 156286,
+      "mime": "image/webp",
+      "url": "media/2b93467c0f4589ff021d.webp"
+    },
+    {
+      "path": "assets/discover/pearl-lagoon.webp",
+      "sha256": "510c3b1c49a9fc9d12af6ac27c9480098c063210083975603d16caa175117b35",
+      "bytes": 229194,
+      "mime": "image/webp",
+      "url": "media/510c3b1c49a9fc9d12af.webp"
+    },
+    {
+      "path": "assets/discover/pearl-polar.webp",
+      "sha256": "bdbbcc026da83434a9f041685fcedfcee8ec447251777cac1dbdd56c7acb48d0",
+      "bytes": 70040,
+      "mime": "image/webp",
+      "url": "media/bdbbcc026da83434a9f0.webp"
+    },
+    {
+      "path": "assets/discover/pearl-squall.webp",
+      "sha256": "06580e594846c42a0fc1fea7000316e7b623adf8c4c477510733bc4c96a527c5",
+      "bytes": 86062,
+      "mime": "image/webp",
+      "url": "media/06580e594846c42a0fc1.webp"
+    },
+    {
+      "path": "assets/discover/pearl-tempest.webp",
+      "sha256": "f03457d3a3302c727c6148892d4e4a12d8f9f1a1388105bb74f709369410a786",
+      "bytes": 140458,
+      "mime": "image/webp",
+      "url": "media/f03457d3a3302c727c61.webp"
+    },
+    {
+      "path": "assets/discover/polar-passage.mp4",
+      "sha256": "cd81ef4a8589424194f4dd082f3cbe3cfa8c5662fbf486c85d5acd4baa794a53",
+      "bytes": 676298,
+      "mime": "video/mp4",
+      "url": "media/cd81ef4a8589424194f4.mp4"
+    },
+    {
+      "path": "assets/discover/squall-passage.mp4",
+      "sha256": "6fa4aa84664aa7783512e3130c90648d9266361581bf5dc0f29c16085e1095b7",
+      "bytes": 1928471,
+      "mime": "video/mp4",
+      "url": "media/6fa4aa84664aa7783512.mp4"
+    },
+    {
+      "path": "assets/discover/tempest-passage.mp4",
+      "sha256": "e2526b38c8389f46154507d8cabc554da5f5618e205115d64b1aa16468d1ace7",
+      "bytes": 1812226,
+      "mime": "video/mp4",
+      "url": "media/e2526b38c8389f461545.mp4"
+    },
+    {
+      "path": "assets/discover/voyage-film.mp4",
+      "sha256": "c013990b30efcf8ac3e5edbf5431bfb2f599f47a544c0aa5ea98ac5c632adda5",
+      "bytes": 5661895,
+      "mime": "video/mp4",
+      "url": "media/c013990b30efcf8ac3e5.mp4"
+    },
+    {
+      "path": "assets/fonts/sail-chart.woff2",
+      "sha256": "208db83a9fb6cc3bddd517364e8495e1b55a6b69b2474899676fff76fc620e88",
+      "bytes": 46504,
+      "mime": "font/woff2",
+      "url": "media/208db83a9fb6cc3bddd5.woff2"
+    },
+    {
+      "path": "assets/harbour/coiled-rope.glb",
+      "sha256": "1cf4d52d087c3094d2244700871f2400e11141bc6a4393c0472734824b2e8e86",
+      "bytes": 124048,
+      "mime": "model/gltf-binary",
+      "url": "media/1cf4d52d087c3094d224.glb"
+    },
+    {
+      "path": "assets/harbour/delivery-crate.glb",
+      "sha256": "92277c877f9a1564f2525ae6e36840ec28b478cea7974aaa70b20f96d5e283a8",
+      "bytes": 461992,
+      "mime": "model/gltf-binary",
+      "url": "media/92277c877f9a1564f252.glb"
+    },
+    {
+      "path": "assets/harbour/landing-net.glb",
+      "sha256": "2d3e9ace13202e9cedbdf23946e364ddcc7f72f022f75df7258e6a4e96526042",
+      "bytes": 56884,
+      "mime": "model/gltf-binary",
+      "url": "media/2d3e9ace13202e9cedbd.glb"
+    },
+    {
+      "path": "assets/harbour/oak-barrel.glb",
+      "sha256": "28baeb9793f1e9ebeb0dccb4b7ca47809c62f5be11bb5fe386d9176c352f16cb",
+      "bytes": 59116,
+      "mime": "model/gltf-binary",
+      "url": "media/28baeb9793f1e9ebeb0d.glb"
+    },
+    {
+      "path": "assets/harbour/old-oak-bucket.glb",
+      "sha256": "f974e115c1deaa8229c9f14e59a5f7b28da8045bcc6cdef701abcf88c576c8c6",
+      "bytes": 49604,
+      "mime": "model/gltf-binary",
+      "url": "media/f974e115c1deaa8229c9.glb"
+    },
+    {
+      "path": "assets/harbour/produce-crate.glb",
+      "sha256": "7e687d439d983855039a85d9ac88675d63735ee1c3e5c050aab2bfd6432c8875",
+      "bytes": 94284,
+      "mime": "model/gltf-binary",
+      "url": "media/7e687d439d983855039a.glb"
+    },
+    {
+      "path": "assets/harbour/rope-handled-chest.glb",
+      "sha256": "7d99bb58022c94037a6678cfdf2b1f44ed62b2ed06060f60a12bb8aa996348d5",
+      "bytes": 280304,
+      "mime": "model/gltf-binary",
+      "url": "media/7d99bb58022c94037a66.glb"
+    },
+    {
+      "path": "assets/ui/cargo-plates.webp",
+      "sha256": "d89ea4cc6aae6bb8340f6fb4e07500581f9a599bbcc655f545f779fbafdf9815",
+      "bytes": 35162,
+      "mime": "image/webp",
+      "url": "media/d89ea4cc6aae6bb8340f.webp"
+    },
+    {
+      "path": "assets/ui/chart-landmarks.webp",
+      "sha256": "66913a67fac9f681659f04d8e3a11645e8ba93dd72a4b9ab55802fd40e7d465b",
+      "bytes": 200570,
+      "mime": "image/webp",
+      "url": "media/66913a67fac9f681659f.webp"
+    },
+    {
+      "path": "assets/ui/chart-paper.webp",
+      "sha256": "263138ce044e9b67b4bea501df600d3586202eeb410700057ac72c0d982c821d",
+      "bytes": 463878,
+      "mime": "image/webp",
+      "url": "media/263138ce044e9b67b4be.webp"
+    },
+    {
+      "path": "assets/ui/chart-world.webp",
+      "sha256": "f9f44dc1841ccd36aaf68fcb9c3ecc223a607470eb1cf880a22e7c1a7e6cde78",
+      "bytes": 746202,
+      "mime": "image/webp",
+      "url": "media/f9f44dc1841ccd36aaf6.webp"
+    },
+    {
+      "path": "assets/ui/favicon.png",
+      "sha256": "39d666af0a0e3cd406013e0e325e55ea2f51654f797fa80018f4381d044b37aa",
+      "bytes": 4992,
+      "mime": "image/png",
+      "url": "media/39d666af0a0e3cd40601.png"
+    },
+    {
+      "path": "assets/ui/harbour-cover.webp",
+      "sha256": "c761e01d42766fbbd436c91371a26970ee90bf92ae81f5b292796d91abafd664",
+      "bytes": 125142,
+      "mime": "image/webp",
+      "url": "media/c761e01d42766fbbd436.webp"
+    },
+    {
+      "path": "assets/ui/logbook-paper.webp",
+      "sha256": "2a59b88754be3f8d1f694f3fde2f3abe9c6f35273fd18bf31dc1043bbd74ac93",
+      "bytes": 106006,
+      "mime": "image/webp",
+      "url": "media/2a59b88754be3f8d1f69.webp"
+    },
+    {
+      "path": "assets/ui/mail-boat.webp",
+      "sha256": "3158fafe681d0cdb2c4c517eb94dd98a63a42fa6608e09a0c6017da5075cb2b1",
+      "bytes": 26248,
+      "mime": "image/webp",
+      "url": "media/3158fafe681d0cdb2c4c.webp"
+    },
+    {
+      "path": "assets/ui/nature-site.jpg",
+      "sha256": "8d8744125ea699b1e9dce74d36b6ec75ea6feb46e2826e5efac792b6ff00d5ee",
+      "bytes": 22362,
+      "mime": "image/jpeg",
+      "url": "media/8d8744125ea699b1e9dc.jpg"
+    },
+    {
+      "path": "assets/ui/port-office.webp",
+      "sha256": "ba2b1dbfbd41adca8d8971832bf24fcdf3b8746b1ff9014096dd2943933f9a3f",
+      "bytes": 90108,
+      "mime": "image/webp",
+      "url": "media/ba2b1dbfbd41adca8d89.webp"
+    },
+    {
+      "path": "assets/vessels/cabin-lantern.glb",
+      "sha256": "bc0a44d23cb1250f3f3b727b44d67066e5123382db6bf5c754b3fea504b39b79",
+      "bytes": 209852,
+      "mime": "model/gltf-binary",
+      "url": "media/bc0a44d23cb1250f3f3b.glb"
+    },
+    {
+      "path": "assets/vessels/cabin-spyglass.glb",
+      "sha256": "a4a91a47ca31f0a02dd072da1aada99b0a7f1f4ad58ddf7d94acb88e69241b49",
+      "bytes": 191612,
+      "mime": "model/gltf-binary",
+      "url": "media/a4a91a47ca31f0a02dd0.glb"
+    },
+    {
+      "path": "assets/wildlife/green-sea-turtle.glb",
+      "sha256": "d3dee429cf7eb77017bc4493d4b77b5bffa8e6961f015ac0d8af0f49ff905e86",
+      "bytes": 420296,
+      "mime": "model/gltf-binary",
+      "url": "media/d3dee429cf7eb77017bc.glb"
+    }
+  ]
+}

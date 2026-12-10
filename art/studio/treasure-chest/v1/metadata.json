@@ -1,0 +1,44 @@
+{
+  "triangles": 98762,
+  "vertices": 66369,
+  "faces": 98762,
+  "bytes": 14584108,
+  "sha256": "7b245f2896d61262487ce9bb23b07c0dfad89057384fe25694ad2e631f485b2b",
+  "textured": true,
+  "maps": [
+    "base",
+    "metal",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Color",
+      "width": 4096,
+      "height": 4096,
+      "format": "JPEG"
+    },
+    {
+      "name": "Normal",
+      "width": 4096,
+      "height": 4096,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 4096,
+      "height": 4096,
+      "format": "PNG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "size_m": {
+    "width": 0.646,
+    "depth": 0.996,
+    "height": 0.635,
+    "space": "Blender Z-up after glTF import"
+  },
+  "gltf": "Y-up, metres, self-contained"
+}
