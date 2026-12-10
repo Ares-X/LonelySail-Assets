@@ -11,54 +11,6 @@
     "bytes": 15052,
     "mime": "image/webp"
   },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/lod-distance.glb": {
-    "key": "sha256/5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5.glb",
-    "sha256": "5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5",
-    "bytes": 492396,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/model.glb": {
-    "key": "sha256/4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266.glb",
-    "sha256": "4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266",
-    "bytes": 2257224,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-ab.webp": {
-    "key": "sha256/4259a1c518e9965b3f38b22ccab89e1b1deaa2c05b49636ffd3c511fde8b1e08.webp",
-    "sha256": "4259a1c518e9965b3f38b22ccab89e1b1deaa2c05b49636ffd3c511fde8b1e08",
-    "bytes": 61838,
-    "mime": "image/webp"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-detail.webp": {
-    "key": "sha256/d1f9c03a22fee89e9d55416990430e0645d27d56e005b9c081ee6423642d8ddc.webp",
-    "sha256": "d1f9c03a22fee89e9d55416990430e0645d27d56e005b9c081ee6423642d8ddc",
-    "bytes": 62992,
-    "mime": "image/webp"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-fog-ab.webp": {
-    "key": "sha256/1b18e962d310a34b6acac6b226a5b583ac52d78adb35ac0074c21e073b4126eb.webp",
-    "sha256": "1b18e962d310a34b6acac6b226a5b583ac52d78adb35ac0074c21e073b4126eb",
-    "bytes": 58284,
-    "mime": "image/webp"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-lod-ab.webp": {
-    "key": "sha256/c29a26ce1968c7dc84a0f479747ac900100916f93a2df475586399d887cd3803.webp",
-    "sha256": "c29a26ce1968c7dc84a0f479747ac900100916f93a2df475586399d887cd3803",
-    "bytes": 26294,
-    "mime": "image/webp"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-rear-ab.webp": {
-    "key": "sha256/5a73b36be8e758c321ed785f24a61e937ce72521135b5bbbb553d48e8bc1e6e5.webp",
-    "sha256": "5a73b36be8e758c321ed785f24a61e937ce72521135b5bbbb553d48e8bc1e6e5",
-    "bytes": 38274,
-    "mime": "image/webp"
-  },
-  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview.webp": {
-    "key": "sha256/15144c9424bb67546b4fb95140af2027a6102de7964a80dbd6ed403b72509148.webp",
-    "sha256": "15144c9424bb67546b4fb95140af2027a6102de7964a80dbd6ed403b72509148",
-    "bytes": 47830,
-    "mime": "image/webp"
-  },
   "art/studio/barnacles/v1/model.glb": {
     "key": "sha256/86883fb06d693fe74f08589491e33fc23f77aa71da88449583d0a550354e825d.glb",
     "sha256": "86883fb06d693fe74f08589491e33fc23f77aa71da88449583d0a550354e825d",
@@ -69,72 +21,6 @@
     "key": "sha256/373da20fee8d8cc723ae99ff2f52183ad71716607f8cced383c2f13e1ed9e93a.webp",
     "sha256": "373da20fee8d8cc723ae99ff2f52183ad71716607f8cced383c2f13e1ed9e93a",
     "bytes": 8800,
-    "mime": "image/webp"
-  },
-  "art/studio/barnacles/v2-tide-colony/lod-1.glb": {
-    "key": "sha256/310360112faabe4b17942688405360bef9ecd22c6ec9c56659269e8346f708ff.glb",
-    "sha256": "310360112faabe4b17942688405360bef9ecd22c6ec9c56659269e8346f708ff",
-    "bytes": 83256,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/barnacles/v2-tide-colony/model.glb": {
-    "key": "sha256/8f666fae13d2c6ea23bbdd82e6d193389a4cd490fc9387c5201d5ca431c33297.glb",
-    "sha256": "8f666fae13d2c6ea23bbdd82e6d193389a4cd490fc9387c5201d5ca431c33297",
-    "bytes": 617512,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/barnacles/v2-tide-colony/preview-ab.webp": {
-    "key": "sha256/e088efd2505ddff3c257318b2537ce9a6ecc325d911c676fb3cf5f00471fd04e.webp",
-    "sha256": "e088efd2505ddff3c257318b2537ce9a6ecc325d911c676fb3cf5f00471fd04e",
-    "bytes": 43268,
-    "mime": "image/webp"
-  },
-  "art/studio/barnacles/v2-tide-colony/preview-colony.webp": {
-    "key": "sha256/e9678301e0cb8b973d6483aa59dedf2ca6f7751e3aee6f5a1909bb2e5251f595.webp",
-    "sha256": "e9678301e0cb8b973d6483aa59dedf2ca6f7751e3aee6f5a1909bb2e5251f595",
-    "bytes": 40854,
-    "mime": "image/webp"
-  },
-  "art/studio/barnacles/v2-tide-colony/preview-field-lod.webp": {
-    "key": "sha256/8cf0dab32afdf0113fb72538029641fc70b8ccdd71c004bfb85c8b96338b962a.webp",
-    "sha256": "8cf0dab32afdf0113fb72538029641fc70b8ccdd71c004bfb85c8b96338b962a",
-    "bytes": 70434,
-    "mime": "image/webp"
-  },
-  "art/studio/barnacles/v2-tide-colony/preview-field.webp": {
-    "key": "sha256/80812ec07539c467dfec48c31a4446fe007f8c598591dd609e0b9b6564cfca2e.webp",
-    "sha256": "80812ec07539c467dfec48c31a4446fe007f8c598591dd609e0b9b6564cfca2e",
-    "bytes": 79808,
-    "mime": "image/webp"
-  },
-  "art/studio/cabin-spyglass/v2-liftable-lens/model.glb": {
-    "key": "sha256/734ef65afb3cfa6c010daf2195e45eb9b9977c9dd0e2aa3cf5bee864c4b3eec1.glb",
-    "sha256": "734ef65afb3cfa6c010daf2195e45eb9b9977c9dd0e2aa3cf5bee864c4b3eec1",
-    "bytes": 309596,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/cabin-spyglass/v2-liftable-lens/preview-rest.webp": {
-    "key": "sha256/99a01adf3da182048b385d18aa60ef8e87bec815706de858ce9039721efab773.webp",
-    "sha256": "99a01adf3da182048b385d18aa60ef8e87bec815706de858ce9039721efab773",
-    "bytes": 11388,
-    "mime": "image/webp"
-  },
-  "art/studio/cabin-spyglass/v2-liftable-lens/preview.webp": {
-    "key": "sha256/d07862e58e073d1ad7dbe111d31684b53678c9571616f679552135105e765462.webp",
-    "sha256": "d07862e58e073d1ad7dbe111d31684b53678c9571616f679552135105e765462",
-    "bytes": 12104,
-    "mime": "image/webp"
-  },
-  "art/studio/cabin-spyglass/v2-sliding-drawtube/model.glb": {
-    "key": "sha256/e221f26f41fb938f058ee6d6c16ac17d93acf799d3634e999ae45f66ff0bd213.glb",
-    "sha256": "e221f26f41fb938f058ee6d6c16ac17d93acf799d3634e999ae45f66ff0bd213",
-    "bytes": 223412,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/cabin-spyglass/v2-sliding-drawtube/preview.webp": {
-    "key": "sha256/7ad7b7ecbb0ab0676dfadeb69be95fdcdecbd5c6ecb9b4263fe903f2d78c9779.webp",
-    "sha256": "7ad7b7ecbb0ab0676dfadeb69be95fdcdecbd5c6ecb9b4263fe903f2d78c9779",
-    "bytes": 25636,
     "mime": "image/webp"
   },
   "art/studio/compass/v1/model.glb": {
@@ -149,48 +35,6 @@
     "bytes": 14140,
     "mime": "image/webp"
   },
-  "art/studio/compass/v2-weathered-bearing/model.glb": {
-    "key": "sha256/75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2.glb",
-    "sha256": "75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2",
-    "bytes": 916564,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview-ab.webp": {
-    "key": "sha256/790ccb2cc61f2e293331c6d610bc2c622a3effde9c21780353cd49ba10fabc64.webp",
-    "sha256": "790ccb2cc61f2e293331c6d610bc2c622a3effde9c21780353cd49ba10fabc64",
-    "bytes": 41102,
-    "mime": "image/webp"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview-cabin-ab.webp": {
-    "key": "sha256/37aa3f32180dba973d355ca02521a69b98356b584f2f20325c9eef09832874ea.webp",
-    "sha256": "37aa3f32180dba973d355ca02521a69b98356b584f2f20325c9eef09832874ea",
-    "bytes": 106632,
-    "mime": "image/webp"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview-headings.webp": {
-    "key": "sha256/0660f5c384582071f637834968957aea120a3d079299570449a56bbef483a3ac.webp",
-    "sha256": "0660f5c384582071f637834968957aea120a3d079299570449a56bbef483a3ac",
-    "bytes": 139524,
-    "mime": "image/webp"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview-rear.webp": {
-    "key": "sha256/a4cb11828c7db76a103d435a1763416988e4c2dd2df03f0da30c14aa537910e7.webp",
-    "sha256": "a4cb11828c7db76a103d435a1763416988e4c2dd2df03f0da30c14aa537910e7",
-    "bytes": 19382,
-    "mime": "image/webp"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview-top-ab.webp": {
-    "key": "sha256/fd53e6f11e2fe425e51d95bd9437a4d7efb2d07d6a9e13bf9c60d61b016461e5.webp",
-    "sha256": "fd53e6f11e2fe425e51d95bd9437a4d7efb2d07d6a9e13bf9c60d61b016461e5",
-    "bytes": 65318,
-    "mime": "image/webp"
-  },
-  "art/studio/compass/v2-weathered-bearing/preview.webp": {
-    "key": "sha256/6e34ba2141cd145d5c3ea61b517937034ce3adc8a059daa2f57a4a37e9c8d2f2.webp",
-    "sha256": "6e34ba2141cd145d5c3ea61b517937034ce3adc8a059daa2f57a4a37e9c8d2f2",
-    "bytes": 68994,
-    "mime": "image/webp"
-  },
   "art/studio/copper-lantern/v1/model.glb": {
     "key": "sha256/00a15a567338a64a2877253d12ae47d6e16ecaac4a740efc1e0d339b449f3b61.glb",
     "sha256": "00a15a567338a64a2877253d12ae47d6e16ecaac4a740efc1e0d339b449f3b61",
@@ -203,30 +47,6 @@
     "bytes": 24882,
     "mime": "image/webp"
   },
-  "art/studio/copper-lantern/v2-bail-mount/model.glb": {
-    "key": "sha256/e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a.glb",
-    "sha256": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
-    "bytes": 2086112,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/copper-lantern/v2-bail-mount/preview-compare.webp": {
-    "key": "sha256/d8faa0b8cff4155e18ea630e34bd6c26da4dac0a95e0cef45f9e11ce1762e2e5.webp",
-    "sha256": "d8faa0b8cff4155e18ea630e34bd6c26da4dac0a95e0cef45f9e11ce1762e2e5",
-    "bytes": 124122,
-    "mime": "image/webp"
-  },
-  "art/studio/copper-lantern/v2-bail-mount/preview-mount.webp": {
-    "key": "sha256/2e1138e8c6b7344feeb5e86f718fac2900161724443b92590c73bb787aa0c293.webp",
-    "sha256": "2e1138e8c6b7344feeb5e86f718fac2900161724443b92590c73bb787aa0c293",
-    "bytes": 85448,
-    "mime": "image/webp"
-  },
-  "art/studio/copper-lantern/v2-bail-mount/preview.webp": {
-    "key": "sha256/6f93e3044cace33270ecf97d938b3874f050e73973be07a6647ec538fbdce1a3.webp",
-    "sha256": "6f93e3044cace33270ecf97d938b3874f050e73973be07a6647ec538fbdce1a3",
-    "bytes": 54700,
-    "mime": "image/webp"
-  },
   "art/studio/cthulhu-statue/v1/model.glb": {
     "key": "sha256/ac436b49352344e2b8a3dfbc6ab364927cf25a1c1bec394b282b496050ed3bce.glb",
     "sha256": "ac436b49352344e2b8a3dfbc6ab364927cf25a1c1bec394b282b496050ed3bce",
@@ -237,36 +57,6 @@
     "key": "sha256/fff37304dd3da003c691a250dcad1c7b4e39ff616af0fdfb3bc495b24bee8b7b.webp",
     "sha256": "fff37304dd3da003c691a250dcad1c7b4e39ff616af0fdfb3bc495b24bee8b7b",
     "bytes": 25264,
-    "mime": "image/webp"
-  },
-  "art/studio/cthulhu-statue/v2-salt-tablet-idol/model.glb": {
-    "key": "sha256/7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43.glb",
-    "sha256": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43",
-    "bytes": 3622124,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-ab.webp": {
-    "key": "sha256/d896ad18bc5d7fe9cc87dc804e1e0f694719618dd334cef68f6bc64adaf89888.webp",
-    "sha256": "d896ad18bc5d7fe9cc87dc804e1e0f694719618dd334cef68f6bc64adaf89888",
-    "bytes": 85360,
-    "mime": "image/webp"
-  },
-  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-fog-ab.webp": {
-    "key": "sha256/b83ff3e252a20d6636233a14233dfc93f3df0a924a5d49bcf82b1a3d771f0224.webp",
-    "sha256": "b83ff3e252a20d6636233a14233dfc93f3df0a924a5d49bcf82b1a3d771f0224",
-    "bytes": 48968,
-    "mime": "image/webp"
-  },
-  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-tablet-ab.webp": {
-    "key": "sha256/a0c841d7c30c1fb7545dcf4b4d31176e971965d2def7aa618bf60f722242548d.webp",
-    "sha256": "a0c841d7c30c1fb7545dcf4b4d31176e971965d2def7aa618bf60f722242548d",
-    "bytes": 108662,
-    "mime": "image/webp"
-  },
-  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview.webp": {
-    "key": "sha256/136796ff9882a59fa5eac58c69999440bd2ee18274083d7109aa49b30591d794.webp",
-    "sha256": "136796ff9882a59fa5eac58c69999440bd2ee18274083d7109aa49b30591d794",
-    "bytes": 62828,
     "mime": "image/webp"
   },
   "art/studio/cthulhu/v1/model.glb": {
@@ -329,48 +119,6 @@
     "bytes": 20882,
     "mime": "image/webp"
   },
-  "art/studio/dagon/v2-tideworn-idol/lod-distance.glb": {
-    "key": "sha256/3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb.glb",
-    "sha256": "3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb",
-    "bytes": 524756,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/dagon/v2-tideworn-idol/model.glb": {
-    "key": "sha256/a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d.glb",
-    "sha256": "a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d",
-    "bytes": 2147112,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/dagon/v2-tideworn-idol/preview-ab.webp": {
-    "key": "sha256/d8a8ee4e6513a6247479fde50a934e8bd13be75cea594b81ed7786c6c09e061c.webp",
-    "sha256": "d8a8ee4e6513a6247479fde50a934e8bd13be75cea594b81ed7786c6c09e061c",
-    "bytes": 52016,
-    "mime": "image/webp"
-  },
-  "art/studio/dagon/v2-tideworn-idol/preview-cheek.webp": {
-    "key": "sha256/1176df7387176629c18b9b668f949975502b2330ee966faa735bf1f2befcc93c.webp",
-    "sha256": "1176df7387176629c18b9b668f949975502b2330ee966faa735bf1f2befcc93c",
-    "bytes": 25456,
-    "mime": "image/webp"
-  },
-  "art/studio/dagon/v2-tideworn-idol/preview-fog-ab.webp": {
-    "key": "sha256/38ac4b4659d955900265bb7cae6d70d3811326bbbc1b391fef8dec795f7d57ec.webp",
-    "sha256": "38ac4b4659d955900265bb7cae6d70d3811326bbbc1b391fef8dec795f7d57ec",
-    "bytes": 49736,
-    "mime": "image/webp"
-  },
-  "art/studio/dagon/v2-tideworn-idol/preview-lod-ab.webp": {
-    "key": "sha256/e54a1231c7590eae64673979cb4b46d64cd721a55518b6dcf51dcdf68dd3b1c8.webp",
-    "sha256": "e54a1231c7590eae64673979cb4b46d64cd721a55518b6dcf51dcdf68dd3b1c8",
-    "bytes": 24514,
-    "mime": "image/webp"
-  },
-  "art/studio/dagon/v2-tideworn-idol/preview.webp": {
-    "key": "sha256/a56b99402987427e8a84ad3949667b5fbe6e4b9fb22c4db4fb572167f8624369.webp",
-    "sha256": "a56b99402987427e8a84ad3949667b5fbe6e4b9fb22c4db4fb572167f8624369",
-    "bytes": 31954,
-    "mime": "image/webp"
-  },
   "art/studio/deep-sea-fish/v1/model.glb": {
     "key": "sha256/aeb919dab6b6f11b9906e28c01911bce93200b85393c1410cd6b848ffe9ac99f.glb",
     "sha256": "aeb919dab6b6f11b9906e28c01911bce93200b85393c1410cd6b848ffe9ac99f",
@@ -381,78 +129,6 @@
     "key": "sha256/b0c8ac0876d356dc088d1d3970333319742f9eea2faf03273701964fdf04633b.webp",
     "sha256": "b0c8ac0876d356dc088d1d3970333319742f9eea2faf03273701964fdf04633b",
     "bytes": 15138,
-    "mime": "image/webp"
-  },
-  "art/studio/deep-sea-fish/v2-swim/lod-2.glb": {
-    "key": "sha256/0e9cc3e507d1afaae91b50588757d563ac017312e8a24c635f502007e7cda435.glb",
-    "sha256": "0e9cc3e507d1afaae91b50588757d563ac017312e8a24c635f502007e7cda435",
-    "bytes": 1159176,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/deep-sea-fish/v2-swim/model.glb": {
-    "key": "sha256/0d1b62f4883dd2e35368f915022550bbbc45acf60c2978437d5bfaf6a21b5576.glb",
-    "sha256": "0d1b62f4883dd2e35368f915022550bbbc45acf60c2978437d5bfaf6a21b5576",
-    "bytes": 3324244,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/deep-sea-fish/v2-swim/preview-compare.webp": {
-    "key": "sha256/3df6aaf6ad5dde69664aa54b0cd7dcf065b455316dae44c96bb523b38eeae426.webp",
-    "sha256": "3df6aaf6ad5dde69664aa54b0cd7dcf065b455316dae44c96bb523b38eeae426",
-    "bytes": 38152,
-    "mime": "image/webp"
-  },
-  "art/studio/deep-sea-fish/v2-swim/preview-lod-handoff.webp": {
-    "key": "sha256/c1b0374d97d0a1d67781c2ea45757567770fda7530469a08be3b231f297b8f48.webp",
-    "sha256": "c1b0374d97d0a1d67781c2ea45757567770fda7530469a08be3b231f297b8f48",
-    "bytes": 57348,
-    "mime": "image/webp"
-  },
-  "art/studio/deep-sea-fish/v2-swim/preview-swim.webp": {
-    "key": "sha256/00af0223b6c3abcc773149f46eac57ca7ddbf3ba14fecddd81fde18ce3c54c7a.webp",
-    "sha256": "00af0223b6c3abcc773149f46eac57ca7ddbf3ba14fecddd81fde18ce3c54c7a",
-    "bytes": 59242,
-    "mime": "image/webp"
-  },
-  "art/studio/deep-sea-fish/v2-swim/preview.webp": {
-    "key": "sha256/53a0ead2d636447fdd7858b6fee6797ba351267d09942a6b14cb8b90bd3c68d7.webp",
-    "sha256": "53a0ead2d636447fdd7858b6fee6797ba351267d09942a6b14cb8b90bd3c68d7",
-    "bytes": 31776,
-    "mime": "image/webp"
-  },
-  "art/studio/delivery-crate/v2-linked-latch/model.glb": {
-    "key": "sha256/89ea6c45979c0767194675d58732fad317e11f75bfd73c7c410585a8c722e6ac.glb",
-    "sha256": "89ea6c45979c0767194675d58732fad317e11f75bfd73c7c410585a8c722e6ac",
-    "bytes": 462332,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/delivery-crate/v2-linked-latch/preview.webp": {
-    "key": "sha256/757f5640d4bb14b3d18f8a089bdde1f5a2e47cb03087cf23adf14aeab9557be5.webp",
-    "sha256": "757f5640d4bb14b3d18f8a089bdde1f5a2e47cb03087cf23adf14aeab9557be5",
-    "bytes": 53970,
-    "mime": "image/webp"
-  },
-  "art/studio/delivery-crate/v2-lockable-lid/model.glb": {
-    "key": "sha256/ab4c7774989e6b5b697c04943d6eb490900399a566825a450008f18041e2cbe8.glb",
-    "sha256": "ab4c7774989e6b5b697c04943d6eb490900399a566825a450008f18041e2cbe8",
-    "bytes": 733044,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/delivery-crate/v2-lockable-lid/preview-closed.webp": {
-    "key": "sha256/23d5f3c17d0e36a0e05ca6d37a9da432cb99badb6ee9622d4d6724fdfa69d0b3.webp",
-    "sha256": "23d5f3c17d0e36a0e05ca6d37a9da432cb99badb6ee9622d4d6724fdfa69d0b3",
-    "bytes": 8994,
-    "mime": "image/webp"
-  },
-  "art/studio/delivery-crate/v2-lockable-lid/preview-hinge.webp": {
-    "key": "sha256/828fd4f103326cfad8a4809b2c77e4f61bc91433a4ffffd87d051581533e01fb.webp",
-    "sha256": "828fd4f103326cfad8a4809b2c77e4f61bc91433a4ffffd87d051581533e01fb",
-    "bytes": 16286,
-    "mime": "image/webp"
-  },
-  "art/studio/delivery-crate/v2-lockable-lid/preview.webp": {
-    "key": "sha256/2fc53ca4a79e56c9c332be5541e05cf657e4f2995925bc29f2dcd878c6f3b544.webp",
-    "sha256": "2fc53ca4a79e56c9c332be5541e05cf657e4f2995925bc29f2dcd878c6f3b544",
-    "bytes": 11816,
     "mime": "image/webp"
   },
   "art/studio/eldritch-monster/v1/model.glb": {
@@ -479,54 +155,6 @@
     "bytes": 15226,
     "mime": "image/webp"
   },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/lod-distance.glb": {
-    "key": "sha256/746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9.glb",
-    "sha256": "746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9",
-    "bytes": 910576,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/model.glb": {
-    "key": "sha256/38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8.glb",
-    "sha256": "38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8",
-    "bytes": 3437868,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-ab.webp": {
-    "key": "sha256/fd124af894c9c53cc32e0d238211a016592f81fbc59cd9e246010c4a079bdf0b.webp",
-    "sha256": "fd124af894c9c53cc32e0d238211a016592f81fbc59cd9e246010c4a079bdf0b",
-    "bytes": 53464,
-    "mime": "image/webp"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-fog-ab.webp": {
-    "key": "sha256/c736c80f16b1bd0a0202aa6bc123f372c362e9029668f02a2eb92a825e1b2f77.webp",
-    "sha256": "c736c80f16b1bd0a0202aa6bc123f372c362e9029668f02a2eb92a825e1b2f77",
-    "bytes": 59470,
-    "mime": "image/webp"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-grain-ab.webp": {
-    "key": "sha256/87ac366adecb42edf8ed2c0190240787d0afdefaf5c7643bb4d31bc884b2426c.webp",
-    "sha256": "87ac366adecb42edf8ed2c0190240787d0afdefaf5c7643bb4d31bc884b2426c",
-    "bytes": 97656,
-    "mime": "image/webp"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-lod-ab.webp": {
-    "key": "sha256/1e7152da87e0ae14dcba2de2aa2e92648aded31f52cae4dc7cd2ce5ad6e572c1.webp",
-    "sha256": "1e7152da87e0ae14dcba2de2aa2e92648aded31f52cae4dc7cd2ce5ad6e572c1",
-    "bytes": 17076,
-    "mime": "image/webp"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-mount-ab.webp": {
-    "key": "sha256/56a322fba1f446be29e04d15650f2860e325901191b17c77afc17d24b6dfcb37.webp",
-    "sha256": "56a322fba1f446be29e04d15650f2860e325901191b17c77afc17d24b6dfcb37",
-    "bytes": 91432,
-    "mime": "image/webp"
-  },
-  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview.webp": {
-    "key": "sha256/384c9dc3264eab16639888fc777728342d49c307b59ef135ef1832cc1f8d9a42.webp",
-    "sha256": "384c9dc3264eab16639888fc777728342d49c307b59ef135ef1832cc1f8d9a42",
-    "bytes": 51590,
-    "mime": "image/webp"
-  },
   "art/studio/gothic-church/v1/model.glb": {
     "key": "sha256/5f676f2d1e3793c79d9727dd63d6a138aa6cedcc9d4be964f71b9f685d9c02ff.glb",
     "sha256": "5f676f2d1e3793c79d9727dd63d6a138aa6cedcc9d4be964f71b9f685d9c02ff",
@@ -537,54 +165,6 @@
     "key": "sha256/94fdab236e7101c60d099b88a6bf153d1bf5b0439d6815d5a66ffa6c7109dcba.webp",
     "sha256": "94fdab236e7101c60d099b88a6bf153d1bf5b0439d6815d5a66ffa6c7109dcba",
     "bytes": 14654,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/lod-distance.glb": {
-    "key": "sha256/6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f.glb",
-    "sha256": "6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f",
-    "bytes": 394132,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/model.glb": {
-    "key": "sha256/4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e.glb",
-    "sha256": "4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e",
-    "bytes": 900824,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview-ab.webp": {
-    "key": "sha256/fb6947b80b30a1c0c1f9a9ee160474eb0e6e38d577647eb5ec4a8174fe84f39d.webp",
-    "sha256": "fb6947b80b30a1c0c1f9a9ee160474eb0e6e38d577647eb5ec4a8174fe84f39d",
-    "bytes": 61694,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview-fog-ab.webp": {
-    "key": "sha256/f63bdef597dcaf35151bf638cc219e6b393fc0bb4fde317db45683eea0378c58.webp",
-    "sha256": "f63bdef597dcaf35151bf638cc219e6b393fc0bb4fde317db45683eea0378c58",
-    "bytes": 48298,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview-gable-ab.webp": {
-    "key": "sha256/41454c3a1acf0df00614e5bfdf15c5ec57b42a3350093e58400c2f51b1a5ee9d.webp",
-    "sha256": "41454c3a1acf0df00614e5bfdf15c5ec57b42a3350093e58400c2f51b1a5ee9d",
-    "bytes": 80192,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview-lod-ab.webp": {
-    "key": "sha256/48103275bd2f53f1433401b75bc90ba5db1c686c9eaed042ef501e97b6a01bf4.webp",
-    "sha256": "48103275bd2f53f1433401b75bc90ba5db1c686c9eaed042ef501e97b6a01bf4",
-    "bytes": 17882,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview-side-ab.webp": {
-    "key": "sha256/06f2301a06a42a4132f2f4d9d4d565f50ad5da9eef574a43a8e17e37587934c3.webp",
-    "sha256": "06f2301a06a42a4132f2f4d9d4d565f50ad5da9eef574a43a8e17e37587934c3",
-    "bytes": 51554,
-    "mime": "image/webp"
-  },
-  "art/studio/gothic-church/v2-weathered-slate/preview.webp": {
-    "key": "sha256/0f5979fc93ea827420158a53ff40feb32aedf6ba39e7197e78adfa4990009dc6.webp",
-    "sha256": "0f5979fc93ea827420158a53ff40feb32aedf6ba39e7197e78adfa4990009dc6",
-    "bytes": 53354,
     "mime": "image/webp"
   },
   "art/studio/humpback-whale/v1/model.glb": {
@@ -599,42 +179,6 @@
     "bytes": 8270,
     "mime": "image/webp"
   },
-  "art/studio/humpback-whale/v2-swim/lod-2.glb": {
-    "key": "sha256/b05f56f0aad0d5aeec8a30c7db222ea99fe5c0633ba6e463d4a70777cb7117c3.glb",
-    "sha256": "b05f56f0aad0d5aeec8a30c7db222ea99fe5c0633ba6e463d4a70777cb7117c3",
-    "bytes": 1328560,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/humpback-whale/v2-swim/model.glb": {
-    "key": "sha256/d84413bde1b33124aeaefc4347998a5ea606d1d1c950de55cd3aa402af5c759e.glb",
-    "sha256": "d84413bde1b33124aeaefc4347998a5ea606d1d1c950de55cd3aa402af5c759e",
-    "bytes": 4159360,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/humpback-whale/v2-swim/preview-compare.webp": {
-    "key": "sha256/f2cd2b6eb1d328904b139a0ab1a9bf3edf02c3ff7505227083dc50b7938b2414.webp",
-    "sha256": "f2cd2b6eb1d328904b139a0ab1a9bf3edf02c3ff7505227083dc50b7938b2414",
-    "bytes": 54596,
-    "mime": "image/webp"
-  },
-  "art/studio/humpback-whale/v2-swim/preview-shadow.webp": {
-    "key": "sha256/a58d156fd00754ff899b227ace51fbb321bf3494bcb8e9ff1bffb3f113b0c1b9.webp",
-    "sha256": "a58d156fd00754ff899b227ace51fbb321bf3494bcb8e9ff1bffb3f113b0c1b9",
-    "bytes": 16000,
-    "mime": "image/webp"
-  },
-  "art/studio/humpback-whale/v2-swim/preview-swim.webp": {
-    "key": "sha256/d6eff046fe86c1e828564d80fe28b1c8c89141c2f1657dbbf1e4eb65098609aa.webp",
-    "sha256": "d6eff046fe86c1e828564d80fe28b1c8c89141c2f1657dbbf1e4eb65098609aa",
-    "bytes": 35784,
-    "mime": "image/webp"
-  },
-  "art/studio/humpback-whale/v2-swim/preview.webp": {
-    "key": "sha256/0961bbd5b15d4f06cbb06270899b2d8e93b77af95d2a2fae91a92469035ee21c.webp",
-    "sha256": "0961bbd5b15d4f06cbb06270899b2d8e93b77af95d2a2fae91a92469035ee21c",
-    "bytes": 27374,
-    "mime": "image/webp"
-  },
   "art/studio/kraken/v1/model.glb": {
     "key": "sha256/80d6cb9ed83901f474e1e3c62cdc85a857bc4a581701d47cf71cf84d4bf56448.glb",
     "sha256": "80d6cb9ed83901f474e1e3c62cdc85a857bc4a581701d47cf71cf84d4bf56448",
@@ -645,72 +189,6 @@
     "key": "sha256/380c4473045be84b0400616b828a28eaf104982a37320df6c08d4b522a0cf6d8.webp",
     "sha256": "380c4473045be84b0400616b828a28eaf104982a37320df6c08d4b522a0cf6d8",
     "bytes": 15552,
-    "mime": "image/webp"
-  },
-  "art/studio/kraken/v2-drift/lod-2.glb": {
-    "key": "sha256/12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f.glb",
-    "sha256": "12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f",
-    "bytes": 1110408,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/kraken/v2-drift/model.glb": {
-    "key": "sha256/53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65.glb",
-    "sha256": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
-    "bytes": 2895264,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/kraken/v2-drift/preview-compare.webp": {
-    "key": "sha256/3053dcc2268e17e5dcff2e5f5cb339dfa0402f03fba116684eb345d18ef6b65f.webp",
-    "sha256": "3053dcc2268e17e5dcff2e5f5cb339dfa0402f03fba116684eb345d18ef6b65f",
-    "bytes": 113672,
-    "mime": "image/webp"
-  },
-  "art/studio/kraken/v2-drift/preview-motion.webp": {
-    "key": "sha256/c060fa331b54670c29c848e80591031cacfb4fa0be3b9af376a1058843c63109.webp",
-    "sha256": "c060fa331b54670c29c848e80591031cacfb4fa0be3b9af376a1058843c63109",
-    "bytes": 80140,
-    "mime": "image/webp"
-  },
-  "art/studio/kraken/v2-drift/preview.webp": {
-    "key": "sha256/24e3cc09dda233ad8bcd6587ef4857b6500cf3bffb0690c13238f1cabae89c92.webp",
-    "sha256": "24e3cc09dda233ad8bcd6587ef4857b6500cf3bffb0690c13238f1cabae89c92",
-    "bytes": 38216,
-    "mime": "image/webp"
-  },
-  "art/studio/landing-net/v2-pouch-motion/model.glb": {
-    "key": "sha256/1ea087a2fcf23e11723364149ea7b62027516cc762fcb9ceeb9807a1b30720ce.glb",
-    "sha256": "1ea087a2fcf23e11723364149ea7b62027516cc762fcb9ceeb9807a1b30720ce",
-    "bytes": 84172,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/landing-net/v2-pouch-motion/preview-rest-fit.webp": {
-    "key": "sha256/7af0883ff4a75142ccc920f1ae42adecbc99ed5b30366ce98fc21ec3d66da6aa.webp",
-    "sha256": "7af0883ff4a75142ccc920f1ae42adecbc99ed5b30366ce98fc21ec3d66da6aa",
-    "bytes": 25078,
-    "mime": "image/webp"
-  },
-  "art/studio/landing-net/v2-pouch-motion/preview.webp": {
-    "key": "sha256/0335b042192fec3884b5638f61332b60c3f60c497a1aa05489166efa62d8298c.webp",
-    "sha256": "0335b042192fec3884b5638f61332b60c3f60c497a1aa05489166efa62d8298c",
-    "bytes": 21680,
-    "mime": "image/webp"
-  },
-  "art/studio/oak-barrel/v2-removable-lid/model.glb": {
-    "key": "sha256/21f2c8cf93772c574de10b8e5c3a68b96b12c7debf83a23111f77fedcba52f17.glb",
-    "sha256": "21f2c8cf93772c574de10b8e5c3a68b96b12c7debf83a23111f77fedcba52f17",
-    "bytes": 65024,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/oak-barrel/v2-removable-lid/preview-installed.webp": {
-    "key": "sha256/a7ac6d8dfb13e5ee36549e05fc86545f6514d6204217bc0ec4dddfed7282032a.webp",
-    "sha256": "a7ac6d8dfb13e5ee36549e05fc86545f6514d6204217bc0ec4dddfed7282032a",
-    "bytes": 29916,
-    "mime": "image/webp"
-  },
-  "art/studio/oak-barrel/v2-removable-lid/preview.webp": {
-    "key": "sha256/185400a790ad2c13c7a8d7ada7acd93c141fd1076789f735dc9d92cab18fb1b4.webp",
-    "sha256": "185400a790ad2c13c7a8d7ada7acd93c141fd1076789f735dc9d92cab18fb1b4",
-    "bytes": 20948,
     "mime": "image/webp"
   },
   "art/studio/oil-lantern/v1/model.glb": {
@@ -725,60 +203,6 @@
     "bytes": 17166,
     "mime": "image/webp"
   },
-  "art/studio/oil-lantern/v2-storm-wick/lod-cage/model.glb": {
-    "key": "sha256/fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e.glb",
-    "sha256": "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e",
-    "bytes": 256632,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/lod-cage/preview.jpg": {
-    "key": "sha256/8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df.jpg",
-    "sha256": "8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df",
-    "bytes": 132490,
-    "mime": "image/jpeg"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/model.glb": {
-    "key": "sha256/828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08.glb",
-    "sha256": "828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08",
-    "bytes": 860808,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/preview-ab-day.webp": {
-    "key": "sha256/acc810b4917324b88992e2845bcbb6ad1782bf742c9830ab813b7b3bbd661f83.webp",
-    "sha256": "acc810b4917324b88992e2845bcbb6ad1782bf742c9830ab813b7b3bbd661f83",
-    "bytes": 32326,
-    "mime": "image/webp"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/preview-candidate-day-off.webp": {
-    "key": "sha256/01beb2a3868bcf7482b3a506dfa7f5e1bf54df8d7e6511d7ddc04205c5e4fef8.webp",
-    "sha256": "01beb2a3868bcf7482b3a506dfa7f5e1bf54df8d7e6511d7ddc04205c5e4fef8",
-    "bytes": 18168,
-    "mime": "image/webp"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/preview-candidate-night-on.webp": {
-    "key": "sha256/088cc0f8c62ba226db0eab4f212a284bc1ea9be225e1eed98c7e218c8e8cac26.webp",
-    "sha256": "088cc0f8c62ba226db0eab4f212a284bc1ea9be225e1eed98c7e218c8e8cac26",
-    "bytes": 12988,
-    "mime": "image/webp"
-  },
-  "art/studio/oil-lantern/v2-storm-wick/preview-switch-night.webp": {
-    "key": "sha256/89d77de25cac7629d08cabd475bfcf5127776522f81c3d0a9a41587e08868204.webp",
-    "sha256": "89d77de25cac7629d08cabd475bfcf5127776522f81c3d0a9a41587e08868204",
-    "bytes": 28676,
-    "mime": "image/webp"
-  },
-  "art/studio/old-oak-bucket/v2-swinging-bail/model.glb": {
-    "key": "sha256/32fcf6398bb735c8d32808f13d813f636310f8716b9b2ee5ee621fe10dcdb44e.glb",
-    "sha256": "32fcf6398bb735c8d32808f13d813f636310f8716b9b2ee5ee621fe10dcdb44e",
-    "bytes": 50748,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/old-oak-bucket/v2-swinging-bail/preview.webp": {
-    "key": "sha256/a0739031ef3c83e0b6ff20b187b807251a99e0209022b2c7735cd5f9bf24b805.webp",
-    "sha256": "a0739031ef3c83e0b6ff20b187b807251a99e0209022b2c7735cd5f9bf24b805",
-    "bytes": 33338,
-    "mime": "image/webp"
-  },
   "art/studio/one-eyed-aberration/v1/model.glb": {
     "key": "sha256/1f0e8dd1d5fef9252d7d69d04f47d8203bdc35c52ac08bae1c52af4c66065bbe.glb",
     "sha256": "1f0e8dd1d5fef9252d7d69d04f47d8203bdc35c52ac08bae1c52af4c66065bbe",
@@ -789,36 +213,6 @@
     "key": "sha256/9f7c69a34cdbb7b3dadd4e655c51f66b8c1c42d75f605065c666cd9714a932d3.webp",
     "sha256": "9f7c69a34cdbb7b3dadd4e655c51f66b8c1c42d75f605065c666cd9714a932d3",
     "bytes": 20662,
-    "mime": "image/webp"
-  },
-  "art/studio/one-eyed-aberration/v2-gaze/lod-2.glb": {
-    "key": "sha256/99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6.glb",
-    "sha256": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
-    "bytes": 359220,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/one-eyed-aberration/v2-gaze/model.glb": {
-    "key": "sha256/bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c.glb",
-    "sha256": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
-    "bytes": 947880,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/one-eyed-aberration/v2-gaze/preview-compare.webp": {
-    "key": "sha256/f72aac01c145c9f81436d937f462ed7567200e09ead78c4b1a0cad0e62129607.webp",
-    "sha256": "f72aac01c145c9f81436d937f462ed7567200e09ead78c4b1a0cad0e62129607",
-    "bytes": 112286,
-    "mime": "image/webp"
-  },
-  "art/studio/one-eyed-aberration/v2-gaze/preview-gaze.webp": {
-    "key": "sha256/7b0d5fcdbb3ca2d67472bd0cf55da306345b215c2590dcdc0d1dc80f7c34a4a6.webp",
-    "sha256": "7b0d5fcdbb3ca2d67472bd0cf55da306345b215c2590dcdc0d1dc80f7c34a4a6",
-    "bytes": 59538,
-    "mime": "image/webp"
-  },
-  "art/studio/one-eyed-aberration/v2-gaze/preview.webp": {
-    "key": "sha256/ba1ec7ea14b586ecc221786e1804b72b4fb203862d2a1e5985c794ba87f39b39.webp",
-    "sha256": "ba1ec7ea14b586ecc221786e1804b72b4fb203862d2a1e5985c794ba87f39b39",
-    "bytes": 33134,
     "mime": "image/webp"
   },
   "art/studio/pirate-ship/v1/model.glb": {
@@ -833,30 +227,6 @@
     "bytes": 9998,
     "mime": "image/webp"
   },
-  "art/studio/produce-crate/v2-pickable-apple/model.glb": {
-    "key": "sha256/c166d907f83a948b09ea690ddf259b400ac0354f31857d82c618caec6a741f5d.glb",
-    "sha256": "c166d907f83a948b09ea690ddf259b400ac0354f31857d82c618caec6a741f5d",
-    "bytes": 94692,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/produce-crate/v2-pickable-apple/preview-cargo-slot.webp": {
-    "key": "sha256/f4db82515fa704b3b373942047b57bd922df02b842cd049019e1312edfba54b1.webp",
-    "sha256": "f4db82515fa704b3b373942047b57bd922df02b842cd049019e1312edfba54b1",
-    "bytes": 28264,
-    "mime": "image/webp"
-  },
-  "art/studio/produce-crate/v2-pickable-apple/preview-closed.webp": {
-    "key": "sha256/f34fe13bbec79133ebd8b26def141b7a3f6f3b50f98129560bb2c7a3220289da.webp",
-    "sha256": "f34fe13bbec79133ebd8b26def141b7a3f6f3b50f98129560bb2c7a3220289da",
-    "bytes": 20968,
-    "mime": "image/webp"
-  },
-  "art/studio/produce-crate/v2-pickable-apple/preview.webp": {
-    "key": "sha256/34fecedfed69b8d4ff5dc2eac23cc42d53191f9769d1c3dda8d9a7e41feb5bdc.webp",
-    "sha256": "34fecedfed69b8d4ff5dc2eac23cc42d53191f9769d1c3dda8d9a7e41feb5bdc",
-    "bytes": 21366,
-    "mime": "image/webp"
-  },
   "art/studio/ritual-statue/v1/model.glb": {
     "key": "sha256/9eda556ac97cb781e47239f4ff357624a37e00fbd14ac4ba3b69b069694625e0.glb",
     "sha256": "9eda556ac97cb781e47239f4ff357624a37e00fbd14ac4ba3b69b069694625e0",
@@ -867,24 +237,6 @@
     "key": "sha256/6eeb058e89de4af75a92a51816a94eda82d7091d1ced6550659062519409dcc3.webp",
     "sha256": "6eeb058e89de4af75a92a51816a94eda82d7091d1ced6550659062519409dcc3",
     "bytes": 17810,
-    "mime": "image/webp"
-  },
-  "art/studio/rope-handled-chest/v2-optional-lift/model.glb": {
-    "key": "sha256/d42db7a329cf937d64a956c51af03122862f1df716f1066e3a5d7bfc25a329db.glb",
-    "sha256": "d42db7a329cf937d64a956c51af03122862f1df716f1066e3a5d7bfc25a329db",
-    "bytes": 289636,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/rope-handled-chest/v2-optional-lift/preview-harbour-ab.webp": {
-    "key": "sha256/813894e90af1f57cf82cadba874e56c42ab7303b3ed11cf993bb6d38a69752b6.webp",
-    "sha256": "813894e90af1f57cf82cadba874e56c42ab7303b3ed11cf993bb6d38a69752b6",
-    "bytes": 45018,
-    "mime": "image/webp"
-  },
-  "art/studio/rope-handled-chest/v2-optional-lift/preview.webp": {
-    "key": "sha256/62d1c9629fa64e5511268e81cd7e85a85f8da1c539791dcbc4df59fce83c9d15.webp",
-    "sha256": "62d1c9629fa64e5511268e81cd7e85a85f8da1c539791dcbc4df59fce83c9d15",
-    "bytes": 68574,
     "mime": "image/webp"
   },
   "art/studio/ruined-lighthouse/v1/model.glb": {
@@ -899,48 +251,6 @@
     "bytes": 17738,
     "mime": "image/webp"
   },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/lod-distance.glb": {
-    "key": "sha256/b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326.glb",
-    "sha256": "b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326",
-    "bytes": 567176,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/model.glb": {
-    "key": "sha256/b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d.glb",
-    "sha256": "b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d",
-    "bytes": 2382892,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-ab.webp": {
-    "key": "sha256/831a54fd3d5e72787ca2d99cf463a5b4f7e2ea84f0a5fcb5024677efa8521c9f.webp",
-    "sha256": "831a54fd3d5e72787ca2d99cf463a5b4f7e2ea84f0a5fcb5024677efa8521c9f",
-    "bytes": 62122,
-    "mime": "image/webp"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-fog-ab.webp": {
-    "key": "sha256/b810d3fd7707baa1434fa39b26c58fd58f3c9a073d7065859346607e4c6b4a62.webp",
-    "sha256": "b810d3fd7707baa1434fa39b26c58fd58f3c9a073d7065859346607e4c6b4a62",
-    "bytes": 60622,
-    "mime": "image/webp"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-grain-ab.webp": {
-    "key": "sha256/a6776bbea74b96ef313c76b2d9b1b60ec23f07f9ca03c379d6c21b236f1cffd4.webp",
-    "sha256": "a6776bbea74b96ef313c76b2d9b1b60ec23f07f9ca03c379d6c21b236f1cffd4",
-    "bytes": 103392,
-    "mime": "image/webp"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-lod-ab.webp": {
-    "key": "sha256/8e31028cd92b4dc82b81c30a24f5bea2f31c3338a309128bdacd461513764e57.webp",
-    "sha256": "8e31028cd92b4dc82b81c30a24f5bea2f31c3338a309128bdacd461513764e57",
-    "bytes": 19238,
-    "mime": "image/webp"
-  },
-  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview.webp": {
-    "key": "sha256/96d653c1c95eda36c30836fa8e3a6c7191aa65e1bf31a494f8f6cefe8aa6aa5a.webp",
-    "sha256": "96d653c1c95eda36c30836fa8e3a6c7191aa65e1bf31a494f8f6cefe8aa6aa5a",
-    "bytes": 40388,
-    "mime": "image/webp"
-  },
   "art/studio/sea-castle/v1/model.glb": {
     "key": "sha256/58fa76f71cb5e2a8144052337659b0762d13a8276f8dbdcb506ea8c57da25b23.glb",
     "sha256": "58fa76f71cb5e2a8144052337659b0762d13a8276f8dbdcb506ea8c57da25b23",
@@ -951,42 +261,6 @@
     "key": "sha256/efaf39afadff4fb13da918757f63af5098a3e7d399d2ba5e1a8b3525d5cdc322.webp",
     "sha256": "efaf39afadff4fb13da918757f63af5098a3e7d399d2ba5e1a8b3525d5cdc322",
     "bytes": 6868,
-    "mime": "image/webp"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/model.glb": {
-    "key": "sha256/e69bfb2122a4af6f2fafee3566c1fb34a6d5735bed2cce083f0723be6f376ab4.glb",
-    "sha256": "e69bfb2122a4af6f2fafee3566c1fb34a6d5735bed2cce083f0723be6f376ab4",
-    "bytes": 1377880,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/preview-ab-harbor.webp": {
-    "key": "sha256/c6d2603ed0488c7151e21d2bbdb8fa189c310dacd8a4093b80bc5b9d217d03cc.webp",
-    "sha256": "c6d2603ed0488c7151e21d2bbdb8fa189c310dacd8a4093b80bc5b9d217d03cc",
-    "bytes": 28618,
-    "mime": "image/webp"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/preview-ab-tide.webp": {
-    "key": "sha256/257d8af057d27660919a06fb90d2290d4ab52ec0ec2ec1b64f7857327b3dea33.webp",
-    "sha256": "257d8af057d27660919a06fb90d2290d4ab52ec0ec2ec1b64f7857327b3dea33",
-    "bytes": 24256,
-    "mime": "image/webp"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/preview-harbor.webp": {
-    "key": "sha256/258e9988452f44d481165479fd91515fcf714bb77248b2ac5565cdd128bb931f.webp",
-    "sha256": "258e9988452f44d481165479fd91515fcf714bb77248b2ac5565cdd128bb931f",
-    "bytes": 17066,
-    "mime": "image/webp"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/preview-rear.webp": {
-    "key": "sha256/e8b7044c7e2e2451d8ff98b95863aa186fb121ee544ba4847999ddc0213a12f4.webp",
-    "sha256": "e8b7044c7e2e2451d8ff98b95863aa186fb121ee544ba4847999ddc0213a12f4",
-    "bytes": 14086,
-    "mime": "image/webp"
-  },
-  "art/studio/sea-castle/v3-drowned-refuge/preview-tide.webp": {
-    "key": "sha256/107c19853e37bbaf417f221e877704c1d4b5ca74d8471a387dac8ae0336c238e.webp",
-    "sha256": "107c19853e37bbaf417f221e877704c1d4b5ca74d8471a387dac8ae0336c238e",
-    "bytes": 13492,
     "mime": "image/webp"
   },
   "art/studio/sextant/v1/model.glb": {
@@ -1001,36 +275,6 @@
     "bytes": 9496,
     "mime": "image/webp"
   },
-  "art/studio/sextant/v2-compact-static/model.glb": {
-    "key": "sha256/83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77.glb",
-    "sha256": "83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77",
-    "bytes": 2281616,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/sextant/v2-compact-static/preview-ab.webp": {
-    "key": "sha256/830a7662a9e091ecf1b6ec3e0206893344187ce78a31fd3ce9644a84db3e754b.webp",
-    "sha256": "830a7662a9e091ecf1b6ec3e0206893344187ce78a31fd3ce9644a84db3e754b",
-    "bytes": 30520,
-    "mime": "image/webp"
-  },
-  "art/studio/sextant/v2-compact-static/preview-dusk-ab.webp": {
-    "key": "sha256/aaefbf014a4469bc1438636de08793326857f5da32b33cef84049ea04eb14421.webp",
-    "sha256": "aaefbf014a4469bc1438636de08793326857f5da32b33cef84049ea04eb14421",
-    "bytes": 46830,
-    "mime": "image/webp"
-  },
-  "art/studio/sextant/v2-compact-static/preview-engraving-ab.webp": {
-    "key": "sha256/6a6f0060f436d264662fb9df1ce7df07a0e22a066402c239a2895d840584e3a5.webp",
-    "sha256": "6a6f0060f436d264662fb9df1ce7df07a0e22a066402c239a2895d840584e3a5",
-    "bytes": 107290,
-    "mime": "image/webp"
-  },
-  "art/studio/sextant/v2-compact-static/preview.webp": {
-    "key": "sha256/66c62471eae87d59d0bd2607487a1fe2e0f86c7e5ab27c878a412906035c4707.webp",
-    "sha256": "66c62471eae87d59d0bd2607487a1fe2e0f86c7e5ab27c878a412906035c4707",
-    "bytes": 18128,
-    "mime": "image/webp"
-  },
   "art/studio/skull/v1/model.glb": {
     "key": "sha256/b54aafd9915c72cfb4aeafabaddecb1b5a58ffff61f32d7a7c6cbe5ce4bd100e.glb",
     "sha256": "b54aafd9915c72cfb4aeafabaddecb1b5a58ffff61f32d7a7c6cbe5ce4bd100e",
@@ -1043,34 +287,172 @@
     "bytes": 18568,
     "mime": "image/webp"
   },
-  "art/studio/skull/v2-browser-lod/lod-2.glb": {
-    "key": "sha256/5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b.glb",
-    "sha256": "5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b",
-    "bytes": 2382888,
-    "mime": "model/gltf-binary"
+  "art/studio/soundtrack/v1-first-edition/audio/anchor-at-daybreak.mp3": {
+    "key": "sha256/6581046fe5da8fa2a6415123c8ab0b53fcc887e607cc4e7045478f15d09f5690.mp3",
+    "sha256": "6581046fe5da8fa2a6415123c8ab0b53fcc887e607cc4e7045478f15d09f5690",
+    "bytes": 4375651,
+    "mime": "audio/mpeg"
   },
-  "art/studio/skull/v2-browser-lod/model.glb": {
-    "key": "sha256/12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc.glb",
-    "sha256": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
-    "bytes": 3979848,
-    "mime": "model/gltf-binary"
+  "art/studio/soundtrack/v1-first-edition/audio/rite-of-the-sunless-sea.mp3": {
+    "key": "sha256/733ddfde77c3d1a4e36373e6ef87d17c68eca41507759f182a104bedf99422e1.mp3",
+    "sha256": "733ddfde77c3d1a4e36373e6ef87d17c68eca41507759f182a104bedf99422e1",
+    "bytes": 4297284,
+    "mime": "audio/mpeg"
   },
-  "art/studio/skull/v2-browser-lod/preview-apertures.webp": {
-    "key": "sha256/889d134e54e3b1bbfff8c58ba3f932bd0290706e62e6c52b310df8b63cb141ee.webp",
-    "sha256": "889d134e54e3b1bbfff8c58ba3f932bd0290706e62e6c52b310df8b63cb141ee",
-    "bytes": 163708,
+  "art/studio/soundtrack/v1-first-edition/audio/Sail_On_Lone_Sail.mp3": {
+    "key": "sha256/0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca.mp3",
+    "sha256": "0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca",
+    "bytes": 4944720,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/Sail_On_Lone_Sail_Instrumental.mp3": {
+    "key": "sha256/1b9de323a237630ac5fe5b1e92d58db3d1603c1ad57fd293b5b6c2fb85a98559.mp3",
+    "sha256": "1b9de323a237630ac5fe5b1e92d58db3d1603c1ad57fd293b5b6c2fb85a98559",
+    "bytes": 5298288,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/sails-against-the-horizon.mp3": {
+    "key": "sha256/6a60bc913b55eeb7bf11553f96271ad30267c2f1998908724f385c81e1576643.mp3",
+    "sha256": "6a60bc913b55eeb7bf11553f96271ad30267c2f1998908724f385c81e1576643",
+    "bytes": 4283491,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/salt-and-splintered-wood.mp3": {
+    "key": "sha256/b691b0591b58311d57efab0daf16aaf6cd5c73dd8d64e7386ae9b2a67808cd42.mp3",
+    "sha256": "b691b0591b58311d57efab0daf16aaf6cd5c73dd8d64e7386ae9b2a67808cd42",
+    "bytes": 4339289,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/salt-and-the-setting-sun.mp3": {
+    "key": "sha256/a5d46fea0e2032138b8570d881795bc1d6421e3a1488c99706c173e580e6e215.mp3",
+    "sha256": "a5d46fea0e2032138b8570d881795bc1d6421e3a1488c99706c173e580e6e215",
+    "bytes": 4322361,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/stars-below-the-surface.mp3": {
+    "key": "sha256/7dc72b803e1d35a16a2879df823269d23351b52f88e18cb02dd68938a56a549c.mp3",
+    "sha256": "7dc72b803e1d35a16a2879df823269d23351b52f88e18cb02dd68938a56a549c",
+    "bytes": 4340542,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-bronze-beneath-the-tide.mp3": {
+    "key": "sha256/ea1b68760a7276f23653e045ca6ff334c9f1e2fc7554727151b115c9de342804.mp3",
+    "sha256": "ea1b68760a7276f23653e045ca6ff334c9f1e2fc7554727151b115c9de342804",
+    "bytes": 4293522,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-candlelit-cabin.mp3": {
+    "key": "sha256/561fc6548a3960117289559a80771b5d108c6d09ecd8de93b9c5ee7fa0a9b268.mp3",
+    "sha256": "561fc6548a3960117289559a80771b5d108c6d09ecd8de93b9c5ee7fa0a9b268",
+    "bytes": 4311703,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-harbor-lantern.mp3": {
+    "key": "sha256/c9a32d8db009dd87e62fe4153aa40ae01a5458a45c045c54d345ddf0f15e8b2d.mp3",
+    "sha256": "c9a32d8db009dd87e62fe4153aa40ae01a5458a45c045c54d345ddf0f15e8b2d",
+    "bytes": 4268445,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/the-quiet-latitude.mp3": {
+    "key": "sha256/3e90f244c73c4f0be077300fa011947b76058f7a2c9458d7d7c1f6053608d487.mp3",
+    "sha256": "3e90f244c73c4f0be077300fa011947b76058f7a2c9458d7d7c1f6053608d487",
+    "bytes": 4245875,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/The_Restless_Main.mp3": {
+    "key": "sha256/0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f.mp3",
+    "sha256": "0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f",
+    "bytes": 3466488,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/tides-of-the-nameless.mp3": {
+    "key": "sha256/50944c5f071e9b3e0733bfb137c643ff749e7ff9d2f9ab54b6123d5ad2526faf.mp3",
+    "sha256": "50944c5f071e9b3e0733bfb137c643ff749e7ff9d2f9ab54b6123d5ad2526faf",
+    "bytes": 4266564,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/album-hero.webp": {
+    "key": "sha256/f5af8eefffe0ee5dbf8fe2801627029c0addc2bc3e38a99f95f07af60ff68b80.webp",
+    "sha256": "f5af8eefffe0ee5dbf8fe2801627029c0addc2bc3e38a99f95f07af60ff68b80",
+    "bytes": 38412,
     "mime": "image/webp"
   },
-  "art/studio/skull/v2-browser-lod/preview-compare.webp": {
-    "key": "sha256/775f002203dc18431d66d4ff015ff239ad0c4dbaea24d21cb083a6f519fa94b5.webp",
-    "sha256": "775f002203dc18431d66d4ff015ff239ad0c4dbaea24d21cb083a6f519fa94b5",
-    "bytes": 93432,
+  "art/studio/soundtrack/v1-first-edition/covers/anchor-at-daybreak.webp": {
+    "key": "sha256/9c19700e5608d8cbe25fb9426e001ea4966082293ecad2006ff22949857aa887.webp",
+    "sha256": "9c19700e5608d8cbe25fb9426e001ea4966082293ecad2006ff22949857aa887",
+    "bytes": 3576,
     "mime": "image/webp"
   },
-  "art/studio/skull/v2-browser-lod/preview.webp": {
-    "key": "sha256/298beaf4d6759e779f9103ddb569d4ea50166d1d37fceeb4fe7535922d68e0d9.webp",
-    "sha256": "298beaf4d6759e779f9103ddb569d4ea50166d1d37fceeb4fe7535922d68e0d9",
-    "bytes": 32862,
+  "art/studio/soundtrack/v1-first-edition/covers/rite-of-the-sunless-sea.webp": {
+    "key": "sha256/83871e65d25df6c6158d6fb5111c25afde1539bfdc3864089e57059267a7ebb8.webp",
+    "sha256": "83871e65d25df6c6158d6fb5111c25afde1539bfdc3864089e57059267a7ebb8",
+    "bytes": 2374,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/sail-on-lone-sail.webp": {
+    "key": "sha256/fe04b73f0be2e240bf78922e20c0c15d61a98448109c2521d81938e45602bed3.webp",
+    "sha256": "fe04b73f0be2e240bf78922e20c0c15d61a98448109c2521d81938e45602bed3",
+    "bytes": 2790,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/sails-against-the-horizon.webp": {
+    "key": "sha256/b44ade6d0c1f0b3e6ca1e8da7c09b4f1735e32053017fbf84abd235ddffc86b0.webp",
+    "sha256": "b44ade6d0c1f0b3e6ca1e8da7c09b4f1735e32053017fbf84abd235ddffc86b0",
+    "bytes": 2660,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/salt-and-splintered-wood.webp": {
+    "key": "sha256/7c05288ddf4aa65680a41340282607cc2914c5380e8bfd8a17290e1ca36f8ff0.webp",
+    "sha256": "7c05288ddf4aa65680a41340282607cc2914c5380e8bfd8a17290e1ca36f8ff0",
+    "bytes": 2618,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/salt-and-the-setting-sun.webp": {
+    "key": "sha256/c91caf829f36002c366f679e566b58d606484670b0e6e91af194d8f722b1d843.webp",
+    "sha256": "c91caf829f36002c366f679e566b58d606484670b0e6e91af194d8f722b1d843",
+    "bytes": 2930,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/stars-below-the-surface.webp": {
+    "key": "sha256/26cc7c93c94063c12aecbe9929abd73fa47ccf139903a91e8545c9a43c11cc4f.webp",
+    "sha256": "26cc7c93c94063c12aecbe9929abd73fa47ccf139903a91e8545c9a43c11cc4f",
+    "bytes": 2372,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/the-bronze-beneath-the-tide.webp": {
+    "key": "sha256/e574aee13c9d4f71874e9ec96399ea9c0c35602f6ee2ee5bf46af806fbf2ddaa.webp",
+    "sha256": "e574aee13c9d4f71874e9ec96399ea9c0c35602f6ee2ee5bf46af806fbf2ddaa",
+    "bytes": 1214,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/the-candlelit-cabin.webp": {
+    "key": "sha256/89344c3066e1b07a2ab510a1bd9b998c87e76529fe235dbbb0090a2a28262ef3.webp",
+    "sha256": "89344c3066e1b07a2ab510a1bd9b998c87e76529fe235dbbb0090a2a28262ef3",
+    "bytes": 4090,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/the-harbor-lantern.webp": {
+    "key": "sha256/ea57e05b4610995b3351b57b7575e7bc2fa4186c47d0a99b27f5bced3e5be8fb.webp",
+    "sha256": "ea57e05b4610995b3351b57b7575e7bc2fa4186c47d0a99b27f5bced3e5be8fb",
+    "bytes": 3678,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/the-quiet-latitude.webp": {
+    "key": "sha256/9e09c7dfd92244889989a46a1928ddf8ac958ed81513342e9338b39dba503445.webp",
+    "sha256": "9e09c7dfd92244889989a46a1928ddf8ac958ed81513342e9338b39dba503445",
+    "bytes": 2032,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/the-restless-main.webp": {
+    "key": "sha256/d90c48cf8b798ab005e75dc75be79e56fe82e72b880c1feff2a961b70beafcbd.webp",
+    "sha256": "d90c48cf8b798ab005e75dc75be79e56fe82e72b880c1feff2a961b70beafcbd",
+    "bytes": 2482,
+    "mime": "image/webp"
+  },
+  "art/studio/soundtrack/v1-first-edition/covers/tides-of-the-nameless.webp": {
+    "key": "sha256/484119081b23cb395c26f108064d07d520fa40a5836329ac0451d1929d4dfa4d.webp",
+    "sha256": "484119081b23cb395c26f108064d07d520fa40a5836329ac0451d1929d4dfa4d",
+    "bytes": 2026,
     "mime": "image/webp"
   },
   "art/studio/spiked-tentacle-monster/v1/model.glb": {
@@ -1085,102 +467,6 @@
     "bytes": 9562,
     "mime": "image/webp"
   },
-  "art/studio/spiked-tentacle-monster/v2-crest/lod-2.glb": {
-    "key": "sha256/d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac.glb",
-    "sha256": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
-    "bytes": 932600,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/spiked-tentacle-monster/v2-crest/model.glb": {
-    "key": "sha256/4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e.glb",
-    "sha256": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
-    "bytes": 2451688,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/spiked-tentacle-monster/v2-crest/preview-compare.webp": {
-    "key": "sha256/e32f094e5ae989285495021f8ed84a3ac876e44fa43b4d3c8e83c8c998e261a0.webp",
-    "sha256": "e32f094e5ae989285495021f8ed84a3ac876e44fa43b4d3c8e83c8c998e261a0",
-    "bytes": 60824,
-    "mime": "image/webp"
-  },
-  "art/studio/spiked-tentacle-monster/v2-crest/preview-crest.webp": {
-    "key": "sha256/9ac61183ceea6f3cb02c7e65843dfd3d063c5881fa2d8688cbd116b277fc67dc.webp",
-    "sha256": "9ac61183ceea6f3cb02c7e65843dfd3d063c5881fa2d8688cbd116b277fc67dc",
-    "bytes": 58848,
-    "mime": "image/webp"
-  },
-  "art/studio/spiked-tentacle-monster/v2-crest/preview.webp": {
-    "key": "sha256/33a501599db63125cc991f04305a6b4bb2f48906d14f5983b1e0207570a57fdb.webp",
-    "sha256": "33a501599db63125cc991f04305a6b4bb2f48906d14f5983b1e0207570a57fdb",
-    "bytes": 19850,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/model.glb": {
-    "key": "sha256/41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f.glb",
-    "sha256": "41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f",
-    "bytes": 1732612,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview-ab.webp": {
-    "key": "sha256/2fbec5cbae06ce322444c83af670628667737c56c975ceea164b0e3246ffc272.webp",
-    "sha256": "2fbec5cbae06ce322444c83af670628667737c56c975ceea164b0e3246ffc272",
-    "bytes": 36934,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview-cloth-ab.webp": {
-    "key": "sha256/44bb31268ef9b9500cd0ff570c9539a165ada189b492a88b73931e985096735c.webp",
-    "sha256": "44bb31268ef9b9500cd0ff570c9539a165ada189b492a88b73931e985096735c",
-    "bytes": 52166,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview-hull-ab.webp": {
-    "key": "sha256/42420668bb320999cd620ca469e4aef90286db85afd52f45f48ca7064e45d0b3.webp",
-    "sha256": "42420668bb320999cd620ca469e4aef90286db85afd52f45f48ca7064e45d0b3",
-    "bytes": 48510,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview-rain.webp": {
-    "key": "sha256/f6da41a4bb0371da78dd3731e69d9037543dcf3b2a07bbee58f727cc8fcb09c3.webp",
-    "sha256": "f6da41a4bb0371da78dd3731e69d9037543dcf3b2a07bbee58f727cc8fcb09c3",
-    "bytes": 133716,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview-wind.webp": {
-    "key": "sha256/2c479f8a457d4f62d84216060867dc241aaf27f128083836b6f70906ed7c5e92.webp",
-    "sha256": "2c479f8a457d4f62d84216060867dc241aaf27f128083836b6f70906ed7c5e92",
-    "bytes": 54490,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v1-weathered/preview.webp": {
-    "key": "sha256/c1d3b3cc430528bc72b093af1b86fad7c3ba21a0a1f34ab44838a5363fa20782.webp",
-    "sha256": "c1d3b3cc430528bc72b093af1b86fad7c3ba21a0a1f34ab44838a5363fa20782",
-    "bytes": 46304,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v2-canvas-repairs/model.glb": {
-    "key": "sha256/7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5.glb",
-    "sha256": "7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5",
-    "bytes": 1732680,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/starter-sloop/v2-canvas-repairs/preview-compare.webp": {
-    "key": "sha256/c0755a37f296a67682dbf9b0e0fcdd782ca96f2315d4e311ee2489297e8c8eb0.webp",
-    "sha256": "c0755a37f296a67682dbf9b0e0fcdd782ca96f2315d4e311ee2489297e8c8eb0",
-    "bytes": 165288,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v2-canvas-repairs/preview-wind.webp": {
-    "key": "sha256/067b3434e8d5215ef82523b2873f989a6c969cbc0717d713c042a3777bd237ca.webp",
-    "sha256": "067b3434e8d5215ef82523b2873f989a6c969cbc0717d713c042a3777bd237ca",
-    "bytes": 114696,
-    "mime": "image/webp"
-  },
-  "art/studio/starter-sloop/v2-canvas-repairs/preview.webp": {
-    "key": "sha256/8f7fc957a6914cac393384086f1c2e79a3f96e39d92151a5c6fbc71dfc16f50d.webp",
-    "sha256": "8f7fc957a6914cac393384086f1c2e79a3f96e39d92151a5c6fbc71dfc16f50d",
-    "bytes": 57164,
-    "mime": "image/webp"
-  },
   "art/studio/stone-monolith/v1/model.glb": {
     "key": "sha256/c8e8602933a90d50252ed13c3d6f0b9d063cea9c41eca7996adc72193c78ee69.glb",
     "sha256": "c8e8602933a90d50252ed13c3d6f0b9d063cea9c41eca7996adc72193c78ee69",
@@ -1191,48 +477,6 @@
     "key": "sha256/c46a1aa15591dcb4d81ac87f223427f3b606cb95de6648769e8683d6e6b50ee3.webp",
     "sha256": "c46a1aa15591dcb4d81ac87f223427f3b606cb95de6648769e8683d6e6b50ee3",
     "bytes": 20932,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/lod-distance.glb": {
-    "key": "sha256/a72d7c200e08f3e2d895a44dfd7318fe8e37b84d61b28667aa11847725feaa75.glb",
-    "sha256": "a72d7c200e08f3e2d895a44dfd7318fe8e37b84d61b28667aa11847725feaa75",
-    "bytes": 359364,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/model.glb": {
-    "key": "sha256/0ecadcaa62facf2c00a076bdec2b4122e6c9f460a8a6fbe6425560460e3df26b.glb",
-    "sha256": "0ecadcaa62facf2c00a076bdec2b4122e6c9f460a8a6fbe6425560460e3df26b",
-    "bytes": 1878484,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/preview-ab.webp": {
-    "key": "sha256/79602d97e005394d6ffbc1040301a2c221214f399a5a91c7b3a156d0faf27c24.webp",
-    "sha256": "79602d97e005394d6ffbc1040301a2c221214f399a5a91c7b3a156d0faf27c24",
-    "bytes": 54090,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/preview-fog-ab.webp": {
-    "key": "sha256/7483e7be0a4b9abb8c40f0510c87adee4420b79aad7819cc0ef28cae48019228.webp",
-    "sha256": "7483e7be0a4b9abb8c40f0510c87adee4420b79aad7819cc0ef28cae48019228",
-    "bytes": 52708,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/preview-lod-ab.webp": {
-    "key": "sha256/da12a4b6a2321d9338c437def7181ba5834ed3a8b29ae751304b58c1931a639a.webp",
-    "sha256": "da12a4b6a2321d9338c437def7181ba5834ed3a8b29ae751304b58c1931a639a",
-    "bytes": 19118,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/preview-relief.webp": {
-    "key": "sha256/5daca5c33857826fdd20f793405b7755cab1317e73c2ebf79c0b4af4db04910f.webp",
-    "sha256": "5daca5c33857826fdd20f793405b7755cab1317e73c2ebf79c0b4af4db04910f",
-    "bytes": 45572,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-monolith/v2-saltbound-marker/preview.webp": {
-    "key": "sha256/75c6b19c724f165c07477be702ce5fbae5d5fa2d62da30b8064c8a15294657a3.webp",
-    "sha256": "75c6b19c724f165c07477be702ce5fbae5d5fa2d62da30b8064c8a15294657a3",
-    "bytes": 34462,
     "mime": "image/webp"
   },
   "art/studio/stone-temple-ruins/v1/model.glb": {
@@ -1247,36 +491,6 @@
     "bytes": 19546,
     "mime": "image/webp"
   },
-  "art/studio/stone-temple-ruins/v2-low-tide-votive/model.glb": {
-    "key": "sha256/4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e.glb",
-    "sha256": "4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e",
-    "bytes": 2611844,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-ab.webp": {
-    "key": "sha256/07a40cb596b4b2965a4ce54ff3b7216715ff1693e43b16016629c858124a5f92.webp",
-    "sha256": "07a40cb596b4b2965a4ce54ff3b7216715ff1693e43b16016629c858124a5f92",
-    "bytes": 71912,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-fog-ab.webp": {
-    "key": "sha256/0a43e62bf5b86fce655d38aaffd6729e05d534405559fc5e3e34d3c3fb669cff.webp",
-    "sha256": "0a43e62bf5b86fce655d38aaffd6729e05d534405559fc5e3e34d3c3fb669cff",
-    "bytes": 47070,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-portal-ab.webp": {
-    "key": "sha256/689721fd15bfc13dce88f56f6cfac17fed536017bb2c0121d3c8832be5c26e5e.webp",
-    "sha256": "689721fd15bfc13dce88f56f6cfac17fed536017bb2c0121d3c8832be5c26e5e",
-    "bytes": 92646,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview.webp": {
-    "key": "sha256/287f75c65126d76ae25baad39eb33314158b7ed6bed36dcd3bcfb65f965d2bcd.webp",
-    "sha256": "287f75c65126d76ae25baad39eb33314158b7ed6bed36dcd3bcfb65f965d2bcd",
-    "bytes": 51536,
-    "mime": "image/webp"
-  },
   "art/studio/stone-wood-dock/v1/model.glb": {
     "key": "sha256/0505e882902681139b23bb8ae9f7b073a182eb9fa929cd87a1d2fca72381bb53.glb",
     "sha256": "0505e882902681139b23bb8ae9f7b073a182eb9fa929cd87a1d2fca72381bb53",
@@ -1287,48 +501,6 @@
     "key": "sha256/d4e813eab70b76c2db9f29dd92e2daa4b4cec2a452f472b669cf11426719a47d.webp",
     "sha256": "d4e813eab70b76c2db9f29dd92e2daa4b4cec2a452f472b669cf11426719a47d",
     "bytes": 14512,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/model.glb": {
-    "key": "sha256/09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547.glb",
-    "sha256": "09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547",
-    "bytes": 1910692,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-ab.webp": {
-    "key": "sha256/df538be9aa626be4843c6ef412d838e6f39403c3a6d936d15bd503270993b91b.webp",
-    "sha256": "df538be9aa626be4843c6ef412d838e6f39403c3a6d936d15bd503270993b91b",
-    "bytes": 52548,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-entry-ab.webp": {
-    "key": "sha256/c6bb99408800de073b952448a8faf44abf2167710f94ee841e9586514449b482.webp",
-    "sha256": "c6bb99408800de073b952448a8faf44abf2167710f94ee841e9586514449b482",
-    "bytes": 51702,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-fog-ab.webp": {
-    "key": "sha256/57aab33a54b94e9fc55afd4d1bf74beeb2a7e771a50ee9cdb81638bd6c75d064.webp",
-    "sha256": "57aab33a54b94e9fc55afd4d1bf74beeb2a7e771a50ee9cdb81638bd6c75d064",
-    "bytes": 41680,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-seam-ab.webp": {
-    "key": "sha256/2f8d0b10a6c941e8da9344e3c243184769d5fa6ab726ed5c1ca3abf42ee6e6ae.webp",
-    "sha256": "2f8d0b10a6c941e8da9344e3c243184769d5fa6ab726ed5c1ca3abf42ee6e6ae",
-    "bytes": 52304,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-top-ab.webp": {
-    "key": "sha256/23d9301095fbe195c30271ab769eaf948301893466d4504ca64f14fc8313ebfa.webp",
-    "sha256": "23d9301095fbe195c30271ab769eaf948301893466d4504ca64f14fc8313ebfa",
-    "bytes": 75178,
-    "mime": "image/webp"
-  },
-  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview.webp": {
-    "key": "sha256/da8467972b7c3f7294b930b09d132a701f78c7334f5e809162020d47cb459c96.webp",
-    "sha256": "da8467972b7c3f7294b930b09d132a701f78c7334f5e809162020d47cb459c96",
-    "bytes": 40834,
     "mime": "image/webp"
   },
   "art/studio/symmetrical-whale/v1/model.glb": {
@@ -1343,36 +515,6 @@
     "bytes": 7880,
     "mime": "image/webp"
   },
-  "art/studio/symmetrical-whale/v2-glide-trim/lod-2.glb": {
-    "key": "sha256/dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f.glb",
-    "sha256": "dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f",
-    "bytes": 477908,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/symmetrical-whale/v2-glide-trim/model.glb": {
-    "key": "sha256/ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5.glb",
-    "sha256": "ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5",
-    "bytes": 1218348,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/symmetrical-whale/v2-glide-trim/preview-compare.webp": {
-    "key": "sha256/6085d433329f013322dc1976758d9630c4f4e95b442c994e08b7eebef7d1c257.webp",
-    "sha256": "6085d433329f013322dc1976758d9630c4f4e95b442c994e08b7eebef7d1c257",
-    "bytes": 48610,
-    "mime": "image/webp"
-  },
-  "art/studio/symmetrical-whale/v2-glide-trim/preview-trim.webp": {
-    "key": "sha256/f0f1bbe0b87d3676170029955e6a4ed6d3687d0ef5c3d6675ccdbe8d875f6d83.webp",
-    "sha256": "f0f1bbe0b87d3676170029955e6a4ed6d3687d0ef5c3d6675ccdbe8d875f6d83",
-    "bytes": 64430,
-    "mime": "image/webp"
-  },
-  "art/studio/symmetrical-whale/v2-glide-trim/preview.webp": {
-    "key": "sha256/83ec2c57fe4471736f640e83014a04f9029d8f27c2dc4291d1ef876ce89354a0.webp",
-    "sha256": "83ec2c57fe4471736f640e83014a04f9029d8f27c2dc4291d1ef876ce89354a0",
-    "bytes": 10058,
-    "mime": "image/webp"
-  },
   "art/studio/tentacle-statue/v1/model.glb": {
     "key": "sha256/f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee.glb",
     "sha256": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee",
@@ -1383,36 +525,6 @@
     "key": "sha256/7c88360994a0fa537252311d95bc84f82f6d1bf7b48b3cab63a8578c6bfab455.webp",
     "sha256": "7c88360994a0fa537252311d95bc84f82f6d1bf7b48b3cab63a8578c6bfab455",
     "bytes": 19080,
-    "mime": "image/webp"
-  },
-  "art/studio/tentacle-statue/v2-salt-edge/lod-2.glb": {
-    "key": "sha256/f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22.glb",
-    "sha256": "f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22",
-    "bytes": 1065080,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/tentacle-statue/v2-salt-edge/model.glb": {
-    "key": "sha256/0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79.glb",
-    "sha256": "0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79",
-    "bytes": 2528500,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/tentacle-statue/v2-salt-edge/preview-compare.webp": {
-    "key": "sha256/e1b4a3a9b15497e730b7a21bffabc844b464ee4f25b78d5c90d09b4b183cc463.webp",
-    "sha256": "e1b4a3a9b15497e730b7a21bffabc844b464ee4f25b78d5c90d09b4b183cc463",
-    "bytes": 88972,
-    "mime": "image/webp"
-  },
-  "art/studio/tentacle-statue/v2-salt-edge/preview-finish.webp": {
-    "key": "sha256/bcddc943adcb39513a3135adb4d72c45e8b010db8aa0c6a24e80287ee3fc3fca.webp",
-    "sha256": "bcddc943adcb39513a3135adb4d72c45e8b010db8aa0c6a24e80287ee3fc3fca",
-    "bytes": 89706,
-    "mime": "image/webp"
-  },
-  "art/studio/tentacle-statue/v2-salt-edge/preview.webp": {
-    "key": "sha256/496cb24f668d69ec77f1398b6211db3ac15f3befd3aa587d0ad71b1327577cc8.webp",
-    "sha256": "496cb24f668d69ec77f1398b6211db3ac15f3befd3aa587d0ad71b1327577cc8",
-    "bytes": 38472,
     "mime": "image/webp"
   },
   "art/studio/three-mast-ship/v1/model.glb": {
@@ -1427,48 +539,6 @@
     "bytes": 13112,
     "mime": "image/webp"
   },
-  "art/studio/three-mast-ship/v2-static-exterior/model.glb": {
-    "key": "sha256/cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56.glb",
-    "sha256": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
-    "bytes": 4119616,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/three-mast-ship/v2-static-exterior/preview-compare.webp": {
-    "key": "sha256/589bedf4e418f7e53a2369f2ef681a12099e369a3014feda2212303bb3408d19.webp",
-    "sha256": "589bedf4e418f7e53a2369f2ef681a12099e369a3014feda2212303bb3408d19",
-    "bytes": 84552,
-    "mime": "image/webp"
-  },
-  "art/studio/three-mast-ship/v2-static-exterior/preview-distance.webp": {
-    "key": "sha256/c2a9721a624ce5ea863bedd6106a8ca715904bf7a789dedbe1c07451402290e7.webp",
-    "sha256": "c2a9721a624ce5ea863bedd6106a8ca715904bf7a789dedbe1c07451402290e7",
-    "bytes": 23644,
-    "mime": "image/webp"
-  },
-  "art/studio/three-mast-ship/v2-static-exterior/preview.webp": {
-    "key": "sha256/2a29e83051df091f5f5042222e44a2dbfba65e269da18ff1586fcc28868a917b.webp",
-    "sha256": "2a29e83051df091f5f5042222e44a2dbfba65e269da18ff1586fcc28868a917b",
-    "bytes": 33934,
-    "mime": "image/webp"
-  },
-  "art/studio/three-mast-ship/v3-seated-pennant/model.glb": {
-    "key": "sha256/88700910b948827b1286947b3867819362317ea86824e8ec0cbe1d5e4f246327.glb",
-    "sha256": "88700910b948827b1286947b3867819362317ea86824e8ec0cbe1d5e4f246327",
-    "bytes": 4129800,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-close.png": {
-    "key": "sha256/96ce741ce4539c64d238e4a06a89daa34c4b1f5cd45296ed6071007adfe49a0f.png",
-    "sha256": "96ce741ce4539c64d238e4a06a89daa34c4b1f5cd45296ed6071007adfe49a0f",
-    "bytes": 797911,
-    "mime": "image/png"
-  },
-  "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-whole.png": {
-    "key": "sha256/2282955958374bd6b72609d1f5ea75702c47508bf4190a5725b0a79c866c8a3f.png",
-    "sha256": "2282955958374bd6b72609d1f5ea75702c47508bf4190a5725b0a79c866c8a3f",
-    "bytes": 123034,
-    "mime": "image/png"
-  },
   "art/studio/treasure-chest/v1/model.glb": {
     "key": "sha256/7b245f2896d61262487ce9bb23b07c0dfad89057384fe25694ad2e631f485b2b.glb",
     "sha256": "7b245f2896d61262487ce9bb23b07c0dfad89057384fe25694ad2e631f485b2b",
@@ -1479,36 +549,6 @@
     "key": "sha256/fcc2676420e6ebae21fad98c0e2cd9d4ca214519328cb5810825d718c3508635.webp",
     "sha256": "fcc2676420e6ebae21fad98c0e2cd9d4ca214519328cb5810825d718c3508635",
     "bytes": 20300,
-    "mime": "image/webp"
-  },
-  "art/studio/treasure-chest/v2-saltworn-static/lod-2.glb": {
-    "key": "sha256/b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00.glb",
-    "sha256": "b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00",
-    "bytes": 1254128,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/treasure-chest/v2-saltworn-static/model.glb": {
-    "key": "sha256/fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac.glb",
-    "sha256": "fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac",
-    "bytes": 3689836,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/treasure-chest/v2-saltworn-static/preview-compare.webp": {
-    "key": "sha256/ea6502f0d7a09e40a93b9865b7a960c4320ed2f61a1f31d5ef339666e9b6cde2.webp",
-    "sha256": "ea6502f0d7a09e40a93b9865b7a960c4320ed2f61a1f31d5ef339666e9b6cde2",
-    "bytes": 96146,
-    "mime": "image/webp"
-  },
-  "art/studio/treasure-chest/v2-saltworn-static/preview-detail.webp": {
-    "key": "sha256/0e1a2386fbec2e07329d417f2b3ce3ff76886cb9be01546f1cc11dee59102d68.webp",
-    "sha256": "0e1a2386fbec2e07329d417f2b3ce3ff76886cb9be01546f1cc11dee59102d68",
-    "bytes": 119998,
-    "mime": "image/webp"
-  },
-  "art/studio/treasure-chest/v2-saltworn-static/preview.webp": {
-    "key": "sha256/da524eba27ca25b980f2a017fe3d8e6009ec17e5f09fdfd123a8ae2ccc96c3ef.webp",
-    "sha256": "da524eba27ca25b980f2a017fe3d8e6009ec17e5f09fdfd123a8ae2ccc96c3ef",
-    "bytes": 67668,
     "mime": "image/webp"
   },
   "art/studio/two-mast-ship/v1/model.glb": {
@@ -1523,42 +563,6 @@
     "bytes": 16010,
     "mime": "image/webp"
   },
-  "art/studio/two-mast-ship/v2-fore-ensign/model.glb": {
-    "key": "sha256/e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c.glb",
-    "sha256": "e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c",
-    "bytes": 3019656,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/two-mast-ship/v2-fore-ensign/preview-ab.webp": {
-    "key": "sha256/9cc938dd1ebfa0e08b4c136467c53f493edb18117e292dbc450eb9169574ccda.webp",
-    "sha256": "9cc938dd1ebfa0e08b4c136467c53f493edb18117e292dbc450eb9169574ccda",
-    "bytes": 62092,
-    "mime": "image/webp"
-  },
-  "art/studio/two-mast-ship/v2-fore-ensign/preview-dusk-ab.webp": {
-    "key": "sha256/478de04f2c96b49af9be8d0f4f91407ec212d68d719ea49a5fec66d9c1efc00b.webp",
-    "sha256": "478de04f2c96b49af9be8d0f4f91407ec212d68d719ea49a5fec66d9c1efc00b",
-    "bytes": 49762,
-    "mime": "image/webp"
-  },
-  "art/studio/two-mast-ship/v2-fore-ensign/preview-hoist-ab.webp": {
-    "key": "sha256/10901efa6ba273e21539a4efee3c8ee0ab874969dab5ad12300aa93c8828b279.webp",
-    "sha256": "10901efa6ba273e21539a4efee3c8ee0ab874969dab5ad12300aa93c8828b279",
-    "bytes": 24164,
-    "mime": "image/webp"
-  },
-  "art/studio/two-mast-ship/v2-fore-ensign/preview-motion.webp": {
-    "key": "sha256/45031178367ebe345be3b4e951e060e24d512ba0023f4feb20abb8ab5f84ed79.webp",
-    "sha256": "45031178367ebe345be3b4e951e060e24d512ba0023f4feb20abb8ab5f84ed79",
-    "bytes": 24278,
-    "mime": "image/webp"
-  },
-  "art/studio/two-mast-ship/v2-fore-ensign/preview.webp": {
-    "key": "sha256/8ed325c2a61bf34dc5c9b72763b83749f3ed205658ec2ba8f78050ea945cb979.webp",
-    "sha256": "8ed325c2a61bf34dc5c9b72763b83749f3ed205658ec2ba8f78050ea945cb979",
-    "bytes": 42744,
-    "mime": "image/webp"
-  },
   "art/studio/wooden-pier/v1/model.glb": {
     "key": "sha256/1450d70c469a58413045d056a68201172d988766b7a4a982597547b040c59e41.glb",
     "sha256": "1450d70c469a58413045d056a68201172d988766b7a4a982597547b040c59e41",
@@ -1569,54 +573,6 @@
     "key": "sha256/243383cb42c6c33eb9312556a0d5f9e580dca182b63a70e3768557341da98bea.webp",
     "sha256": "243383cb42c6c33eb9312556a0d5f9e580dca182b63a70e3768557341da98bea",
     "bytes": 12238,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/model.glb": {
-    "key": "sha256/b9c4384c12f88ceae8592af8c5150bc9ac2e5a345002551cf8384fc6c636e566.glb",
-    "sha256": "b9c4384c12f88ceae8592af8c5150bc9ac2e5a345002551cf8384fc6c636e566",
-    "bytes": 1083680,
-    "mime": "model/gltf-binary"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-ab.webp": {
-    "key": "sha256/8ca92171541426fcf0a35a3e7f4c0664ced855ca1958f9115aae507e3cb9cb67.webp",
-    "sha256": "8ca92171541426fcf0a35a3e7f4c0664ced855ca1958f9115aae507e3cb9cb67",
-    "bytes": 30266,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-far.webp": {
-    "key": "sha256/3c50858fe4b4c281dc2a1441523c7d0c0df4060874977613484e6f9f2fc46907.webp",
-    "sha256": "3c50858fe4b4c281dc2a1441523c7d0c0df4060874977613484e6f9f2fc46907",
-    "bytes": 5690,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-hanger.webp": {
-    "key": "sha256/e2c0a3543d4a411310778a66f9d4bc7623bbc68e32f459008dc94666d50831ea.webp",
-    "sha256": "e2c0a3543d4a411310778a66f9d4bc7623bbc68e32f459008dc94666d50831ea",
-    "bytes": 11954,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-structure.webp": {
-    "key": "sha256/64dab956990bb2601c26b0344f757a7adb9db13c887ea0327f523ce0f8052e82.webp",
-    "sha256": "64dab956990bb2601c26b0344f757a7adb9db13c887ea0327f523ce0f8052e82",
-    "bytes": 23366,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-tide-ab.webp": {
-    "key": "sha256/3c9f1c8fee43b5a61bc95847ce3c01b0240376f4cac6ab96635841a08f70b896.webp",
-    "sha256": "3c9f1c8fee43b5a61bc95847ce3c01b0240376f4cac6ab96635841a08f70b896",
-    "bytes": 20762,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-tide.webp": {
-    "key": "sha256/863e107cd98c27b41f385c82137399731d28ee75d58b24b792753751a327653b.webp",
-    "sha256": "863e107cd98c27b41f385c82137399731d28ee75d58b24b792753751a327653b",
-    "bytes": 13968,
-    "mime": "image/webp"
-  },
-  "art/studio/wooden-pier/v2-tideweather/preview-walk.webp": {
-    "key": "sha256/85777e0fc21ed93027c441512aab8bcb21c0bbcb6c5da7afd0c76e99c59570d9.webp",
-    "sha256": "85777e0fc21ed93027c441512aab8bcb21c0bbcb6c5da7afd0c76e99c59570d9",
-    "bytes": 58174,
     "mime": "image/webp"
   },
   "assets/archaeology/kiln-wreck.glb": {
@@ -1894,5 +850,1217 @@
     "sha256": "d3dee429cf7eb77017bc4493d4b77b5bffa8e6961f015ac0d8af0f49ff905e86",
     "bytes": 420296,
     "mime": "model/gltf-binary"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/lod-distance.glb": {
+    "key": "sha256/5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5.glb",
+    "sha256": "5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5",
+    "bytes": 492396,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/model.glb": {
+    "key": "sha256/4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266.glb",
+    "sha256": "4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266",
+    "bytes": 2257224,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-ab.webp": {
+    "key": "sha256/4259a1c518e9965b3f38b22ccab89e1b1deaa2c05b49636ffd3c511fde8b1e08.webp",
+    "sha256": "4259a1c518e9965b3f38b22ccab89e1b1deaa2c05b49636ffd3c511fde8b1e08",
+    "bytes": 61838,
+    "mime": "image/webp"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-detail.webp": {
+    "key": "sha256/d1f9c03a22fee89e9d55416990430e0645d27d56e005b9c081ee6423642d8ddc.webp",
+    "sha256": "d1f9c03a22fee89e9d55416990430e0645d27d56e005b9c081ee6423642d8ddc",
+    "bytes": 62992,
+    "mime": "image/webp"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-fog-ab.webp": {
+    "key": "sha256/1b18e962d310a34b6acac6b226a5b583ac52d78adb35ac0074c21e073b4126eb.webp",
+    "sha256": "1b18e962d310a34b6acac6b226a5b583ac52d78adb35ac0074c21e073b4126eb",
+    "bytes": 58284,
+    "mime": "image/webp"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-lod-ab.webp": {
+    "key": "sha256/c29a26ce1968c7dc84a0f479747ac900100916f93a2df475586399d887cd3803.webp",
+    "sha256": "c29a26ce1968c7dc84a0f479747ac900100916f93a2df475586399d887cd3803",
+    "bytes": 26294,
+    "mime": "image/webp"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview-rear-ab.webp": {
+    "key": "sha256/5a73b36be8e758c321ed785f24a61e937ce72521135b5bbbb553d48e8bc1e6e5.webp",
+    "sha256": "5a73b36be8e758c321ed785f24a61e937ce72521135b5bbbb553d48e8bc1e6e5",
+    "bytes": 38274,
+    "mime": "image/webp"
+  },
+  "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview.webp": {
+    "key": "sha256/15144c9424bb67546b4fb95140af2027a6102de7964a80dbd6ed403b72509148.webp",
+    "sha256": "15144c9424bb67546b4fb95140af2027a6102de7964a80dbd6ed403b72509148",
+    "bytes": 47830,
+    "mime": "image/webp"
+  },
+  "art/studio/barnacles/v2-tide-colony/lod-1.glb": {
+    "key": "sha256/310360112faabe4b17942688405360bef9ecd22c6ec9c56659269e8346f708ff.glb",
+    "sha256": "310360112faabe4b17942688405360bef9ecd22c6ec9c56659269e8346f708ff",
+    "bytes": 83256,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/barnacles/v2-tide-colony/model.glb": {
+    "key": "sha256/8f666fae13d2c6ea23bbdd82e6d193389a4cd490fc9387c5201d5ca431c33297.glb",
+    "sha256": "8f666fae13d2c6ea23bbdd82e6d193389a4cd490fc9387c5201d5ca431c33297",
+    "bytes": 617512,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/barnacles/v2-tide-colony/preview-ab.webp": {
+    "key": "sha256/e088efd2505ddff3c257318b2537ce9a6ecc325d911c676fb3cf5f00471fd04e.webp",
+    "sha256": "e088efd2505ddff3c257318b2537ce9a6ecc325d911c676fb3cf5f00471fd04e",
+    "bytes": 43268,
+    "mime": "image/webp"
+  },
+  "art/studio/barnacles/v2-tide-colony/preview-colony.webp": {
+    "key": "sha256/e9678301e0cb8b973d6483aa59dedf2ca6f7751e3aee6f5a1909bb2e5251f595.webp",
+    "sha256": "e9678301e0cb8b973d6483aa59dedf2ca6f7751e3aee6f5a1909bb2e5251f595",
+    "bytes": 40854,
+    "mime": "image/webp"
+  },
+  "art/studio/barnacles/v2-tide-colony/preview-field-lod.webp": {
+    "key": "sha256/8cf0dab32afdf0113fb72538029641fc70b8ccdd71c004bfb85c8b96338b962a.webp",
+    "sha256": "8cf0dab32afdf0113fb72538029641fc70b8ccdd71c004bfb85c8b96338b962a",
+    "bytes": 70434,
+    "mime": "image/webp"
+  },
+  "art/studio/barnacles/v2-tide-colony/preview-field.webp": {
+    "key": "sha256/80812ec07539c467dfec48c31a4446fe007f8c598591dd609e0b9b6564cfca2e.webp",
+    "sha256": "80812ec07539c467dfec48c31a4446fe007f8c598591dd609e0b9b6564cfca2e",
+    "bytes": 79808,
+    "mime": "image/webp"
+  },
+  "art/studio/cabin-spyglass/v2-liftable-lens/model.glb": {
+    "key": "sha256/734ef65afb3cfa6c010daf2195e45eb9b9977c9dd0e2aa3cf5bee864c4b3eec1.glb",
+    "sha256": "734ef65afb3cfa6c010daf2195e45eb9b9977c9dd0e2aa3cf5bee864c4b3eec1",
+    "bytes": 309596,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/cabin-spyglass/v2-liftable-lens/preview-rest.webp": {
+    "key": "sha256/99a01adf3da182048b385d18aa60ef8e87bec815706de858ce9039721efab773.webp",
+    "sha256": "99a01adf3da182048b385d18aa60ef8e87bec815706de858ce9039721efab773",
+    "bytes": 11388,
+    "mime": "image/webp"
+  },
+  "art/studio/cabin-spyglass/v2-liftable-lens/preview.webp": {
+    "key": "sha256/d07862e58e073d1ad7dbe111d31684b53678c9571616f679552135105e765462.webp",
+    "sha256": "d07862e58e073d1ad7dbe111d31684b53678c9571616f679552135105e765462",
+    "bytes": 12104,
+    "mime": "image/webp"
+  },
+  "art/studio/cabin-spyglass/v2-sliding-drawtube/model.glb": {
+    "key": "sha256/e221f26f41fb938f058ee6d6c16ac17d93acf799d3634e999ae45f66ff0bd213.glb",
+    "sha256": "e221f26f41fb938f058ee6d6c16ac17d93acf799d3634e999ae45f66ff0bd213",
+    "bytes": 223412,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/cabin-spyglass/v2-sliding-drawtube/preview.webp": {
+    "key": "sha256/7ad7b7ecbb0ab0676dfadeb69be95fdcdecbd5c6ecb9b4263fe903f2d78c9779.webp",
+    "sha256": "7ad7b7ecbb0ab0676dfadeb69be95fdcdecbd5c6ecb9b4263fe903f2d78c9779",
+    "bytes": 25636,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/model.glb": {
+    "key": "sha256/75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2.glb",
+    "sha256": "75b8f8a6e937a60fade3735be00b205c29d422c5b57e82ff2d2e417a6b1458f2",
+    "bytes": 916564,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview-ab.webp": {
+    "key": "sha256/790ccb2cc61f2e293331c6d610bc2c622a3effde9c21780353cd49ba10fabc64.webp",
+    "sha256": "790ccb2cc61f2e293331c6d610bc2c622a3effde9c21780353cd49ba10fabc64",
+    "bytes": 41102,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview-cabin-ab.webp": {
+    "key": "sha256/37aa3f32180dba973d355ca02521a69b98356b584f2f20325c9eef09832874ea.webp",
+    "sha256": "37aa3f32180dba973d355ca02521a69b98356b584f2f20325c9eef09832874ea",
+    "bytes": 106632,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview-headings.webp": {
+    "key": "sha256/0660f5c384582071f637834968957aea120a3d079299570449a56bbef483a3ac.webp",
+    "sha256": "0660f5c384582071f637834968957aea120a3d079299570449a56bbef483a3ac",
+    "bytes": 139524,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview-rear.webp": {
+    "key": "sha256/a4cb11828c7db76a103d435a1763416988e4c2dd2df03f0da30c14aa537910e7.webp",
+    "sha256": "a4cb11828c7db76a103d435a1763416988e4c2dd2df03f0da30c14aa537910e7",
+    "bytes": 19382,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview-top-ab.webp": {
+    "key": "sha256/fd53e6f11e2fe425e51d95bd9437a4d7efb2d07d6a9e13bf9c60d61b016461e5.webp",
+    "sha256": "fd53e6f11e2fe425e51d95bd9437a4d7efb2d07d6a9e13bf9c60d61b016461e5",
+    "bytes": 65318,
+    "mime": "image/webp"
+  },
+  "art/studio/compass/v2-weathered-bearing/preview.webp": {
+    "key": "sha256/6e34ba2141cd145d5c3ea61b517937034ce3adc8a059daa2f57a4a37e9c8d2f2.webp",
+    "sha256": "6e34ba2141cd145d5c3ea61b517937034ce3adc8a059daa2f57a4a37e9c8d2f2",
+    "bytes": 68994,
+    "mime": "image/webp"
+  },
+  "art/studio/copper-lantern/v2-bail-mount/model.glb": {
+    "key": "sha256/e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a.glb",
+    "sha256": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
+    "bytes": 2086112,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/copper-lantern/v2-bail-mount/preview-compare.webp": {
+    "key": "sha256/d8faa0b8cff4155e18ea630e34bd6c26da4dac0a95e0cef45f9e11ce1762e2e5.webp",
+    "sha256": "d8faa0b8cff4155e18ea630e34bd6c26da4dac0a95e0cef45f9e11ce1762e2e5",
+    "bytes": 124122,
+    "mime": "image/webp"
+  },
+  "art/studio/copper-lantern/v2-bail-mount/preview-mount.webp": {
+    "key": "sha256/2e1138e8c6b7344feeb5e86f718fac2900161724443b92590c73bb787aa0c293.webp",
+    "sha256": "2e1138e8c6b7344feeb5e86f718fac2900161724443b92590c73bb787aa0c293",
+    "bytes": 85448,
+    "mime": "image/webp"
+  },
+  "art/studio/copper-lantern/v2-bail-mount/preview.webp": {
+    "key": "sha256/6f93e3044cace33270ecf97d938b3874f050e73973be07a6647ec538fbdce1a3.webp",
+    "sha256": "6f93e3044cace33270ecf97d938b3874f050e73973be07a6647ec538fbdce1a3",
+    "bytes": 54700,
+    "mime": "image/webp"
+  },
+  "art/studio/cthulhu-statue/v2-salt-tablet-idol/model.glb": {
+    "key": "sha256/7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43.glb",
+    "sha256": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43",
+    "bytes": 3622124,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-ab.webp": {
+    "key": "sha256/d896ad18bc5d7fe9cc87dc804e1e0f694719618dd334cef68f6bc64adaf89888.webp",
+    "sha256": "d896ad18bc5d7fe9cc87dc804e1e0f694719618dd334cef68f6bc64adaf89888",
+    "bytes": 85360,
+    "mime": "image/webp"
+  },
+  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-fog-ab.webp": {
+    "key": "sha256/b83ff3e252a20d6636233a14233dfc93f3df0a924a5d49bcf82b1a3d771f0224.webp",
+    "sha256": "b83ff3e252a20d6636233a14233dfc93f3df0a924a5d49bcf82b1a3d771f0224",
+    "bytes": 48968,
+    "mime": "image/webp"
+  },
+  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview-tablet-ab.webp": {
+    "key": "sha256/a0c841d7c30c1fb7545dcf4b4d31176e971965d2def7aa618bf60f722242548d.webp",
+    "sha256": "a0c841d7c30c1fb7545dcf4b4d31176e971965d2def7aa618bf60f722242548d",
+    "bytes": 108662,
+    "mime": "image/webp"
+  },
+  "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview.webp": {
+    "key": "sha256/136796ff9882a59fa5eac58c69999440bd2ee18274083d7109aa49b30591d794.webp",
+    "sha256": "136796ff9882a59fa5eac58c69999440bd2ee18274083d7109aa49b30591d794",
+    "bytes": 62828,
+    "mime": "image/webp"
+  },
+  "art/studio/dagon/v2-tideworn-idol/lod-distance.glb": {
+    "key": "sha256/3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb.glb",
+    "sha256": "3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb",
+    "bytes": 524756,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/dagon/v2-tideworn-idol/model.glb": {
+    "key": "sha256/a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d.glb",
+    "sha256": "a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d",
+    "bytes": 2147112,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/dagon/v2-tideworn-idol/preview-ab.webp": {
+    "key": "sha256/d8a8ee4e6513a6247479fde50a934e8bd13be75cea594b81ed7786c6c09e061c.webp",
+    "sha256": "d8a8ee4e6513a6247479fde50a934e8bd13be75cea594b81ed7786c6c09e061c",
+    "bytes": 52016,
+    "mime": "image/webp"
+  },
+  "art/studio/dagon/v2-tideworn-idol/preview-cheek.webp": {
+    "key": "sha256/1176df7387176629c18b9b668f949975502b2330ee966faa735bf1f2befcc93c.webp",
+    "sha256": "1176df7387176629c18b9b668f949975502b2330ee966faa735bf1f2befcc93c",
+    "bytes": 25456,
+    "mime": "image/webp"
+  },
+  "art/studio/dagon/v2-tideworn-idol/preview-fog-ab.webp": {
+    "key": "sha256/38ac4b4659d955900265bb7cae6d70d3811326bbbc1b391fef8dec795f7d57ec.webp",
+    "sha256": "38ac4b4659d955900265bb7cae6d70d3811326bbbc1b391fef8dec795f7d57ec",
+    "bytes": 49736,
+    "mime": "image/webp"
+  },
+  "art/studio/dagon/v2-tideworn-idol/preview-lod-ab.webp": {
+    "key": "sha256/e54a1231c7590eae64673979cb4b46d64cd721a55518b6dcf51dcdf68dd3b1c8.webp",
+    "sha256": "e54a1231c7590eae64673979cb4b46d64cd721a55518b6dcf51dcdf68dd3b1c8",
+    "bytes": 24514,
+    "mime": "image/webp"
+  },
+  "art/studio/dagon/v2-tideworn-idol/preview.webp": {
+    "key": "sha256/a56b99402987427e8a84ad3949667b5fbe6e4b9fb22c4db4fb572167f8624369.webp",
+    "sha256": "a56b99402987427e8a84ad3949667b5fbe6e4b9fb22c4db4fb572167f8624369",
+    "bytes": 31954,
+    "mime": "image/webp"
+  },
+  "art/studio/deep-sea-fish/v2-swim/lod-2.glb": {
+    "key": "sha256/0e9cc3e507d1afaae91b50588757d563ac017312e8a24c635f502007e7cda435.glb",
+    "sha256": "0e9cc3e507d1afaae91b50588757d563ac017312e8a24c635f502007e7cda435",
+    "bytes": 1159176,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/deep-sea-fish/v2-swim/model.glb": {
+    "key": "sha256/0d1b62f4883dd2e35368f915022550bbbc45acf60c2978437d5bfaf6a21b5576.glb",
+    "sha256": "0d1b62f4883dd2e35368f915022550bbbc45acf60c2978437d5bfaf6a21b5576",
+    "bytes": 3324244,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/deep-sea-fish/v2-swim/preview-compare.webp": {
+    "key": "sha256/3df6aaf6ad5dde69664aa54b0cd7dcf065b455316dae44c96bb523b38eeae426.webp",
+    "sha256": "3df6aaf6ad5dde69664aa54b0cd7dcf065b455316dae44c96bb523b38eeae426",
+    "bytes": 38152,
+    "mime": "image/webp"
+  },
+  "art/studio/deep-sea-fish/v2-swim/preview-lod-handoff.webp": {
+    "key": "sha256/c1b0374d97d0a1d67781c2ea45757567770fda7530469a08be3b231f297b8f48.webp",
+    "sha256": "c1b0374d97d0a1d67781c2ea45757567770fda7530469a08be3b231f297b8f48",
+    "bytes": 57348,
+    "mime": "image/webp"
+  },
+  "art/studio/deep-sea-fish/v2-swim/preview-swim.webp": {
+    "key": "sha256/00af0223b6c3abcc773149f46eac57ca7ddbf3ba14fecddd81fde18ce3c54c7a.webp",
+    "sha256": "00af0223b6c3abcc773149f46eac57ca7ddbf3ba14fecddd81fde18ce3c54c7a",
+    "bytes": 59242,
+    "mime": "image/webp"
+  },
+  "art/studio/deep-sea-fish/v2-swim/preview.webp": {
+    "key": "sha256/53a0ead2d636447fdd7858b6fee6797ba351267d09942a6b14cb8b90bd3c68d7.webp",
+    "sha256": "53a0ead2d636447fdd7858b6fee6797ba351267d09942a6b14cb8b90bd3c68d7",
+    "bytes": 31776,
+    "mime": "image/webp"
+  },
+  "art/studio/delivery-crate/v2-linked-latch/model.glb": {
+    "key": "sha256/89ea6c45979c0767194675d58732fad317e11f75bfd73c7c410585a8c722e6ac.glb",
+    "sha256": "89ea6c45979c0767194675d58732fad317e11f75bfd73c7c410585a8c722e6ac",
+    "bytes": 462332,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/delivery-crate/v2-linked-latch/preview.webp": {
+    "key": "sha256/757f5640d4bb14b3d18f8a089bdde1f5a2e47cb03087cf23adf14aeab9557be5.webp",
+    "sha256": "757f5640d4bb14b3d18f8a089bdde1f5a2e47cb03087cf23adf14aeab9557be5",
+    "bytes": 53970,
+    "mime": "image/webp"
+  },
+  "art/studio/delivery-crate/v2-lockable-lid/model.glb": {
+    "key": "sha256/ab4c7774989e6b5b697c04943d6eb490900399a566825a450008f18041e2cbe8.glb",
+    "sha256": "ab4c7774989e6b5b697c04943d6eb490900399a566825a450008f18041e2cbe8",
+    "bytes": 733044,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/delivery-crate/v2-lockable-lid/preview-closed.webp": {
+    "key": "sha256/23d5f3c17d0e36a0e05ca6d37a9da432cb99badb6ee9622d4d6724fdfa69d0b3.webp",
+    "sha256": "23d5f3c17d0e36a0e05ca6d37a9da432cb99badb6ee9622d4d6724fdfa69d0b3",
+    "bytes": 8994,
+    "mime": "image/webp"
+  },
+  "art/studio/delivery-crate/v2-lockable-lid/preview-hinge.webp": {
+    "key": "sha256/828fd4f103326cfad8a4809b2c77e4f61bc91433a4ffffd87d051581533e01fb.webp",
+    "sha256": "828fd4f103326cfad8a4809b2c77e4f61bc91433a4ffffd87d051581533e01fb",
+    "bytes": 16286,
+    "mime": "image/webp"
+  },
+  "art/studio/delivery-crate/v2-lockable-lid/preview.webp": {
+    "key": "sha256/2fc53ca4a79e56c9c332be5541e05cf657e4f2995925bc29f2dcd878c6f3b544.webp",
+    "sha256": "2fc53ca4a79e56c9c332be5541e05cf657e4f2995925bc29f2dcd878c6f3b544",
+    "bytes": 11816,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/lod-distance.glb": {
+    "key": "sha256/746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9.glb",
+    "sha256": "746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9",
+    "bytes": 910576,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/model.glb": {
+    "key": "sha256/38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8.glb",
+    "sha256": "38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8",
+    "bytes": 3437868,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-ab.webp": {
+    "key": "sha256/fd124af894c9c53cc32e0d238211a016592f81fbc59cd9e246010c4a079bdf0b.webp",
+    "sha256": "fd124af894c9c53cc32e0d238211a016592f81fbc59cd9e246010c4a079bdf0b",
+    "bytes": 53464,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-fog-ab.webp": {
+    "key": "sha256/c736c80f16b1bd0a0202aa6bc123f372c362e9029668f02a2eb92a825e1b2f77.webp",
+    "sha256": "c736c80f16b1bd0a0202aa6bc123f372c362e9029668f02a2eb92a825e1b2f77",
+    "bytes": 59470,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-grain-ab.webp": {
+    "key": "sha256/87ac366adecb42edf8ed2c0190240787d0afdefaf5c7643bb4d31bc884b2426c.webp",
+    "sha256": "87ac366adecb42edf8ed2c0190240787d0afdefaf5c7643bb4d31bc884b2426c",
+    "bytes": 97656,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-lod-ab.webp": {
+    "key": "sha256/1e7152da87e0ae14dcba2de2aa2e92648aded31f52cae4dc7cd2ce5ad6e572c1.webp",
+    "sha256": "1e7152da87e0ae14dcba2de2aa2e92648aded31f52cae4dc7cd2ce5ad6e572c1",
+    "bytes": 17076,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview-mount-ab.webp": {
+    "key": "sha256/56a322fba1f446be29e04d15650f2860e325901191b17c77afc17d24b6dfcb37.webp",
+    "sha256": "56a322fba1f446be29e04d15650f2860e325901191b17c77afc17d24b6dfcb37",
+    "bytes": 91432,
+    "mime": "image/webp"
+  },
+  "art/studio/forgotten-ruins/v2-ebb-colonnade/preview.webp": {
+    "key": "sha256/384c9dc3264eab16639888fc777728342d49c307b59ef135ef1832cc1f8d9a42.webp",
+    "sha256": "384c9dc3264eab16639888fc777728342d49c307b59ef135ef1832cc1f8d9a42",
+    "bytes": 51590,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/lod-distance.glb": {
+    "key": "sha256/6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f.glb",
+    "sha256": "6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f",
+    "bytes": 394132,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/model.glb": {
+    "key": "sha256/4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e.glb",
+    "sha256": "4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e",
+    "bytes": 900824,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview-ab.webp": {
+    "key": "sha256/fb6947b80b30a1c0c1f9a9ee160474eb0e6e38d577647eb5ec4a8174fe84f39d.webp",
+    "sha256": "fb6947b80b30a1c0c1f9a9ee160474eb0e6e38d577647eb5ec4a8174fe84f39d",
+    "bytes": 61694,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview-fog-ab.webp": {
+    "key": "sha256/f63bdef597dcaf35151bf638cc219e6b393fc0bb4fde317db45683eea0378c58.webp",
+    "sha256": "f63bdef597dcaf35151bf638cc219e6b393fc0bb4fde317db45683eea0378c58",
+    "bytes": 48298,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview-gable-ab.webp": {
+    "key": "sha256/41454c3a1acf0df00614e5bfdf15c5ec57b42a3350093e58400c2f51b1a5ee9d.webp",
+    "sha256": "41454c3a1acf0df00614e5bfdf15c5ec57b42a3350093e58400c2f51b1a5ee9d",
+    "bytes": 80192,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview-lod-ab.webp": {
+    "key": "sha256/48103275bd2f53f1433401b75bc90ba5db1c686c9eaed042ef501e97b6a01bf4.webp",
+    "sha256": "48103275bd2f53f1433401b75bc90ba5db1c686c9eaed042ef501e97b6a01bf4",
+    "bytes": 17882,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview-side-ab.webp": {
+    "key": "sha256/06f2301a06a42a4132f2f4d9d4d565f50ad5da9eef574a43a8e17e37587934c3.webp",
+    "sha256": "06f2301a06a42a4132f2f4d9d4d565f50ad5da9eef574a43a8e17e37587934c3",
+    "bytes": 51554,
+    "mime": "image/webp"
+  },
+  "art/studio/gothic-church/v2-weathered-slate/preview.webp": {
+    "key": "sha256/0f5979fc93ea827420158a53ff40feb32aedf6ba39e7197e78adfa4990009dc6.webp",
+    "sha256": "0f5979fc93ea827420158a53ff40feb32aedf6ba39e7197e78adfa4990009dc6",
+    "bytes": 53354,
+    "mime": "image/webp"
+  },
+  "art/studio/humpback-whale/v2-swim/lod-2.glb": {
+    "key": "sha256/b05f56f0aad0d5aeec8a30c7db222ea99fe5c0633ba6e463d4a70777cb7117c3.glb",
+    "sha256": "b05f56f0aad0d5aeec8a30c7db222ea99fe5c0633ba6e463d4a70777cb7117c3",
+    "bytes": 1328560,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/humpback-whale/v2-swim/model.glb": {
+    "key": "sha256/d84413bde1b33124aeaefc4347998a5ea606d1d1c950de55cd3aa402af5c759e.glb",
+    "sha256": "d84413bde1b33124aeaefc4347998a5ea606d1d1c950de55cd3aa402af5c759e",
+    "bytes": 4159360,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/humpback-whale/v2-swim/preview-compare.webp": {
+    "key": "sha256/f2cd2b6eb1d328904b139a0ab1a9bf3edf02c3ff7505227083dc50b7938b2414.webp",
+    "sha256": "f2cd2b6eb1d328904b139a0ab1a9bf3edf02c3ff7505227083dc50b7938b2414",
+    "bytes": 54596,
+    "mime": "image/webp"
+  },
+  "art/studio/humpback-whale/v2-swim/preview-shadow.webp": {
+    "key": "sha256/a58d156fd00754ff899b227ace51fbb321bf3494bcb8e9ff1bffb3f113b0c1b9.webp",
+    "sha256": "a58d156fd00754ff899b227ace51fbb321bf3494bcb8e9ff1bffb3f113b0c1b9",
+    "bytes": 16000,
+    "mime": "image/webp"
+  },
+  "art/studio/humpback-whale/v2-swim/preview-swim.webp": {
+    "key": "sha256/d6eff046fe86c1e828564d80fe28b1c8c89141c2f1657dbbf1e4eb65098609aa.webp",
+    "sha256": "d6eff046fe86c1e828564d80fe28b1c8c89141c2f1657dbbf1e4eb65098609aa",
+    "bytes": 35784,
+    "mime": "image/webp"
+  },
+  "art/studio/humpback-whale/v2-swim/preview.webp": {
+    "key": "sha256/0961bbd5b15d4f06cbb06270899b2d8e93b77af95d2a2fae91a92469035ee21c.webp",
+    "sha256": "0961bbd5b15d4f06cbb06270899b2d8e93b77af95d2a2fae91a92469035ee21c",
+    "bytes": 27374,
+    "mime": "image/webp"
+  },
+  "art/studio/kraken/v2-drift/lod-2.glb": {
+    "key": "sha256/12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f.glb",
+    "sha256": "12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f",
+    "bytes": 1110408,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/kraken/v2-drift/model.glb": {
+    "key": "sha256/53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65.glb",
+    "sha256": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
+    "bytes": 2895264,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/kraken/v2-drift/preview-compare.webp": {
+    "key": "sha256/3053dcc2268e17e5dcff2e5f5cb339dfa0402f03fba116684eb345d18ef6b65f.webp",
+    "sha256": "3053dcc2268e17e5dcff2e5f5cb339dfa0402f03fba116684eb345d18ef6b65f",
+    "bytes": 113672,
+    "mime": "image/webp"
+  },
+  "art/studio/kraken/v2-drift/preview-motion.webp": {
+    "key": "sha256/c060fa331b54670c29c848e80591031cacfb4fa0be3b9af376a1058843c63109.webp",
+    "sha256": "c060fa331b54670c29c848e80591031cacfb4fa0be3b9af376a1058843c63109",
+    "bytes": 80140,
+    "mime": "image/webp"
+  },
+  "art/studio/kraken/v2-drift/preview.webp": {
+    "key": "sha256/24e3cc09dda233ad8bcd6587ef4857b6500cf3bffb0690c13238f1cabae89c92.webp",
+    "sha256": "24e3cc09dda233ad8bcd6587ef4857b6500cf3bffb0690c13238f1cabae89c92",
+    "bytes": 38216,
+    "mime": "image/webp"
+  },
+  "art/studio/landing-net/v2-pouch-motion/model.glb": {
+    "key": "sha256/1ea087a2fcf23e11723364149ea7b62027516cc762fcb9ceeb9807a1b30720ce.glb",
+    "sha256": "1ea087a2fcf23e11723364149ea7b62027516cc762fcb9ceeb9807a1b30720ce",
+    "bytes": 84172,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/landing-net/v2-pouch-motion/preview-rest-fit.webp": {
+    "key": "sha256/7af0883ff4a75142ccc920f1ae42adecbc99ed5b30366ce98fc21ec3d66da6aa.webp",
+    "sha256": "7af0883ff4a75142ccc920f1ae42adecbc99ed5b30366ce98fc21ec3d66da6aa",
+    "bytes": 25078,
+    "mime": "image/webp"
+  },
+  "art/studio/landing-net/v2-pouch-motion/preview.webp": {
+    "key": "sha256/0335b042192fec3884b5638f61332b60c3f60c497a1aa05489166efa62d8298c.webp",
+    "sha256": "0335b042192fec3884b5638f61332b60c3f60c497a1aa05489166efa62d8298c",
+    "bytes": 21680,
+    "mime": "image/webp"
+  },
+  "art/studio/oak-barrel/v2-removable-lid/model.glb": {
+    "key": "sha256/21f2c8cf93772c574de10b8e5c3a68b96b12c7debf83a23111f77fedcba52f17.glb",
+    "sha256": "21f2c8cf93772c574de10b8e5c3a68b96b12c7debf83a23111f77fedcba52f17",
+    "bytes": 65024,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/oak-barrel/v2-removable-lid/preview-installed.webp": {
+    "key": "sha256/a7ac6d8dfb13e5ee36549e05fc86545f6514d6204217bc0ec4dddfed7282032a.webp",
+    "sha256": "a7ac6d8dfb13e5ee36549e05fc86545f6514d6204217bc0ec4dddfed7282032a",
+    "bytes": 29916,
+    "mime": "image/webp"
+  },
+  "art/studio/oak-barrel/v2-removable-lid/preview.webp": {
+    "key": "sha256/185400a790ad2c13c7a8d7ada7acd93c141fd1076789f735dc9d92cab18fb1b4.webp",
+    "sha256": "185400a790ad2c13c7a8d7ada7acd93c141fd1076789f735dc9d92cab18fb1b4",
+    "bytes": 20948,
+    "mime": "image/webp"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/lod-cage/model.glb": {
+    "key": "sha256/fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e.glb",
+    "sha256": "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e",
+    "bytes": 256632,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/lod-cage/preview.jpg": {
+    "key": "sha256/8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df.jpg",
+    "sha256": "8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df",
+    "bytes": 132490,
+    "mime": "image/jpeg"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/model.glb": {
+    "key": "sha256/828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08.glb",
+    "sha256": "828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08",
+    "bytes": 860808,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/preview-ab-day.webp": {
+    "key": "sha256/acc810b4917324b88992e2845bcbb6ad1782bf742c9830ab813b7b3bbd661f83.webp",
+    "sha256": "acc810b4917324b88992e2845bcbb6ad1782bf742c9830ab813b7b3bbd661f83",
+    "bytes": 32326,
+    "mime": "image/webp"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/preview-candidate-day-off.webp": {
+    "key": "sha256/01beb2a3868bcf7482b3a506dfa7f5e1bf54df8d7e6511d7ddc04205c5e4fef8.webp",
+    "sha256": "01beb2a3868bcf7482b3a506dfa7f5e1bf54df8d7e6511d7ddc04205c5e4fef8",
+    "bytes": 18168,
+    "mime": "image/webp"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/preview-candidate-night-on.webp": {
+    "key": "sha256/088cc0f8c62ba226db0eab4f212a284bc1ea9be225e1eed98c7e218c8e8cac26.webp",
+    "sha256": "088cc0f8c62ba226db0eab4f212a284bc1ea9be225e1eed98c7e218c8e8cac26",
+    "bytes": 12988,
+    "mime": "image/webp"
+  },
+  "art/studio/oil-lantern/v2-storm-wick/preview-switch-night.webp": {
+    "key": "sha256/89d77de25cac7629d08cabd475bfcf5127776522f81c3d0a9a41587e08868204.webp",
+    "sha256": "89d77de25cac7629d08cabd475bfcf5127776522f81c3d0a9a41587e08868204",
+    "bytes": 28676,
+    "mime": "image/webp"
+  },
+  "art/studio/old-oak-bucket/v2-swinging-bail/model.glb": {
+    "key": "sha256/32fcf6398bb735c8d32808f13d813f636310f8716b9b2ee5ee621fe10dcdb44e.glb",
+    "sha256": "32fcf6398bb735c8d32808f13d813f636310f8716b9b2ee5ee621fe10dcdb44e",
+    "bytes": 50748,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/old-oak-bucket/v2-swinging-bail/preview.webp": {
+    "key": "sha256/a0739031ef3c83e0b6ff20b187b807251a99e0209022b2c7735cd5f9bf24b805.webp",
+    "sha256": "a0739031ef3c83e0b6ff20b187b807251a99e0209022b2c7735cd5f9bf24b805",
+    "bytes": 33338,
+    "mime": "image/webp"
+  },
+  "art/studio/one-eyed-aberration/v2-gaze/lod-2.glb": {
+    "key": "sha256/99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6.glb",
+    "sha256": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
+    "bytes": 359220,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/one-eyed-aberration/v2-gaze/model.glb": {
+    "key": "sha256/bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c.glb",
+    "sha256": "bdbbf1d35ffc465a772b44f17228c5f91ce5d75196cbab854da628053418f24c",
+    "bytes": 947880,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/one-eyed-aberration/v2-gaze/preview-compare.webp": {
+    "key": "sha256/f72aac01c145c9f81436d937f462ed7567200e09ead78c4b1a0cad0e62129607.webp",
+    "sha256": "f72aac01c145c9f81436d937f462ed7567200e09ead78c4b1a0cad0e62129607",
+    "bytes": 112286,
+    "mime": "image/webp"
+  },
+  "art/studio/one-eyed-aberration/v2-gaze/preview-gaze.webp": {
+    "key": "sha256/7b0d5fcdbb3ca2d67472bd0cf55da306345b215c2590dcdc0d1dc80f7c34a4a6.webp",
+    "sha256": "7b0d5fcdbb3ca2d67472bd0cf55da306345b215c2590dcdc0d1dc80f7c34a4a6",
+    "bytes": 59538,
+    "mime": "image/webp"
+  },
+  "art/studio/one-eyed-aberration/v2-gaze/preview.webp": {
+    "key": "sha256/ba1ec7ea14b586ecc221786e1804b72b4fb203862d2a1e5985c794ba87f39b39.webp",
+    "sha256": "ba1ec7ea14b586ecc221786e1804b72b4fb203862d2a1e5985c794ba87f39b39",
+    "bytes": 33134,
+    "mime": "image/webp"
+  },
+  "art/studio/produce-crate/v2-pickable-apple/model.glb": {
+    "key": "sha256/c166d907f83a948b09ea690ddf259b400ac0354f31857d82c618caec6a741f5d.glb",
+    "sha256": "c166d907f83a948b09ea690ddf259b400ac0354f31857d82c618caec6a741f5d",
+    "bytes": 94692,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/produce-crate/v2-pickable-apple/preview-cargo-slot.webp": {
+    "key": "sha256/f4db82515fa704b3b373942047b57bd922df02b842cd049019e1312edfba54b1.webp",
+    "sha256": "f4db82515fa704b3b373942047b57bd922df02b842cd049019e1312edfba54b1",
+    "bytes": 28264,
+    "mime": "image/webp"
+  },
+  "art/studio/produce-crate/v2-pickable-apple/preview-closed.webp": {
+    "key": "sha256/f34fe13bbec79133ebd8b26def141b7a3f6f3b50f98129560bb2c7a3220289da.webp",
+    "sha256": "f34fe13bbec79133ebd8b26def141b7a3f6f3b50f98129560bb2c7a3220289da",
+    "bytes": 20968,
+    "mime": "image/webp"
+  },
+  "art/studio/produce-crate/v2-pickable-apple/preview.webp": {
+    "key": "sha256/34fecedfed69b8d4ff5dc2eac23cc42d53191f9769d1c3dda8d9a7e41feb5bdc.webp",
+    "sha256": "34fecedfed69b8d4ff5dc2eac23cc42d53191f9769d1c3dda8d9a7e41feb5bdc",
+    "bytes": 21366,
+    "mime": "image/webp"
+  },
+  "art/studio/rope-handled-chest/v2-optional-lift/model.glb": {
+    "key": "sha256/d42db7a329cf937d64a956c51af03122862f1df716f1066e3a5d7bfc25a329db.glb",
+    "sha256": "d42db7a329cf937d64a956c51af03122862f1df716f1066e3a5d7bfc25a329db",
+    "bytes": 289636,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/rope-handled-chest/v2-optional-lift/preview-harbour-ab.webp": {
+    "key": "sha256/813894e90af1f57cf82cadba874e56c42ab7303b3ed11cf993bb6d38a69752b6.webp",
+    "sha256": "813894e90af1f57cf82cadba874e56c42ab7303b3ed11cf993bb6d38a69752b6",
+    "bytes": 45018,
+    "mime": "image/webp"
+  },
+  "art/studio/rope-handled-chest/v2-optional-lift/preview.webp": {
+    "key": "sha256/62d1c9629fa64e5511268e81cd7e85a85f8da1c539791dcbc4df59fce83c9d15.webp",
+    "sha256": "62d1c9629fa64e5511268e81cd7e85a85f8da1c539791dcbc4df59fce83c9d15",
+    "bytes": 68574,
+    "mime": "image/webp"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/lod-distance.glb": {
+    "key": "sha256/b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326.glb",
+    "sha256": "b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326",
+    "bytes": 567176,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/model.glb": {
+    "key": "sha256/b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d.glb",
+    "sha256": "b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d",
+    "bytes": 2382892,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-ab.webp": {
+    "key": "sha256/831a54fd3d5e72787ca2d99cf463a5b4f7e2ea84f0a5fcb5024677efa8521c9f.webp",
+    "sha256": "831a54fd3d5e72787ca2d99cf463a5b4f7e2ea84f0a5fcb5024677efa8521c9f",
+    "bytes": 62122,
+    "mime": "image/webp"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-fog-ab.webp": {
+    "key": "sha256/b810d3fd7707baa1434fa39b26c58fd58f3c9a073d7065859346607e4c6b4a62.webp",
+    "sha256": "b810d3fd7707baa1434fa39b26c58fd58f3c9a073d7065859346607e4c6b4a62",
+    "bytes": 60622,
+    "mime": "image/webp"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-grain-ab.webp": {
+    "key": "sha256/a6776bbea74b96ef313c76b2d9b1b60ec23f07f9ca03c379d6c21b236f1cffd4.webp",
+    "sha256": "a6776bbea74b96ef313c76b2d9b1b60ec23f07f9ca03c379d6c21b236f1cffd4",
+    "bytes": 103392,
+    "mime": "image/webp"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview-lod-ab.webp": {
+    "key": "sha256/8e31028cd92b4dc82b81c30a24f5bea2f31c3338a309128bdacd461513764e57.webp",
+    "sha256": "8e31028cd92b4dc82b81c30a24f5bea2f31c3338a309128bdacd461513764e57",
+    "bytes": 19238,
+    "mime": "image/webp"
+  },
+  "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview.webp": {
+    "key": "sha256/96d653c1c95eda36c30836fa8e3a6c7191aa65e1bf31a494f8f6cefe8aa6aa5a.webp",
+    "sha256": "96d653c1c95eda36c30836fa8e3a6c7191aa65e1bf31a494f8f6cefe8aa6aa5a",
+    "bytes": 40388,
+    "mime": "image/webp"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/model.glb": {
+    "key": "sha256/e69bfb2122a4af6f2fafee3566c1fb34a6d5735bed2cce083f0723be6f376ab4.glb",
+    "sha256": "e69bfb2122a4af6f2fafee3566c1fb34a6d5735bed2cce083f0723be6f376ab4",
+    "bytes": 1377880,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/preview-ab-harbor.webp": {
+    "key": "sha256/c6d2603ed0488c7151e21d2bbdb8fa189c310dacd8a4093b80bc5b9d217d03cc.webp",
+    "sha256": "c6d2603ed0488c7151e21d2bbdb8fa189c310dacd8a4093b80bc5b9d217d03cc",
+    "bytes": 28618,
+    "mime": "image/webp"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/preview-ab-tide.webp": {
+    "key": "sha256/257d8af057d27660919a06fb90d2290d4ab52ec0ec2ec1b64f7857327b3dea33.webp",
+    "sha256": "257d8af057d27660919a06fb90d2290d4ab52ec0ec2ec1b64f7857327b3dea33",
+    "bytes": 24256,
+    "mime": "image/webp"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/preview-harbor.webp": {
+    "key": "sha256/258e9988452f44d481165479fd91515fcf714bb77248b2ac5565cdd128bb931f.webp",
+    "sha256": "258e9988452f44d481165479fd91515fcf714bb77248b2ac5565cdd128bb931f",
+    "bytes": 17066,
+    "mime": "image/webp"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/preview-rear.webp": {
+    "key": "sha256/e8b7044c7e2e2451d8ff98b95863aa186fb121ee544ba4847999ddc0213a12f4.webp",
+    "sha256": "e8b7044c7e2e2451d8ff98b95863aa186fb121ee544ba4847999ddc0213a12f4",
+    "bytes": 14086,
+    "mime": "image/webp"
+  },
+  "art/studio/sea-castle/v3-drowned-refuge/preview-tide.webp": {
+    "key": "sha256/107c19853e37bbaf417f221e877704c1d4b5ca74d8471a387dac8ae0336c238e.webp",
+    "sha256": "107c19853e37bbaf417f221e877704c1d4b5ca74d8471a387dac8ae0336c238e",
+    "bytes": 13492,
+    "mime": "image/webp"
+  },
+  "art/studio/sextant/v2-compact-static/model.glb": {
+    "key": "sha256/83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77.glb",
+    "sha256": "83d1e93bbc49a989c9d1d00e405efe9613805e360fcef27867f213974e126e77",
+    "bytes": 2281616,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/sextant/v2-compact-static/preview-ab.webp": {
+    "key": "sha256/830a7662a9e091ecf1b6ec3e0206893344187ce78a31fd3ce9644a84db3e754b.webp",
+    "sha256": "830a7662a9e091ecf1b6ec3e0206893344187ce78a31fd3ce9644a84db3e754b",
+    "bytes": 30520,
+    "mime": "image/webp"
+  },
+  "art/studio/sextant/v2-compact-static/preview-dusk-ab.webp": {
+    "key": "sha256/aaefbf014a4469bc1438636de08793326857f5da32b33cef84049ea04eb14421.webp",
+    "sha256": "aaefbf014a4469bc1438636de08793326857f5da32b33cef84049ea04eb14421",
+    "bytes": 46830,
+    "mime": "image/webp"
+  },
+  "art/studio/sextant/v2-compact-static/preview-engraving-ab.webp": {
+    "key": "sha256/6a6f0060f436d264662fb9df1ce7df07a0e22a066402c239a2895d840584e3a5.webp",
+    "sha256": "6a6f0060f436d264662fb9df1ce7df07a0e22a066402c239a2895d840584e3a5",
+    "bytes": 107290,
+    "mime": "image/webp"
+  },
+  "art/studio/sextant/v2-compact-static/preview.webp": {
+    "key": "sha256/66c62471eae87d59d0bd2607487a1fe2e0f86c7e5ab27c878a412906035c4707.webp",
+    "sha256": "66c62471eae87d59d0bd2607487a1fe2e0f86c7e5ab27c878a412906035c4707",
+    "bytes": 18128,
+    "mime": "image/webp"
+  },
+  "art/studio/skull/v2-browser-lod/lod-2.glb": {
+    "key": "sha256/5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b.glb",
+    "sha256": "5cc1b0a22fcb19adba8948fbf0db4ed017b1999a84fb781c4196f6f6f82e4a0b",
+    "bytes": 2382888,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/skull/v2-browser-lod/model.glb": {
+    "key": "sha256/12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc.glb",
+    "sha256": "12f733e15b74ac911fbcae5463575ff4e5c56497c4c6b055a53b25623538a2bc",
+    "bytes": 3979848,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/skull/v2-browser-lod/preview-apertures.webp": {
+    "key": "sha256/889d134e54e3b1bbfff8c58ba3f932bd0290706e62e6c52b310df8b63cb141ee.webp",
+    "sha256": "889d134e54e3b1bbfff8c58ba3f932bd0290706e62e6c52b310df8b63cb141ee",
+    "bytes": 163708,
+    "mime": "image/webp"
+  },
+  "art/studio/skull/v2-browser-lod/preview-compare.webp": {
+    "key": "sha256/775f002203dc18431d66d4ff015ff239ad0c4dbaea24d21cb083a6f519fa94b5.webp",
+    "sha256": "775f002203dc18431d66d4ff015ff239ad0c4dbaea24d21cb083a6f519fa94b5",
+    "bytes": 93432,
+    "mime": "image/webp"
+  },
+  "art/studio/skull/v2-browser-lod/preview.webp": {
+    "key": "sha256/298beaf4d6759e779f9103ddb569d4ea50166d1d37fceeb4fe7535922d68e0d9.webp",
+    "sha256": "298beaf4d6759e779f9103ddb569d4ea50166d1d37fceeb4fe7535922d68e0d9",
+    "bytes": 32862,
+    "mime": "image/webp"
+  },
+  "art/studio/spiked-tentacle-monster/v2-crest/lod-2.glb": {
+    "key": "sha256/d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac.glb",
+    "sha256": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
+    "bytes": 932600,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/spiked-tentacle-monster/v2-crest/model.glb": {
+    "key": "sha256/4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e.glb",
+    "sha256": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
+    "bytes": 2451688,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/spiked-tentacle-monster/v2-crest/preview-compare.webp": {
+    "key": "sha256/e32f094e5ae989285495021f8ed84a3ac876e44fa43b4d3c8e83c8c998e261a0.webp",
+    "sha256": "e32f094e5ae989285495021f8ed84a3ac876e44fa43b4d3c8e83c8c998e261a0",
+    "bytes": 60824,
+    "mime": "image/webp"
+  },
+  "art/studio/spiked-tentacle-monster/v2-crest/preview-crest.webp": {
+    "key": "sha256/9ac61183ceea6f3cb02c7e65843dfd3d063c5881fa2d8688cbd116b277fc67dc.webp",
+    "sha256": "9ac61183ceea6f3cb02c7e65843dfd3d063c5881fa2d8688cbd116b277fc67dc",
+    "bytes": 58848,
+    "mime": "image/webp"
+  },
+  "art/studio/spiked-tentacle-monster/v2-crest/preview.webp": {
+    "key": "sha256/33a501599db63125cc991f04305a6b4bb2f48906d14f5983b1e0207570a57fdb.webp",
+    "sha256": "33a501599db63125cc991f04305a6b4bb2f48906d14f5983b1e0207570a57fdb",
+    "bytes": 19850,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/model.glb": {
+    "key": "sha256/41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f.glb",
+    "sha256": "41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f",
+    "bytes": 1732612,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview-ab.webp": {
+    "key": "sha256/2fbec5cbae06ce322444c83af670628667737c56c975ceea164b0e3246ffc272.webp",
+    "sha256": "2fbec5cbae06ce322444c83af670628667737c56c975ceea164b0e3246ffc272",
+    "bytes": 36934,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview-cloth-ab.webp": {
+    "key": "sha256/44bb31268ef9b9500cd0ff570c9539a165ada189b492a88b73931e985096735c.webp",
+    "sha256": "44bb31268ef9b9500cd0ff570c9539a165ada189b492a88b73931e985096735c",
+    "bytes": 52166,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview-hull-ab.webp": {
+    "key": "sha256/42420668bb320999cd620ca469e4aef90286db85afd52f45f48ca7064e45d0b3.webp",
+    "sha256": "42420668bb320999cd620ca469e4aef90286db85afd52f45f48ca7064e45d0b3",
+    "bytes": 48510,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview-rain.webp": {
+    "key": "sha256/f6da41a4bb0371da78dd3731e69d9037543dcf3b2a07bbee58f727cc8fcb09c3.webp",
+    "sha256": "f6da41a4bb0371da78dd3731e69d9037543dcf3b2a07bbee58f727cc8fcb09c3",
+    "bytes": 133716,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview-wind.webp": {
+    "key": "sha256/2c479f8a457d4f62d84216060867dc241aaf27f128083836b6f70906ed7c5e92.webp",
+    "sha256": "2c479f8a457d4f62d84216060867dc241aaf27f128083836b6f70906ed7c5e92",
+    "bytes": 54490,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v1-weathered/preview.webp": {
+    "key": "sha256/c1d3b3cc430528bc72b093af1b86fad7c3ba21a0a1f34ab44838a5363fa20782.webp",
+    "sha256": "c1d3b3cc430528bc72b093af1b86fad7c3ba21a0a1f34ab44838a5363fa20782",
+    "bytes": 46304,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v2-canvas-repairs/model.glb": {
+    "key": "sha256/7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5.glb",
+    "sha256": "7d27d0f9223bb6b15352677a7d40e4d089ff474fa9b6e9f48d04b18f8bec87a5",
+    "bytes": 1732680,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/starter-sloop/v2-canvas-repairs/preview-compare.webp": {
+    "key": "sha256/c0755a37f296a67682dbf9b0e0fcdd782ca96f2315d4e311ee2489297e8c8eb0.webp",
+    "sha256": "c0755a37f296a67682dbf9b0e0fcdd782ca96f2315d4e311ee2489297e8c8eb0",
+    "bytes": 165288,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v2-canvas-repairs/preview-wind.webp": {
+    "key": "sha256/067b3434e8d5215ef82523b2873f989a6c969cbc0717d713c042a3777bd237ca.webp",
+    "sha256": "067b3434e8d5215ef82523b2873f989a6c969cbc0717d713c042a3777bd237ca",
+    "bytes": 114696,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v2-canvas-repairs/preview.webp": {
+    "key": "sha256/8f7fc957a6914cac393384086f1c2e79a3f96e39d92151a5c6fbc71dfc16f50d.webp",
+    "sha256": "8f7fc957a6914cac393384086f1c2e79a3f96e39d92151a5c6fbc71dfc16f50d",
+    "bytes": 57164,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/lod-distance.glb": {
+    "key": "sha256/a72d7c200e08f3e2d895a44dfd7318fe8e37b84d61b28667aa11847725feaa75.glb",
+    "sha256": "a72d7c200e08f3e2d895a44dfd7318fe8e37b84d61b28667aa11847725feaa75",
+    "bytes": 359364,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/model.glb": {
+    "key": "sha256/0ecadcaa62facf2c00a076bdec2b4122e6c9f460a8a6fbe6425560460e3df26b.glb",
+    "sha256": "0ecadcaa62facf2c00a076bdec2b4122e6c9f460a8a6fbe6425560460e3df26b",
+    "bytes": 1878484,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/preview-ab.webp": {
+    "key": "sha256/79602d97e005394d6ffbc1040301a2c221214f399a5a91c7b3a156d0faf27c24.webp",
+    "sha256": "79602d97e005394d6ffbc1040301a2c221214f399a5a91c7b3a156d0faf27c24",
+    "bytes": 54090,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/preview-fog-ab.webp": {
+    "key": "sha256/7483e7be0a4b9abb8c40f0510c87adee4420b79aad7819cc0ef28cae48019228.webp",
+    "sha256": "7483e7be0a4b9abb8c40f0510c87adee4420b79aad7819cc0ef28cae48019228",
+    "bytes": 52708,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/preview-lod-ab.webp": {
+    "key": "sha256/da12a4b6a2321d9338c437def7181ba5834ed3a8b29ae751304b58c1931a639a.webp",
+    "sha256": "da12a4b6a2321d9338c437def7181ba5834ed3a8b29ae751304b58c1931a639a",
+    "bytes": 19118,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/preview-relief.webp": {
+    "key": "sha256/5daca5c33857826fdd20f793405b7755cab1317e73c2ebf79c0b4af4db04910f.webp",
+    "sha256": "5daca5c33857826fdd20f793405b7755cab1317e73c2ebf79c0b4af4db04910f",
+    "bytes": 45572,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-monolith/v2-saltbound-marker/preview.webp": {
+    "key": "sha256/75c6b19c724f165c07477be702ce5fbae5d5fa2d62da30b8064c8a15294657a3.webp",
+    "sha256": "75c6b19c724f165c07477be702ce5fbae5d5fa2d62da30b8064c8a15294657a3",
+    "bytes": 34462,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-temple-ruins/v2-low-tide-votive/model.glb": {
+    "key": "sha256/4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e.glb",
+    "sha256": "4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e",
+    "bytes": 2611844,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-ab.webp": {
+    "key": "sha256/07a40cb596b4b2965a4ce54ff3b7216715ff1693e43b16016629c858124a5f92.webp",
+    "sha256": "07a40cb596b4b2965a4ce54ff3b7216715ff1693e43b16016629c858124a5f92",
+    "bytes": 71912,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-fog-ab.webp": {
+    "key": "sha256/0a43e62bf5b86fce655d38aaffd6729e05d534405559fc5e3e34d3c3fb669cff.webp",
+    "sha256": "0a43e62bf5b86fce655d38aaffd6729e05d534405559fc5e3e34d3c3fb669cff",
+    "bytes": 47070,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview-portal-ab.webp": {
+    "key": "sha256/689721fd15bfc13dce88f56f6cfac17fed536017bb2c0121d3c8832be5c26e5e.webp",
+    "sha256": "689721fd15bfc13dce88f56f6cfac17fed536017bb2c0121d3c8832be5c26e5e",
+    "bytes": 92646,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-temple-ruins/v2-low-tide-votive/preview.webp": {
+    "key": "sha256/287f75c65126d76ae25baad39eb33314158b7ed6bed36dcd3bcfb65f965d2bcd.webp",
+    "sha256": "287f75c65126d76ae25baad39eb33314158b7ed6bed36dcd3bcfb65f965d2bcd",
+    "bytes": 51536,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/model.glb": {
+    "key": "sha256/09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547.glb",
+    "sha256": "09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547",
+    "bytes": 1910692,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-ab.webp": {
+    "key": "sha256/df538be9aa626be4843c6ef412d838e6f39403c3a6d936d15bd503270993b91b.webp",
+    "sha256": "df538be9aa626be4843c6ef412d838e6f39403c3a6d936d15bd503270993b91b",
+    "bytes": 52548,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-entry-ab.webp": {
+    "key": "sha256/c6bb99408800de073b952448a8faf44abf2167710f94ee841e9586514449b482.webp",
+    "sha256": "c6bb99408800de073b952448a8faf44abf2167710f94ee841e9586514449b482",
+    "bytes": 51702,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-fog-ab.webp": {
+    "key": "sha256/57aab33a54b94e9fc55afd4d1bf74beeb2a7e771a50ee9cdb81638bd6c75d064.webp",
+    "sha256": "57aab33a54b94e9fc55afd4d1bf74beeb2a7e771a50ee9cdb81638bd6c75d064",
+    "bytes": 41680,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-seam-ab.webp": {
+    "key": "sha256/2f8d0b10a6c941e8da9344e3c243184769d5fa6ab726ed5c1ca3abf42ee6e6ae.webp",
+    "sha256": "2f8d0b10a6c941e8da9344e3c243184769d5fa6ab726ed5c1ca3abf42ee6e6ae",
+    "bytes": 52304,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview-top-ab.webp": {
+    "key": "sha256/23d9301095fbe195c30271ab769eaf948301893466d4504ca64f14fc8313ebfa.webp",
+    "sha256": "23d9301095fbe195c30271ab769eaf948301893466d4504ca64f14fc8313ebfa",
+    "bytes": 75178,
+    "mime": "image/webp"
+  },
+  "art/studio/stone-wood-dock/v2-brine-pile-landing/preview.webp": {
+    "key": "sha256/da8467972b7c3f7294b930b09d132a701f78c7334f5e809162020d47cb459c96.webp",
+    "sha256": "da8467972b7c3f7294b930b09d132a701f78c7334f5e809162020d47cb459c96",
+    "bytes": 40834,
+    "mime": "image/webp"
+  },
+  "art/studio/symmetrical-whale/v2-glide-trim/lod-2.glb": {
+    "key": "sha256/dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f.glb",
+    "sha256": "dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f",
+    "bytes": 477908,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/symmetrical-whale/v2-glide-trim/model.glb": {
+    "key": "sha256/ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5.glb",
+    "sha256": "ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5",
+    "bytes": 1218348,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/symmetrical-whale/v2-glide-trim/preview-compare.webp": {
+    "key": "sha256/6085d433329f013322dc1976758d9630c4f4e95b442c994e08b7eebef7d1c257.webp",
+    "sha256": "6085d433329f013322dc1976758d9630c4f4e95b442c994e08b7eebef7d1c257",
+    "bytes": 48610,
+    "mime": "image/webp"
+  },
+  "art/studio/symmetrical-whale/v2-glide-trim/preview-trim.webp": {
+    "key": "sha256/f0f1bbe0b87d3676170029955e6a4ed6d3687d0ef5c3d6675ccdbe8d875f6d83.webp",
+    "sha256": "f0f1bbe0b87d3676170029955e6a4ed6d3687d0ef5c3d6675ccdbe8d875f6d83",
+    "bytes": 64430,
+    "mime": "image/webp"
+  },
+  "art/studio/symmetrical-whale/v2-glide-trim/preview.webp": {
+    "key": "sha256/83ec2c57fe4471736f640e83014a04f9029d8f27c2dc4291d1ef876ce89354a0.webp",
+    "sha256": "83ec2c57fe4471736f640e83014a04f9029d8f27c2dc4291d1ef876ce89354a0",
+    "bytes": 10058,
+    "mime": "image/webp"
+  },
+  "art/studio/tentacle-statue/v2-salt-edge/lod-2.glb": {
+    "key": "sha256/f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22.glb",
+    "sha256": "f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22",
+    "bytes": 1065080,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/tentacle-statue/v2-salt-edge/model.glb": {
+    "key": "sha256/0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79.glb",
+    "sha256": "0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79",
+    "bytes": 2528500,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/tentacle-statue/v2-salt-edge/preview-compare.webp": {
+    "key": "sha256/e1b4a3a9b15497e730b7a21bffabc844b464ee4f25b78d5c90d09b4b183cc463.webp",
+    "sha256": "e1b4a3a9b15497e730b7a21bffabc844b464ee4f25b78d5c90d09b4b183cc463",
+    "bytes": 88972,
+    "mime": "image/webp"
+  },
+  "art/studio/tentacle-statue/v2-salt-edge/preview-finish.webp": {
+    "key": "sha256/bcddc943adcb39513a3135adb4d72c45e8b010db8aa0c6a24e80287ee3fc3fca.webp",
+    "sha256": "bcddc943adcb39513a3135adb4d72c45e8b010db8aa0c6a24e80287ee3fc3fca",
+    "bytes": 89706,
+    "mime": "image/webp"
+  },
+  "art/studio/tentacle-statue/v2-salt-edge/preview.webp": {
+    "key": "sha256/496cb24f668d69ec77f1398b6211db3ac15f3befd3aa587d0ad71b1327577cc8.webp",
+    "sha256": "496cb24f668d69ec77f1398b6211db3ac15f3befd3aa587d0ad71b1327577cc8",
+    "bytes": 38472,
+    "mime": "image/webp"
+  },
+  "art/studio/three-mast-ship/v2-static-exterior/model.glb": {
+    "key": "sha256/cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56.glb",
+    "sha256": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+    "bytes": 4119616,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/three-mast-ship/v2-static-exterior/preview-compare.webp": {
+    "key": "sha256/589bedf4e418f7e53a2369f2ef681a12099e369a3014feda2212303bb3408d19.webp",
+    "sha256": "589bedf4e418f7e53a2369f2ef681a12099e369a3014feda2212303bb3408d19",
+    "bytes": 84552,
+    "mime": "image/webp"
+  },
+  "art/studio/three-mast-ship/v2-static-exterior/preview-distance.webp": {
+    "key": "sha256/c2a9721a624ce5ea863bedd6106a8ca715904bf7a789dedbe1c07451402290e7.webp",
+    "sha256": "c2a9721a624ce5ea863bedd6106a8ca715904bf7a789dedbe1c07451402290e7",
+    "bytes": 23644,
+    "mime": "image/webp"
+  },
+  "art/studio/three-mast-ship/v2-static-exterior/preview.webp": {
+    "key": "sha256/2a29e83051df091f5f5042222e44a2dbfba65e269da18ff1586fcc28868a917b.webp",
+    "sha256": "2a29e83051df091f5f5042222e44a2dbfba65e269da18ff1586fcc28868a917b",
+    "bytes": 33934,
+    "mime": "image/webp"
+  },
+  "art/studio/three-mast-ship/v3-seated-pennant/model.glb": {
+    "key": "sha256/88700910b948827b1286947b3867819362317ea86824e8ec0cbe1d5e4f246327.glb",
+    "sha256": "88700910b948827b1286947b3867819362317ea86824e8ec0cbe1d5e4f246327",
+    "bytes": 4129800,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-close.png": {
+    "key": "sha256/96ce741ce4539c64d238e4a06a89daa34c4b1f5cd45296ed6071007adfe49a0f.png",
+    "sha256": "96ce741ce4539c64d238e4a06a89daa34c4b1f5cd45296ed6071007adfe49a0f",
+    "bytes": 797911,
+    "mime": "image/png"
+  },
+  "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-whole.png": {
+    "key": "sha256/2282955958374bd6b72609d1f5ea75702c47508bf4190a5725b0a79c866c8a3f.png",
+    "sha256": "2282955958374bd6b72609d1f5ea75702c47508bf4190a5725b0a79c866c8a3f",
+    "bytes": 123034,
+    "mime": "image/png"
+  },
+  "art/studio/treasure-chest/v2-saltworn-static/lod-2.glb": {
+    "key": "sha256/b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00.glb",
+    "sha256": "b85ce25970f2df5bfeac0b5be2e8acaa194e445414f4a74f57fa5e229f73ef00",
+    "bytes": 1254128,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/treasure-chest/v2-saltworn-static/model.glb": {
+    "key": "sha256/fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac.glb",
+    "sha256": "fd00f1e76399f49a84186d8aac2b99c70b9297d994aa0caae1a931cba2f95eac",
+    "bytes": 3689836,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/treasure-chest/v2-saltworn-static/preview-compare.webp": {
+    "key": "sha256/ea6502f0d7a09e40a93b9865b7a960c4320ed2f61a1f31d5ef339666e9b6cde2.webp",
+    "sha256": "ea6502f0d7a09e40a93b9865b7a960c4320ed2f61a1f31d5ef339666e9b6cde2",
+    "bytes": 96146,
+    "mime": "image/webp"
+  },
+  "art/studio/treasure-chest/v2-saltworn-static/preview-detail.webp": {
+    "key": "sha256/0e1a2386fbec2e07329d417f2b3ce3ff76886cb9be01546f1cc11dee59102d68.webp",
+    "sha256": "0e1a2386fbec2e07329d417f2b3ce3ff76886cb9be01546f1cc11dee59102d68",
+    "bytes": 119998,
+    "mime": "image/webp"
+  },
+  "art/studio/treasure-chest/v2-saltworn-static/preview.webp": {
+    "key": "sha256/da524eba27ca25b980f2a017fe3d8e6009ec17e5f09fdfd123a8ae2ccc96c3ef.webp",
+    "sha256": "da524eba27ca25b980f2a017fe3d8e6009ec17e5f09fdfd123a8ae2ccc96c3ef",
+    "bytes": 67668,
+    "mime": "image/webp"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/model.glb": {
+    "key": "sha256/e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c.glb",
+    "sha256": "e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c",
+    "bytes": 3019656,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/preview-ab.webp": {
+    "key": "sha256/9cc938dd1ebfa0e08b4c136467c53f493edb18117e292dbc450eb9169574ccda.webp",
+    "sha256": "9cc938dd1ebfa0e08b4c136467c53f493edb18117e292dbc450eb9169574ccda",
+    "bytes": 62092,
+    "mime": "image/webp"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/preview-dusk-ab.webp": {
+    "key": "sha256/478de04f2c96b49af9be8d0f4f91407ec212d68d719ea49a5fec66d9c1efc00b.webp",
+    "sha256": "478de04f2c96b49af9be8d0f4f91407ec212d68d719ea49a5fec66d9c1efc00b",
+    "bytes": 49762,
+    "mime": "image/webp"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/preview-hoist-ab.webp": {
+    "key": "sha256/10901efa6ba273e21539a4efee3c8ee0ab874969dab5ad12300aa93c8828b279.webp",
+    "sha256": "10901efa6ba273e21539a4efee3c8ee0ab874969dab5ad12300aa93c8828b279",
+    "bytes": 24164,
+    "mime": "image/webp"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/preview-motion.webp": {
+    "key": "sha256/45031178367ebe345be3b4e951e060e24d512ba0023f4feb20abb8ab5f84ed79.webp",
+    "sha256": "45031178367ebe345be3b4e951e060e24d512ba0023f4feb20abb8ab5f84ed79",
+    "bytes": 24278,
+    "mime": "image/webp"
+  },
+  "art/studio/two-mast-ship/v2-fore-ensign/preview.webp": {
+    "key": "sha256/8ed325c2a61bf34dc5c9b72763b83749f3ed205658ec2ba8f78050ea945cb979.webp",
+    "sha256": "8ed325c2a61bf34dc5c9b72763b83749f3ed205658ec2ba8f78050ea945cb979",
+    "bytes": 42744,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/model.glb": {
+    "key": "sha256/b9c4384c12f88ceae8592af8c5150bc9ac2e5a345002551cf8384fc6c636e566.glb",
+    "sha256": "b9c4384c12f88ceae8592af8c5150bc9ac2e5a345002551cf8384fc6c636e566",
+    "bytes": 1083680,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-ab.webp": {
+    "key": "sha256/8ca92171541426fcf0a35a3e7f4c0664ced855ca1958f9115aae507e3cb9cb67.webp",
+    "sha256": "8ca92171541426fcf0a35a3e7f4c0664ced855ca1958f9115aae507e3cb9cb67",
+    "bytes": 30266,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-far.webp": {
+    "key": "sha256/3c50858fe4b4c281dc2a1441523c7d0c0df4060874977613484e6f9f2fc46907.webp",
+    "sha256": "3c50858fe4b4c281dc2a1441523c7d0c0df4060874977613484e6f9f2fc46907",
+    "bytes": 5690,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-hanger.webp": {
+    "key": "sha256/e2c0a3543d4a411310778a66f9d4bc7623bbc68e32f459008dc94666d50831ea.webp",
+    "sha256": "e2c0a3543d4a411310778a66f9d4bc7623bbc68e32f459008dc94666d50831ea",
+    "bytes": 11954,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-structure.webp": {
+    "key": "sha256/64dab956990bb2601c26b0344f757a7adb9db13c887ea0327f523ce0f8052e82.webp",
+    "sha256": "64dab956990bb2601c26b0344f757a7adb9db13c887ea0327f523ce0f8052e82",
+    "bytes": 23366,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-tide-ab.webp": {
+    "key": "sha256/3c9f1c8fee43b5a61bc95847ce3c01b0240376f4cac6ab96635841a08f70b896.webp",
+    "sha256": "3c9f1c8fee43b5a61bc95847ce3c01b0240376f4cac6ab96635841a08f70b896",
+    "bytes": 20762,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-tide.webp": {
+    "key": "sha256/863e107cd98c27b41f385c82137399731d28ee75d58b24b792753751a327653b.webp",
+    "sha256": "863e107cd98c27b41f385c82137399731d28ee75d58b24b792753751a327653b",
+    "bytes": 13968,
+    "mime": "image/webp"
+  },
+  "art/studio/wooden-pier/v2-tideweather/preview-walk.webp": {
+    "key": "sha256/85777e0fc21ed93027c441512aab8bcb21c0bbcb6c5da7afd0c76e99c59570d9.webp",
+    "sha256": "85777e0fc21ed93027c441512aab8bcb21c0bbcb6c5da7afd0c76e99c59570d9",
+    "bytes": 58174,
+    "mime": "image/webp"
   }
 }

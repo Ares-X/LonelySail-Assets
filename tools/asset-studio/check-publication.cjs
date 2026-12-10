@@ -9,6 +9,7 @@ const previousFile=path.join(root,'.cache/studio-previous-publication.json');
 const state=JSON.parse(fs.readFileSync(path.join(output,'publication.json'),'utf8'));
 const studio='https://assets.lonelysail.app/';
 const preview='https://migration-preview.lonelysail-assets.pages.dev/';
+const ostPreview='https://ost-preview.lonelysail-assets.pages.dev/';
 
 async function compare(target,force) {
   let previous;
@@ -41,7 +42,7 @@ async function verify(deployment,full) {
   const previous=JSON.parse(fs.readFileSync(previousFile,'utf8'));
   const changed=[],unchanged=[];
   for(const [file,digest] of Object.entries(state.files)){
-    if (file==='_headers'||file==='404.html')continue;
+    if (['_headers','_worker.js','_routes.json','404.html'].includes(file)) continue;
     (digest===previous[file]?unchanged:changed).push([file,digest]);
   }
   const names=full?[...changed,...unchanged]:[...changed,...unchanged.filter(([name])=>name.startsWith('media/')||name.startsWith('releases/')).slice(0,3)];
@@ -59,6 +60,26 @@ async function verify(deployment,full) {
       const url=new URL(file,base);
       if(await readFileHash(url)!==digest)throw Error('Published content differs: '+url);
     }));
+  // Audio is streamed, so byte identity on a 200 is not enough: verify each CDN can serve a precise seek.
+  const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
+  for(let i=0;i<audio.length;i+=4) {
+    await Promise.all(audio.slice(i,i+4).map(async file=>{
+      const local=fs.readFileSync(path.join(output,file));
+      const start=Math.floor(local.length*0.60);
+      const end=start+255;
+      const range=await fetch(new URL(file,base),{headers:{Range:'bytes='+start+'-'+end},
+        cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
+      if (range.status!==206 || range.headers.get('content-range')!=='bytes '+start+'-'+end+'/'+local.length ||
+          !range.headers.get('content-type')?.startsWith('audio/mpeg') ||
+          !range.headers.get('cache-control')?.includes('immutable') ||
+          !Buffer.from(await range.arrayBuffer()).equals(local.subarray(start,end+1))) {
+        throw Error('OST byte-range playback contract failed: '+file+' HTTP '+range.status+
+          ' Content-Range='+range.headers.get('content-range')+' Cache-Control='+range.headers.get('cache-control')+
+          ' Function='+range.headers.get('x-lonelysail-ost-range'));
+      }
+    }));
+  }
+  if (audio.length) console.log('OST byte-range playback verified: '+audio.length+'/'+audio.length);
   const missing=await fetch(new URL('media/this-file-does-not-exist.glb',base),{signal:AbortSignal.timeout(15000)});
   if(missing.status!==404||missing.headers.get('cache-control')?.includes('immutable'))
     throw Error('Missing media should return 404 without long-lived caching');
@@ -67,8 +88,8 @@ async function verify(deployment,full) {
 
 async function main(){
   const [command,value,...flags]=process.argv.slice(2);
-  if(command==='compare')return compare(value==='preview'?preview:studio,flags.includes('--force'));
+  if(command==='compare')return compare(value==='preview'?preview:value==='ost-preview'?ostPreview:studio,flags.includes('--force'));
   if(command==='verify')return verify(value,flags.includes('--full'));
-  throw Error('Use compare <preview|stable> [--force] or verify <deployment URL> [--full]');
+  throw Error('Use compare <preview|ost-preview|stable> [--force] or verify <deployment URL> [--full]');
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});
