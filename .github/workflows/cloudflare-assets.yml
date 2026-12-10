@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       preview:
-        description: 'Deploy to migration-preview without updating the public site'
+        description: 'Deploy a preview without updating the public site'
         type: boolean
         default: true
       force:
@@ -65,8 +65,11 @@ jobs:
         run: node --test tools/asset-studio/webgpu.test.cjs
   publish:
     if: >-
-      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
-      ((github.event_name == 'workflow_dispatch' && inputs.preview) || vars.ASSET_STUDIO_DEPLOY_ENABLED == 'true')
+      github.event_name != 'pull_request' &&
+      ((github.ref == 'refs/heads/main' &&
+        ((github.event_name == 'workflow_dispatch' && inputs.preview) || vars.ASSET_STUDIO_DEPLOY_ENABLED == 'true')) ||
+       (github.event_name == 'workflow_dispatch' && inputs.preview &&
+        github.ref == 'refs/heads/asset/soundtrack-first-edition-r2'))
     needs: check
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -97,7 +100,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - id: compare
         env:
-          TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.preview && 'preview' || 'stable' }}
+          TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.preview && (github.ref == 'refs/heads/main' && 'preview' || 'ost-preview') || 'stable' }}
           FORCE: ${{ inputs.force && '--force' || '' }}
         run: node tools/asset-studio/check-publication.cjs compare "$TARGET" $FORCE
       - name: Publish Asset Studio
@@ -110,7 +113,7 @@ jobs:
           wranglerVersion: '4.171.0'
           command: >-
             pages deploy dist-assets --project-name=lonelysail-assets
-            --branch=${{ github.event_name == 'workflow_dispatch' && inputs.preview && 'migration-preview' || 'release/next' }}
+            --branch=${{ github.event_name == 'workflow_dispatch' && inputs.preview && (github.ref == 'refs/heads/main' && 'migration-preview' || 'ost-preview') || 'release/next' }}
             --commit-hash=${{ github.sha }}
       - name: Verify changed objects and unchanged sample
         if: steps.compare.outputs.changed == 'true'
