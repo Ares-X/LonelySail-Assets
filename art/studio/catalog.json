@@ -1,0 +1,612 @@
+[
+  {
+    "id": "black-pearl",
+    "title": "黑珍珠号",
+    "category": "vessels",
+    "status": "参考阶段",
+    "description": "现有游戏内程序化船只；新一代英雄资产待交付。下列是现有游戏画面，不是新模型或 AI 建模参考图。",
+    "images": [
+      {
+        "file": "assets/discover/pearl-dusk.webp",
+        "label": "当前游戏 · 黄昏",
+        "kind": "game"
+      },
+      {
+        "file": "assets/discover/pearl-lagoon.webp",
+        "label": "当前游戏 · 泻湖",
+        "kind": "game"
+      },
+      {
+        "file": "assets/discover/pearl-polar.webp",
+        "label": "当前游戏 · 极地",
+        "kind": "game"
+      },
+      {
+        "file": "assets/discover/pearl-squall.webp",
+        "label": "当前游戏 · 骤雨",
+        "kind": "game"
+      },
+      {
+        "file": "assets/discover/pearl-tempest.webp",
+        "label": "当前游戏 · 风暴",
+        "kind": "game"
+      }
+    ],
+    "version": "reference-01",
+    "publish": true,
+    "issue": 271
+  },
+  {
+    "id": "cthulhu",
+    "version": "v2-1-fog",
+    "title": "克苏鲁 V2.1 · 雾海样例",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": false,
+    "description": "项目自制并二次加工，提供三档同拓扑形变模型。独立雾海样机；未接入游戏。三档均为 10,767 三角面，仅改变纹理和形变成本。近景/退场实绘为 Chromium 软件 WebGL2，另有实际软件 WebGPU 模型测试；未测真机帧率。",
+    "images": [
+      {
+        "file": "art/studio/cthulhu/v2-1-fog/preview-fog-stages.jpg",
+        "label": "雾海出场 · 独立浏览器实绘",
+        "kind": "preview"
+      }
+    ],
+    "model": "art/studio/cthulhu/v2-1-fog/model.glb",
+    "lods": [
+      {
+        "level": "high",
+        "file": "art/studio/cthulhu/v2-1-fog/lod-0.glb"
+      },
+      {
+        "level": "low",
+        "file": "art/studio/cthulhu/v2-1-fog/lod-2.glb"
+      }
+    ],
+    "author": "Ares-X；V2.1 控制器与样例场景由项目协作开发",
+    "license": "原作者授权提交本公开仓库；不在此重新授予第三方许可。"
+  },
+  {
+    "id": "eldritch-monster",
+    "version": "v1",
+    "title": "触手古神",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。10767 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/eldritch-monster/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/eldritch-monster/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "kraken",
+    "version": "v1",
+    "title": "海怪",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1000044 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/kraken/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/kraken/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "three-mast-ship",
+    "version": "v1",
+    "title": "三帆船",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。931450 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/three-mast-ship/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/three-mast-ship/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "two-mast-ship",
+    "version": "v1",
+    "title": "二帆船",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1000312 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/two-mast-ship/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/two-mast-ship/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "cthulhu",
+    "version": "v1",
+    "title": "克苏鲁",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。764252 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/cthulhu/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/cthulhu/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "ancient-altar",
+    "version": "v1",
+    "title": "古老祭坛",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。965038 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/ancient-altar/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/ancient-altar/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "gothic-church",
+    "version": "v1",
+    "title": "哥特教堂",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。9887 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/gothic-church/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/gothic-church/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "skull",
+    "version": "v1",
+    "title": "头骨",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1001262 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/skull/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/skull/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "symmetrical-whale",
+    "version": "v1",
+    "title": "对称巨鲸",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。112170 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/symmetrical-whale/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/symmetrical-whale/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "cthulhu-statue",
+    "version": "v1",
+    "title": "小克苏鲁雕像",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1465596 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/cthulhu-statue/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/cthulhu-statue/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "spiked-tentacle-monster",
+    "version": "v1",
+    "title": "尖刺触须海怪",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。804218 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/spiked-tentacle-monster/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/spiked-tentacle-monster/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "deep-sea-fish",
+    "version": "v1",
+    "title": "深海鱼",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1955296 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/deep-sea-fish/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/deep-sea-fish/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "wooden-pier",
+    "version": "v1",
+    "title": "木栈桥",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1980032 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/wooden-pier/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/wooden-pier/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "pirate-ship",
+    "version": "v1",
+    "title": "海盗船",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1000034 三角面，最长边约 1 米，无骨骼。 没有贴图。",
+    "model": "art/studio/pirate-ship/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/pirate-ship/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "oil-lantern",
+    "version": "v1",
+    "title": "煤油灯",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。11316 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/oil-lantern/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/oil-lantern/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "one-eyed-aberration",
+    "version": "v1",
+    "title": "独眼触须异形",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。11986 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/one-eyed-aberration/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/one-eyed-aberration/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "stone-temple-ruins",
+    "version": "v1",
+    "title": "石庙废墟",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。939048 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/stone-temple-ruins/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-temple-ruins/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "stone-wood-dock",
+    "version": "v1",
+    "title": "石木码头",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。257642 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/stone-wood-dock/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-wood-dock/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "stone-monolith",
+    "version": "v1",
+    "title": "石碑",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1000098 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/stone-monolith/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/stone-monolith/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "ruined-lighthouse",
+    "version": "v1",
+    "title": "破灯塔",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。935100 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/ruined-lighthouse/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/ruined-lighthouse/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "ritual-statue",
+    "version": "v1",
+    "title": "祭祀雕像",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。959062 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/ritual-statue/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/ritual-statue/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "dagon",
+    "version": "v1",
+    "title": "答贡",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1000030 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/dagon/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/dagon/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "dagon-statue",
+    "version": "v1",
+    "title": "答贡雕像",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。10736 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/dagon-statue/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/dagon-statue/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "compass",
+    "version": "v1",
+    "title": "罗盘",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。79978 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/compass/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/compass/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "barnacles",
+    "version": "v1",
+    "title": "藤壶",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。989908 三角面，最长边约 1 米，无骨骼。 没有贴图。",
+    "model": "art/studio/barnacles/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/barnacles/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "tentacle-statue",
+    "version": "v1",
+    "title": "触须石像",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。37219 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/tentacle-statue/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/tentacle-statue/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "forgotten-ruins",
+    "version": "v1",
+    "title": "遗忘废墟",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。1851812 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/forgotten-ruins/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/forgotten-ruins/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "copper-lantern",
+    "version": "v1",
+    "title": "铜船灯",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。10340 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/copper-lantern/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/copper-lantern/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "humpback-whale",
+    "version": "v1",
+    "title": "座头鲸",
+    "category": "creatures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。18960 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/humpback-whale/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/humpback-whale/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "sea-castle",
+    "version": "v1",
+    "title": "海堡",
+    "category": "structures",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。44140 三角面，最长边约 1 米，无骨骼。没有贴图。",
+    "model": "art/studio/sea-castle/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/sea-castle/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "sextant",
+    "version": "v1",
+    "title": "六分仪",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。23156 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/sextant/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/sextant/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  },
+  {
+    "id": "treasure-chest",
+    "version": "v1",
+    "title": "宝箱",
+    "category": "props",
+    "status": "待审核",
+    "publish": true,
+    "description": "候选，未接入。98762 三角面，最长边约 1 米，无骨骼。",
+    "model": "art/studio/treasure-chest/v1/model.glb",
+    "images": [
+      {
+        "file": "art/studio/treasure-chest/v1/preview.webp",
+        "label": "独立预览",
+        "kind": "preview"
+      }
+    ]
+  }
+]

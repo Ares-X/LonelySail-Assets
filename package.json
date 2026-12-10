@@ -1,0 +1,22 @@
+{
+  "name": "lonelysail-assets",
+  "private": true,
+  "type": "module",
+  "description": "孤帆素材库 · Asset Studio and locked game asset releases",
+  "scripts": {
+    "asset:prepare": "node tools/build-assets.cjs --prepare",
+    "build:assets": "node tools/build-assets.cjs",
+    "asset:studio": "node tools/build-assets.cjs --serve",
+    "asset:release": "node tools/asset-studio/release.cjs",
+    "asset:import": "node tools/asset-studio/register.cjs import",
+    "asset:review": "node tools/asset-studio/register.cjs review",
+    "check:assets": "npm run asset:prepare && node --test tools/asset-studio/build.test.cjs tools/asset-studio/register.test.cjs tools/asset-objects.test.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

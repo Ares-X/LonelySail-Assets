@@ -1,0 +1,120 @@
+name: Publish Asset Studio
+on:
+  pull_request:
+    paths: &studio-paths
+      - 'art/studio/**'
+      - 'assets/**'
+      - 'releases/**'
+      - 'tools/**'
+      - 'objects.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/cloudflare-assets.yml'
+  push:
+    branches: [main]
+    paths: *studio-paths
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: 'Deploy to migration-preview without updating the public site'
+        type: boolean
+        default: true
+      force:
+        description: 'Deploy even when the visible snapshot is unchanged'
+        type: boolean
+        default: false
+      full_verify:
+        description: 'Verify every output file after publishing'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: lonelysail-assets-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - id: selection
+        run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/asset-blobs
+          key: studio-assets-v1-${{ steps.selection.outputs.hash }}
+          restore-keys: studio-assets-v1-
+      - run: npm run asset:prepare
+        env:
+          R2_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - run: npm run check:assets
+      - run: node --test tools/asset-studio/browser.test.cjs
+      - name: Exercise actual WebGPU rendering (software adapter, not a performance test)
+        run: node --test tools/asset-studio/webgpu.test.cjs
+  publish:
+    if: >-
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.preview) || vars.ASSET_STUDIO_DEPLOY_ENABLED == 'true')
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: cloudflare-assets
+      deployment: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - id: selection
+        run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/asset-blobs
+          key: studio-assets-v1-${{ steps.selection.outputs.hash }}
+          restore-keys: studio-assets-v1-
+      - run: npm run build:assets
+        env:
+          R2_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - id: compare
+        env:
+          TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.preview && 'preview' || 'stable' }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: node tools/asset-studio/check-publication.cjs compare "$TARGET" $FORCE
+      - name: Publish Asset Studio
+        id: pages
+        if: steps.compare.outputs.changed == 'true'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN }}
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.171.0'
+          command: >-
+            pages deploy dist-assets --project-name=lonelysail-assets
+            --branch=${{ github.event_name == 'workflow_dispatch' && inputs.preview && 'migration-preview' || 'release/next' }}
+            --commit-hash=${{ github.sha }}
+      - name: Verify changed objects and unchanged sample
+        if: steps.compare.outputs.changed == 'true'
+        env:
+          DEPLOYMENT_URL: ${{ steps.pages.outputs.deployment-url }}
+          FULL: ${{ inputs.full_verify && '--full' || '' }}
+        run: node tools/asset-studio/check-publication.cjs verify "$DEPLOYMENT_URL" $FULL

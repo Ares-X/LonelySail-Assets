@@ -1,0 +1,20 @@
+{
+  "triangles": 1000034,
+  "vertices": 500087,
+  "faces": 1000034,
+  "bytes": 4523772,
+  "sha256": "3b9669830fa96d53f3c9ace280db537587479fcec5d302d906d5e079f541d8bd",
+  "textured": false,
+  "maps": [],
+  "images": [],
+  "uv_layers": 0,
+  "armatures": 0,
+  "actions": 0,
+  "size_m": {
+    "width": 0.377,
+    "depth": 1.0,
+    "height": 0.901,
+    "space": "Blender Z-up after glTF import"
+  },
+  "gltf": "Y-up, metres, self-contained"
+}

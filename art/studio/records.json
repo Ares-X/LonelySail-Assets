@@ -1,0 +1,194 @@
+[
+  {
+    "assetId": "eldritch-monster",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/eldritch-monster/v1/preview.webp"
+  },
+  {
+    "assetId": "kraken",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/kraken/v1/preview.webp"
+  },
+  {
+    "assetId": "three-mast-ship",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/three-mast-ship/v1/preview.webp"
+  },
+  {
+    "assetId": "two-mast-ship",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/two-mast-ship/v1/preview.webp"
+  },
+  {
+    "assetId": "cthulhu",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/cthulhu/v1/preview.webp"
+  },
+  {
+    "assetId": "ancient-altar",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/ancient-altar/v1/preview.webp"
+  },
+  {
+    "assetId": "gothic-church",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/gothic-church/v1/preview.webp"
+  },
+  {
+    "assetId": "skull",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/skull/v1/preview.webp"
+  },
+  {
+    "assetId": "symmetrical-whale",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/symmetrical-whale/v1/preview.webp"
+  },
+  {
+    "assetId": "cthulhu-statue",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/cthulhu-statue/v1/preview.webp"
+  },
+  {
+    "assetId": "spiked-tentacle-monster",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/spiked-tentacle-monster/v1/preview.webp"
+  },
+  {
+    "assetId": "deep-sea-fish",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/deep-sea-fish/v1/preview.webp"
+  },
+  {
+    "assetId": "wooden-pier",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/wooden-pier/v1/preview.webp"
+  },
+  {
+    "assetId": "pirate-ship",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/pirate-ship/v1/preview.webp"
+  },
+  {
+    "assetId": "oil-lantern",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/oil-lantern/v1/preview.webp"
+  },
+  {
+    "assetId": "one-eyed-aberration",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/one-eyed-aberration/v1/preview.webp"
+  },
+  {
+    "assetId": "stone-temple-ruins",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/stone-temple-ruins/v1/preview.webp"
+  },
+  {
+    "assetId": "stone-wood-dock",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/stone-wood-dock/v1/preview.webp"
+  },
+  {
+    "assetId": "stone-monolith",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/stone-monolith/v1/preview.webp"
+  },
+  {
+    "assetId": "ruined-lighthouse",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/ruined-lighthouse/v1/preview.webp"
+  },
+  {
+    "assetId": "ritual-statue",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/ritual-statue/v1/preview.webp"
+  },
+  {
+    "assetId": "dagon",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/dagon/v1/preview.webp"
+  },
+  {
+    "assetId": "dagon-statue",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/dagon-statue/v1/preview.webp"
+  },
+  {
+    "assetId": "compass",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/compass/v1/preview.webp"
+  },
+  {
+    "assetId": "barnacles",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/barnacles/v1/preview.webp"
+  },
+  {
+    "assetId": "tentacle-statue",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/tentacle-statue/v1/preview.webp"
+  },
+  {
+    "assetId": "forgotten-ruins",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/forgotten-ruins/v1/preview.webp"
+  },
+  {
+    "assetId": "copper-lantern",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/copper-lantern/v1/preview.webp"
+  },
+  {
+    "assetId": "humpback-whale",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/humpback-whale/v1/preview.webp"
+  },
+  {
+    "assetId": "sea-castle",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/sea-castle/v1/preview.webp"
+  },
+  {
+    "assetId": "sextant",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/sextant/v1/preview.webp"
+  },
+  {
+    "assetId": "treasure-chest",
+    "version": "v1",
+    "publish": true,
+    "thumbnail": "art/studio/treasure-chest/v1/preview.webp"
+  }
+]
