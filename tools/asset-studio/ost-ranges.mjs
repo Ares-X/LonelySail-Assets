@@ -18,29 +18,47 @@ function offsets(match, length) {
 async function fetchAsset(request, {ASSETS}) {
   const range = request.headers.get('range')?.match(singleRange);
   const url = new URL(request.url);
-  if (request.method !== 'GET' || !pathnamePattern.test(url.pathname) || !range ||
-      (!range[1] && !range[2])) return ASSETS.fetch(request);
+  if (request.method !== 'GET' || !pathnamePattern.test(url.pathname)) return ASSETS.fetch(request);
+  const plain = (response, label) => {
+    if (response.status !== 200 || !response.headers.get('content-type')?.startsWith('audio/mpeg')) return response;
+    const headers = new Headers(response.headers);
+    headers.set('accept-ranges','bytes');
+    headers.set('x-lonelysail-ost-range',label);
+    return new Response(response.body,{status:200,headers});
+  };
+  if (!range || (!range[1] && !range[2])) {
+    return plain(await ASSETS.fetch(request),request.headers.has('range')?'unsupported-range':'full');
+  }
 
   const req = new Request(request);
   req.headers.delete('range');
   req.headers.delete('if-range');
   req.headers.set('accept-encoding','identity');
   const from = await ASSETS.fetch(req);
-  if (from.status !== 200 || !from.headers.get('content-type')?.startsWith('audio/mpeg') ||
-      from.headers.has('content-encoding')) return from;
+  if (from.status !== 200 || !from.headers.get('content-type')?.startsWith('audio/mpeg')) return from;
 
   const ifRange = request.headers.get('if-range');
   if (ifRange && (ifRange.startsWith('W/') || !ifRange.startsWith('"') ||
-      ifRange !== from.headers.get('etag'))) return from;
+      ifRange !== from.headers.get('etag'))) return plain(from,'if-range-mismatch');
 
-  const length = Number(from.headers.get('content-length'));
-  if (!Number.isSafeInteger(length) || length <= 0 || length > maxTrackBytes) return from;
+  const advertised = Number(from.headers.get('content-length'));
+  if (advertised > maxTrackBytes) return plain(from,'upstream-too-large');
+  // ASSETS can hand Functions a fresh body with no Content-Length (or a decoded body).
+  // The build already bounds all public audio objects and pins their unencoded hashes.
+  const data = await from.arrayBuffer();
+  const length = data.byteLength;
+  const marker = new Uint8Array(data,0,Math.min(3,length));
+  const mp3 = marker[0] === 255 && (marker[1]&224) === 224 ||
+    marker[0] === 73 && marker[1] === 68 && marker[2] === 51;
+  if (!length || length > maxTrackBytes || !mp3)
+    return new Response(null,{status:502,headers:{'cache-control':'no-store','x-lonelysail-ost-range':'invalid-upstream'}});
   const span = offsets(range,length);
   const headers = new Headers(from.headers);
   headers.set('accept-ranges','bytes');
+  headers.delete('content-encoding');
+  headers.set('x-lonelysail-ost-range','partial');
 
   if (!span) {
-    void from.body?.cancel().catch(()=>{});
     headers.set('content-range','bytes */'+length);
     headers.delete('content-length');
     headers.set('cache-control','no-store');
@@ -48,9 +66,6 @@ async function fetchAsset(request, {ASSETS}) {
   }
 
   const [start,end] = span;
-  // Known immutable asset sizes are small; keep the path bounded and preserve exact source bytes.
-  const data = await from.arrayBuffer();
-  if (data.byteLength !== length) return new Response(null,{status:502,headers:{'cache-control':'no-store'}});
   headers.set('content-range','bytes '+start+'-'+end+'/'+length);
   headers.set('content-length',String(end+1-start));
   return new Response(data.slice(start,end+1),{status:206,headers});

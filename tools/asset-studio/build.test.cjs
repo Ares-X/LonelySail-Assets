@@ -189,14 +189,14 @@ test('the complete approved album publishes immutable audio without adding Studi
 test('OST Pages handler returns exact audio ranges and ignores unrelated paths',async()=>{
   const {default:worker}=await import('./ost-ranges.mjs');
   const url='https://assets.example/ost/audio/v1/'+'0'.repeat(64)+'.mp3';
-  const bytes=Buffer.from([0,1,2,3,4,5,6,7,8,9]);
+  const bytes=Buffer.from([73,68,51,3,4,5,6,7,8,9]);
   const fixture={
     last:undefined,
     fetch(req) {
       this.last=req;
       if (new URL(req.url).pathname.endsWith('f.mp3')) return new Response(null,{status:404});
       return new Response(req.method==='HEAD'?null:bytes,{status:200,headers:{
-        'content-length':String(bytes.length),'content-type':'audio/mpeg',
+        'content-type':'audio/mpeg',
         'cache-control':'public, max-age=31536000, immutable','etag':'"strong-tag"',
         'access-control-allow-origin':'*'
       }});
@@ -205,12 +205,13 @@ test('OST Pages handler returns exact audio ranges and ignores unrelated paths',
   const get=(range,more={},to=url)=>worker.fetch(new Request(to,{headers:{range,...more}}),{ASSETS:fixture});
   for (const [range,expect] of [['bytes=3-5',[3,4,5]],['bytes=7-',[7,8,9]],['bytes=-2',[8,9]],['bytes=8-999',[8,9]],['bytes=0-',[...bytes]]]) {
     const result=await get(range);assert.equal(result.status,206);
-    assert.equal(result.headers.get('content-range'),'bytes '+expect[0]+'-'+expect.at(-1)+'/10');
+    assert.equal(result.headers.get('content-range'),'bytes '+(expect[0]===73?0:expect[0])+'-'+expect.at(-1)+'/10');
     assert.equal(result.headers.get('content-length'),String(expect.length));
     assert.equal(result.headers.get('access-control-allow-origin'),'*');
     assert.deepEqual([...new Uint8Array(await result.arrayBuffer())],expect);
     assert.equal(fixture.last.headers.has('range'),false);
   }
+  assert.equal((await worker.fetch(new Request(url),{ASSETS:fixture})).headers.get('x-lonelysail-ost-range'),'full');
   const out=await get('bytes=10-');assert.equal(out.status,416);assert.equal(out.headers.get('content-range'),'bytes */10');
   assert.equal(out.headers.get('cache-control'),'no-store');
   assert.equal((await get('bytes=2-3',{'if-range':'"wrong"'})).status,200);

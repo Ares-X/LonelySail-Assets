@@ -73,7 +73,9 @@ async function verify(deployment,full) {
           !range.headers.get('content-type')?.startsWith('audio/mpeg') ||
           !range.headers.get('cache-control')?.includes('immutable') ||
           !Buffer.from(await range.arrayBuffer()).equals(local.subarray(start,end+1))) {
-        throw Error('OST byte-range playback contract failed: '+file);
+        throw Error('OST byte-range playback contract failed: '+file+' HTTP '+range.status+
+          ' Content-Range='+range.headers.get('content-range')+' Cache-Control='+range.headers.get('cache-control')+
+          ' Function='+range.headers.get('x-lonelysail-ost-range'));
       }
     }));
   }
