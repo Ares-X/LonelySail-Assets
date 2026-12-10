@@ -1,0 +1,93 @@
+name: Verify OST streaming preview
+on:
+  push:
+    branches: [preview/ost-streaming-pr4-8892765]
+permissions:
+  contents: read
+concurrency:
+  group: lonelysail-assets-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.repository == 'Ares-X/LonelySail-Assets' && github.ref == 'refs/heads/preview/ost-streaming-pr4-8892765'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 889276506a024ba027fe7d8694be06b056e23664
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - id: selection
+        run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/asset-blobs
+          key: studio-assets-v1-${{ steps.selection.outputs.hash }}
+          restore-keys: studio-assets-v1-
+      - run: npm run asset:prepare
+        env:
+          R2_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - run: npm run check:assets
+      - run: node --test tools/asset-studio/browser.test.cjs
+      - name: Exercise actual WebGPU rendering (software adapter, not a performance test)
+        run: node --test tools/asset-studio/webgpu.test.cjs
+  publish:
+    if: github.repository == 'Ares-X/LonelySail-Assets' && github.ref == 'refs/heads/preview/ost-streaming-pr4-8892765'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: cloudflare-assets
+      deployment: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 889276506a024ba027fe7d8694be06b056e23664
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - id: selection
+        run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/asset-blobs
+          key: studio-assets-v1-${{ steps.selection.outputs.hash }}
+          restore-keys: studio-assets-v1-
+      - run: npm run build:assets
+        env:
+          R2_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - id: compare
+        env:
+          TARGET: ost-preview
+        run: node tools/asset-studio/check-publication.cjs compare "$TARGET" --force
+      - name: Publish Asset Studio
+        id: pages
+        if: steps.compare.outputs.changed == 'true'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN }}
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.171.0'
+          command: >-
+            pages deploy dist-assets --project-name=lonelysail-assets
+            --branch=ost-stream-preview-pr4-8892765
+            --commit-hash=889276506a024ba027fe7d8694be06b056e23664
+      - name: Verify changed objects and unchanged sample
+        if: steps.compare.outputs.changed == 'true'
+        env:
+          DEPLOYMENT_URL: ${{ steps.pages.outputs.deployment-url }}
+        run: node tools/asset-studio/check-publication.cjs verify "$DEPLOYMENT_URL"
