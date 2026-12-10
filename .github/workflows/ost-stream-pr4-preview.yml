@@ -1,5 +1,5 @@
 name: Verify OST streaming preview
-run-name: Preview OST streaming PR 4 at 8892765
+run-name: Preview OST streaming PR 4 with seek safeguard
 on:
   push:
     branches: [preview/ost-streaming-pr4-8892765]
@@ -16,13 +16,13 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 889276506a024ba027fe7d8694be06b056e23664
+          ref: e63ee200369837e802426e2095d560fcb00594a8
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
           cache: npm
-      - run: test "$(git rev-parse HEAD)" = 889276506a024ba027fe7d8694be06b056e23664
+      - run: test "$(git rev-parse HEAD)" = e63ee200369837e802426e2095d560fcb00594a8
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - id: selection
         run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
@@ -52,13 +52,13 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 889276506a024ba027fe7d8694be06b056e23664
+          ref: e63ee200369837e802426e2095d560fcb00594a8
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
           cache: npm
-      - run: test "$(git rev-parse HEAD)" = 889276506a024ba027fe7d8694be06b056e23664
+      - run: test "$(git rev-parse HEAD)" = e63ee200369837e802426e2095d560fcb00594a8
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - id: selection
         run: echo "hash=$(node tools/build-assets.cjs --cache-key)" >> "$GITHUB_OUTPUT"
@@ -88,9 +88,19 @@ jobs:
           command: >-
             pages deploy dist-assets --project-name=lonelysail-assets
             --branch=ost-stream-preview-pr4-8892765
-            --commit-hash=889276506a024ba027fe7d8694be06b056e23664
+            --commit-hash=e63ee200369837e802426e2095d560fcb00594a8
       - name: Verify changed objects and unchanged sample
         if: steps.compare.outputs.changed == 'true'
         env:
           DEPLOYMENT_URL: ${{ steps.pages.outputs.deployment-url }}
-        run: node tools/asset-studio/check-publication.cjs verify "$DEPLOYMENT_URL"
+        run: |
+          set -o pipefail
+          for attempt in 1 2 3; do
+            if node tools/asset-studio/check-publication.cjs verify "$DEPLOYMENT_URL" 2>&1 | tee /tmp/ost-pages-verify.log; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ] || ! grep -Fq 'HTTP 404' /tmp/ost-pages-verify.log; then
+              exit 1
+            fi
+            sleep 8
+          done
