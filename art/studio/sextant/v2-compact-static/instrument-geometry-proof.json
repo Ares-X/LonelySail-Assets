@@ -1,0 +1,224 @@
+{
+  "basis": [
+    [
+      -0.05026460944977528,
+      0.0,
+      -0.9987359355890133
+    ],
+    [
+      -0.4033425280086801,
+      0.9148238818532555,
+      0.02029951453873007
+    ],
+    [
+      0.9136674855418838,
+      0.40385302424389613,
+      -0.04598326513668124
+    ]
+  ],
+  "limbCircle": [
+    -0.07787037693824503,
+    0.08769917853584554,
+    0.5471939482287899
+  ],
+  "limbFitSourceSamples": 50,
+  "limbFitResidualP95": 0.000794755634575045,
+  "limbDepthRange": [
+    0.3232828,
+    0.3495331
+  ],
+  "trialAngles": [
+    -29.0,
+    41.0
+  ],
+  "permittedStrokeIsProven": false,
+  "scope": "Illustrative planar arm without optical/rig claims; unmodified old source frame",
+  "armSamples": 8946,
+  "assumedArmWidth": 0.022,
+  "assumedThickness": 0.012,
+  "estimatedNominalRailDepth": 0.34941635,
+  "desiredArmDepthAboveLimb": 0.009,
+  "onTopPlaneBlockingAngles": 71,
+  "definiteBlockingExamples": [
+    {
+      "trialAngleDeg": -29.0,
+      "projectedDepthMaximum": 0.4294612,
+      "armEnvelopeCollisions": 13,
+      "nearestBlockWitness": [
+        0.017,
+        -0.011,
+        [
+          -0.0023622,
+          0.1144901,
+          0.3084239,
+          0.4294612
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": -22.0,
+      "projectedDepthMaximum": 0.4288129,
+      "armEnvelopeCollisions": 14,
+      "nearestBlockWitness": [
+        0.017,
+        -0.011,
+        [
+          -0.0026943,
+          0.1181451,
+          0.3073339,
+          0.4288129
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": -15.0,
+      "projectedDepthMaximum": 0.4191449,
+      "armEnvelopeCollisions": 16,
+      "nearestBlockWitness": [
+        0.017,
+        -0.011,
+        [
+          -0.0030284,
+          0.1218736,
+          0.3063184,
+          0.4191449
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": -8.0,
+      "projectedDepthMaximum": 0.4187704,
+      "armEnvelopeCollisions": 18,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.015316,
+          0.1402894,
+          0.3046702,
+          0.4187704
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": -1.0,
+      "projectedDepthMaximum": 0.4209421,
+      "armEnvelopeCollisions": 20,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.0168221,
+          0.1390109,
+          0.3052874,
+          0.4209421
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 6.0,
+      "projectedDepthMaximum": 0.4237507,
+      "armEnvelopeCollisions": 19,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.0184247,
+          0.1374801,
+          0.3053039,
+          0.4237507
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 13.0,
+      "projectedDepthMaximum": 0.4299102,
+      "armEnvelopeCollisions": 17,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.0201115,
+          0.1357261,
+          0.3054805,
+          0.4299102
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 20.0,
+      "projectedDepthMaximum": 0.4321884,
+      "armEnvelopeCollisions": 15,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.0218559,
+          0.1338247,
+          0.304854,
+          0.4321884
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 27.0,
+      "projectedDepthMaximum": 0.4324103,
+      "armEnvelopeCollisions": 14,
+      "nearestBlockWitness": [
+        0.017,
+        0.011,
+        [
+          -0.023711,
+          0.1317662,
+          0.3034227,
+          0.4324103
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 34.0,
+      "projectedDepthMaximum": 0.4299938,
+      "armEnvelopeCollisions": 14,
+      "nearestBlockWitness": [
+        0.028821803615336337,
+        0.011,
+        [
+          -0.0188749,
+          0.1392707,
+          0.3079125,
+          0.4299938
+        ]
+      ]
+    },
+    {
+      "trialAngleDeg": 41.0,
+      "projectedDepthMaximum": 0.431461,
+      "armEnvelopeCollisions": 13,
+      "nearestBlockWitness": [
+        0.017,
+        0.0,
+        [
+          -0.0196788,
+          0.1345163,
+          0.3041087,
+          0.431461
+        ]
+      ]
+    }
+  ],
+  "maximumSourceOutboard": 0.4324414,
+  "zeroClipOuterClearanceDepth": 0.4414414,
+  "minimumProposedLimbStandoff": 0.09202505,
+  "widestPublicContourSourceBounds": [
+    [
+      -0.49905744194984436,
+      -0.3001374900341034,
+      -0.3975810706615448
+    ],
+    [
+      0.4997483193874359,
+      0.30041202902793884,
+      0.3987378478050232
+    ]
+  ]
+}

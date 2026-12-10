@@ -1,0 +1,120 @@
+{
+  "pin": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "measured": {
+    "cthulhu-statue": {
+      "sha256": "ac436b49352344e2b8a3dfbc6ab364927cf25a1c1bec394b282b496050ed3bce",
+      "bytes": 9929156,
+      "triangles": 1465596,
+      "bounds": [
+        [
+          -0.369873047,
+          -0.5,
+          -0.290390015
+        ],
+        [
+          0.369873047,
+          0.5,
+          0.290390015
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "upright crouched winged idol grasping a genuinely incised +Z tablet with a continuous round plinth"
+    },
+    "ritual-statue": {
+      "sha256": "9eda556ac97cb781e47239f4ff357624a37e00fbd14ac4ba3b69b069694625e0",
+      "bytes": 6851204,
+      "triangles": 959062,
+      "bounds": [
+        [
+          -0.433380127,
+          -0.5,
+          -0.496856689
+        ],
+        [
+          0.431838989,
+          0.499984741,
+          0.496658325
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "sideways asymmetric crouch on broken paw-shaped supports without tablet or continuous circular plinth"
+    },
+    "tentacle-statue": {
+      "sha256": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee",
+      "bytes": 5290864,
+      "triangles": 37219,
+      "bounds": [
+        [
+          -0.26927319169044495,
+          -0.5001424551010132,
+          -0.2721632719039917
+        ],
+        [
+          0.2694515287876129,
+          0.49983033537864685,
+          0.2704654335975647
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "tall tapering stele and top skull with carved hanging relief, no winged idol grasping a plate"
+    },
+    "dagon-statue": {
+      "sha256": "dbdfc53f85423cde40f53aba359821e96f7320314069eec5c6a9892e0ac85036",
+      "bytes": 5359980,
+      "triangles": 10736,
+      "bounds": [
+        [
+          -0.218994140625,
+          -0.499755859375,
+          -0.218994140625
+        ],
+        [
+          0.218994140625,
+          0.499755859375,
+          0.218994140625
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "vertical ear/fish-faced stone figure, no wings or tablet"
+    },
+    "dagon": {
+      "sha256": "aaaf6758e31d012a67668a985177d915472708ed58d49fc288815186a3ab41e1",
+      "bytes": 6501160,
+      "triangles": 1000030,
+      "bounds": [
+        [
+          -0.5,
+          -0.480758667,
+          -0.302993774
+        ],
+        [
+          0.5,
+          0.480758667,
+          0.302993774
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "omega-curved fish/monster form, no tablet or raised symmetrical bat wings"
+    },
+    "cthulhu": {
+      "sha256": "582ef9bc1e62e3d7c6e810410c440b482912e9a98d240e931e8fb25cc53775e2",
+      "bytes": 13637956,
+      "triangles": 764252,
+      "bounds": [
+        [
+          -0.475448608,
+          -0.466094971,
+          -0.489929199
+        ],
+        [
+          0.476242065,
+          0.468734741,
+          0.490005493
+        ]
+      ],
+      "samePinnedAssetOnly": true,
+      "distinctAxisAndVisualScope": "flying, wide free red creature, no carved tablet or plinth"
+    }
+  },
+  "catalog": "all original studio assets. Variant is optional static prop; no changing either living V2.1 or draft Dagon/tentacle statue."
+}

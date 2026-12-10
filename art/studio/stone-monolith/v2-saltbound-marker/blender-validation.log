@@ -1,0 +1,22 @@
+05:12:25 | INFO: Data are loaded, start creating Blender stuff
+05:12:25 | INFO: Blender create Mesh node stone-monolith
+05:12:28 | INFO: glTF import finished in 2.34s
+welded identical source seam positions: 532681 -> 500026
+normalized exported mesh data detail True
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+05:12:51 | INFO: Starting glTF 2.0 export
+05:12:51 | INFO: Extracting primitive: WeatheredMonolith_detail
+05:12:51 | INFO: Primitives created: 1
+05:12:51 | INFO: Finished glTF 2.0 export in 0.07450366020202637 s
+
+detail 20979 41990
+normalized exported mesh data distance True
+05:13:11 | INFO: Starting glTF 2.0 export
+05:13:11 | INFO: Extracting primitive: WeatheredMonolith_distance
+05:13:11 | INFO: Primitives created: 1
+05:13:11 | INFO: Finished glTF 2.0 export in 0.014634132385253906 s
+
+distance 3079 6174
+Blender 4.3.2
+
+Blender quit

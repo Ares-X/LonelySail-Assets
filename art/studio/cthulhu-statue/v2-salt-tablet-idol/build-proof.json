@@ -1,0 +1,45 @@
+{
+  "sourceSHA": "ac436b49352344e2b8a3dfbc6ab364927cf25a1c1bec394b282b496050ed3bce",
+  "sourceNormalTransfer": {
+    "picked": 55668,
+    "candidateVertices": 55976,
+    "matchOriginalXyzAndUvCharts": true
+  },
+  "uvTexels": 1474460,
+  "frontTabletChart": {
+    "sourceFaces": 47589,
+    "candidateFaces": 3290,
+    "uniqueChartVertices": 1946,
+    "actualSourceProjectedTexels": 1007888,
+    "baseAtlasWidth": 2560,
+    "fadeToExactPriorUVAtBoundary": true,
+    "coordinatesExact": true
+  },
+  "detail": {
+    "triangles": 98000,
+    "vertices": 57922,
+    "bytes": 3622124,
+    "bounds": [
+      [
+        -0.36994874477386475,
+        -0.4999718964099884,
+        -0.2903071343898773
+      ],
+      [
+        0.36986780166625977,
+        0.49995434284210205,
+        0.29035255312919617
+      ]
+    ],
+    "sha256": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43",
+    "seat": [
+      0.0,
+      -0.4998,
+      0.0
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0
+  }
+}

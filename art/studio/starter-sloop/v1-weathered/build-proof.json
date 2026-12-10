@@ -1,0 +1,79 @@
+{
+  "sourceSha256": "b883e9c675a0da5568ead63e78749976f2f0958a0479143ce19dd9e75f10f98e",
+  "outputSha256": "41034c6c1c1a4d38b0ea2ceb030ad41717e442c4682e6397b9268c86228e0b2f",
+  "bytes": 1732612,
+  "sourceTriangles": 9529,
+  "sourceTextureSize": [
+    4096,
+    4096
+  ],
+  "removedOrnamentTriangles": 330,
+  "parts": {
+    "hull": {
+      "tris": 776,
+      "vertices": 824
+    },
+    "scarfs": {
+      "tris": 164,
+      "vertices": 318
+    },
+    "static": {
+      "tris": 7915,
+      "vertices": 12038
+    },
+    "cloth": {
+      "tris": 761,
+      "vertices": 692
+    },
+    "patch": {
+      "tris": 512,
+      "vertices": 324
+    },
+    "stitch": {
+      "tris": 240,
+      "vertices": 480
+    },
+    "rudder": {
+      "tris": 78,
+      "vertices": 110
+    },
+    "barrel": {
+      "tris": 280,
+      "vertices": 364
+    }
+  },
+  "mainSailSelectedOriginalTriangles": 150,
+  "totalTriangles": 10726,
+  "originalCanvasArea": 0.6584856093242031,
+  "cutCanvasArea": 0.650951621354684,
+  "removedClothFraction": 0.01144138590553434,
+  "properFrames": [
+    "core default is yaw-only, no deformation"
+  ],
+  "tearGroups": [
+    "leech-fork",
+    "split-upper",
+    "split-mid",
+    "wormhole-foot"
+  ],
+  "localBladePivot": [
+    0.0,
+    -0.3840000033378601,
+    -0.37700000405311584
+  ],
+  "actualMorphMax": 0.021251246333122253,
+  "fittedRepairBoards": 2,
+  "validatedBoundaryFibres": 32,
+  "canonicalBBox": [
+    [
+      -0.162841796875,
+      -0.461181640625,
+      -0.499755859375
+    ],
+    [
+      0.162841796875,
+      0.461181640625,
+      0.499755859375
+    ]
+  ]
+}

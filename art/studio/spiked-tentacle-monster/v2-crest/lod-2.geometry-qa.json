@@ -1,0 +1,29 @@
+{
+  "SHA256": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
+  "bytes": 932600,
+  "triangles": 11667,
+  "positions": 9583,
+  "posesChecked": 292,
+  "restPairsInAnimatedSurface": 1,
+  "newNonAdjacentPairsPoses": [],
+  "edgeRatioRange": [
+    0.8718441639352381,
+    1.267288120321026
+  ],
+  "crownEdgeRatioRange": [
+    0.9909683758418132,
+    1.008494343221558
+  ],
+  "faceFlipPoses": [],
+  "minimumNormalCosine": 0.9184325547844364,
+  "zeroAreaFaces": 0,
+  "duplicateSeamVertices": 3751,
+  "maxSeamOffsetDiffM": 0.0,
+  "fixedCoreSamples": 7041,
+  "peakCrownDeltaM": 0.053925532644808004,
+  "peakMeshDeltaM": 0.053925532644808004,
+  "morphNames": [
+    "SpineCrest"
+  ],
+  "durationSeconds": 7
+}

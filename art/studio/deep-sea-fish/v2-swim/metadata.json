@@ -1,0 +1,111 @@
+{
+  "base_game_commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "asset_id": "deep-sea-fish",
+  "version": "v2",
+  "candidate_only": true,
+  "original_input": {
+    "path": "art/studio/deep-sea-fish/v1/model.glb",
+    "sha256": "aeb919dab6b6f11b9906e28c01911bce93200b85393c1410cd6b848ffe9ac99f",
+    "triangles": 1955296,
+    "bytes": 23834188
+  },
+  "gltf_up": "+Y",
+  "forward": "+Z",
+  "units": "meters",
+  "models": {
+    "near": {
+      "file": "model.glb",
+      "bytes": 3324244,
+      "sha256": "0d1b62f4883dd2e35368f915022550bbbc45acf60c2978437d5bfaf6a21b5576",
+      "triangles": 24000,
+      "vertices": 19029,
+      "material_primitives": 1,
+      "textures": [
+        {
+          "name": "Normal",
+          "format": "image/png",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "Color",
+          "format": "image/jpeg",
+          "resolution": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "ORM",
+          "format": "image/jpeg",
+          "resolution": [
+            1024,
+            1024
+          ]
+        }
+      ],
+      "size_xyz_m": [
+        0.7850124835968018,
+        0.28365932404994965,
+        0.9997434914112091
+      ],
+      "skin_bones": 7,
+      "animation": [
+        "Swim"
+      ],
+      "duration_seconds": 2
+    },
+    "low": {
+      "file": "lod-2.glb",
+      "bytes": 1159176,
+      "sha256": "0e9cc3e507d1afaae91b50588757d563ac017312e8a24c635f502007e7cda435",
+      "triangles": 7000,
+      "vertices": 7485,
+      "material_primitives": 1,
+      "textures": [
+        {
+          "name": "Normal",
+          "format": "image/png",
+          "resolution": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "Color",
+          "format": "image/jpeg",
+          "resolution": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "ORM",
+          "format": "image/jpeg",
+          "resolution": [
+            512,
+            512
+          ]
+        }
+      ],
+      "size_xyz_m": [
+        0.7863717675209045,
+        0.2834499031305313,
+        1.000043272972107
+      ],
+      "skin_bones": 7,
+      "animation": [
+        "Swim"
+      ],
+      "duration_seconds": 2
+    }
+  },
+  "jpeg_repacked": true,
+  "native_webgpu": {
+    "test_base": "b95a59b221695082165da88c89cc2ec8beec3401",
+    "asset_scope": "candidate_only",
+    "material": "single physical, IOR 1.5, no explicit tangent attribute; same GLB BIN payload"
+  }
+}

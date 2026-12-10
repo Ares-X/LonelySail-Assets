@@ -1,0 +1,76 @@
+{
+  "triangles": 47957,
+  "faces": 47957,
+  "vertices": 38331,
+  "bytes": 2147112,
+  "sha256": "a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "vertex-color-fallback"
+  ],
+  "images": [
+    {
+      "name": "Weathered Basalt",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Chisel and Pores Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "materialPrimitives": 1,
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "2.0, metre, Y-up, self-contained",
+  "size_m": {
+    "width": 1.0002710819244385,
+    "depth": 0.6061689257621765,
+    "height": 0.9620084464550018
+  },
+  "lods": [
+    {
+      "level": "distance",
+      "filename": "lod-distance.glb",
+      "triangles": 11297,
+      "vertices": 10195,
+      "bytes": 524756,
+      "sha256": "3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb",
+      "bounds": [
+        [
+          -0.49988263845443726,
+          -0.4807754158973694,
+          -0.30594539642333984
+        ],
+        [
+          0.5027792453765869,
+          0.481167733669281,
+          0.3031380772590637
+        ]
+      ],
+      "seat": [
+        -0.25933837890625,
+        -0.48077392578125,
+        0.0021431446075439453
+      ],
+      "primitives": 1,
+      "removedZeroArea": 0,
+      "legacyDetachedMouthFragmentsRemoved": 2,
+      "extensionsRequired": [],
+      "maps": [
+        [
+          512,
+          512
+        ]
+      ]
+    }
+  ],
+  "sourceSha256": "aaaf6758e31d012a67668a985177d915472708ed58d49fc288815186a3ab41e1",
+  "assetIs": "Optional static carved coastal idol; not the living Dagon apparition or Dagon Tablet"
+}

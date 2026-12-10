@@ -1,0 +1,7 @@
+Independent raw decode, Blender 4.3.2 -t 2 fresh distance export, and independent material + slate atlas bake; exact fixed two-thread recipe. A deliberately different -t 1 geometry export was not byte-identical and is not shipped.
+near decoded source geometry: byte-identical
+distance Blender geometric intermediate: byte-identical
+model.glb: byte-identical
+lod-distance.glb: byte-identical
+4b46d1d831bd5042f0301592aa82296261021b9f399f2ad26d5bc01d9d2f5c2e  model.glb
+6181c1a8fb4c248ab94f0dc37ca4f38fa7a0aa30d5e71a6160caacc93cf0c10f  lod-distance.glb

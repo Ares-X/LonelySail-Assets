@@ -1,0 +1,44 @@
+{
+  "sourceGeometry": "far-static.blend",
+  "triangles": 10978,
+  "points": 5530,
+  "upperCurl": {
+    "selectedWeldedVertices": 156,
+    "eligibleWeldedVertices": 229,
+    "seedPoint": [
+      -0.09031478315591812,
+      0.4484255313873291,
+      -0.19180025160312653
+    ],
+    "geodesicBoundaryVertices": 19,
+    "maxGeodesicDistance": 0.4050648748855114,
+    "peakDisplacementSourceUnits": 0.051198080774625045,
+    "movedVertices": 137
+  },
+  "lowerHook": {
+    "selectedWeldedVertices": 129,
+    "eligibleWeldedVertices": 155,
+    "seedPoint": [
+      0.014441837556660175,
+      -0.38149213790893555,
+      -0.3925511837005615
+    ],
+    "geodesicBoundaryVertices": 13,
+    "maxGeodesicDistance": 0.39105871146228804,
+    "peakDisplacementSourceUnits": 0.057957750282088404,
+    "movedVertices": 116
+  },
+  "originalNonAdjacentPairsInActiveArea": 0,
+  "activeTriangles": 531,
+  "sampledPoses": 74,
+  "attempts": [
+    {
+      "amplitudeScale": 1.0,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.9010036352516863,
+      "maxEdgeRatio": 1.1279946088276331
+    }
+  ],
+  "selected": 1.0
+}

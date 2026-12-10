@@ -1,0 +1,31 @@
+{
+  "SHA256": "dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f",
+  "bytes": 477908,
+  "triangles": 7200,
+  "positions": 5089,
+  "posesChecked": 309,
+  "restPairsInAnimatedRegion": 0,
+  "newPairsPoses": [],
+  "faceFlipPoses": [],
+  "edgeRatioRange": [
+    0.9312224463831765,
+    1.0910081804048148
+  ],
+  "minimumNormalCosine": 0.9644532765893042,
+  "zeroAreaFaces": 0,
+  "fixedHeadSamples": 1197,
+  "fixedBodySamples": 2995,
+  "duplicateSeamVertices": 1507,
+  "maxSeamOffsetM": 0.0,
+  "peakMeshDeltasM": [
+    0.035710825841513624,
+    0.019874551746253855,
+    0.019876073831787102
+  ],
+  "morphNames": [
+    "FlukePitch",
+    "PortTrim",
+    "StarboardTrim"
+  ],
+  "durationSeconds": 10
+}

@@ -1,0 +1,238 @@
+{
+  "browser": "158.0.8127.0",
+  "targets": {
+    "assets/model.glb": "5b701a3b5cb2986ebf1ad93a6448350793d344e734bbd0924a4b4d534a061512",
+    "assets/lod-2.glb": "ef2bf3d7e2bd5d789bca7f811c09defc9741123e5a4f1e6b165297324a790bdc",
+    "animate.mjs": "1c65e022057589596caa8a15bd5cf933204b28ab70683ac714f05c9418932e0a"
+  },
+  "done": true,
+  "timeline": [
+    {
+      "label": "first-near",
+      "tier": "near",
+      "wanted": "near",
+      "pending": null,
+      "phase": 0.6470000000000002,
+      "triangles": 24000
+    },
+    {
+      "label": "pending-far-old-near",
+      "tier": "near",
+      "wanted": "far",
+      "pending": "far",
+      "phase": 0.9020000000000002,
+      "triangles": 24000
+    },
+    {
+      "label": "rejected-old-near",
+      "tier": "near",
+      "wanted": "far",
+      "pending": null,
+      "phase": 0.9020000000000002,
+      "triangles": 24000
+    },
+    {
+      "label": "late-far-refused-upclose",
+      "tier": "near",
+      "wanted": "near",
+      "pending": null,
+      "phase": 0.9020000000000002,
+      "triangles": 24000
+    },
+    {
+      "label": "same-phase-before-commit",
+      "tier": "near",
+      "wanted": "far",
+      "pending": "far",
+      "phase": 1.4964000000000002,
+      "triangles": 24000
+    },
+    {
+      "label": "commit-far-live-phase",
+      "tier": "far",
+      "wanted": "far",
+      "pending": null,
+      "phase": 1.4964000000000004,
+      "triangles": 7000
+    },
+    {
+      "label": "same-phase-after-commit",
+      "tier": "far",
+      "wanted": "far",
+      "pending": null,
+      "phase": 1.4964000000000004,
+      "triangles": 7000
+    },
+    {
+      "label": "pending-near-old-far",
+      "tier": "far",
+      "wanted": "near",
+      "pending": "near",
+      "phase": 0.3874000000000004,
+      "triangles": 7000
+    },
+    {
+      "label": "return-near-live-phase",
+      "tier": "near",
+      "wanted": "near",
+      "pending": null,
+      "phase": 0.3874000000000004,
+      "triangles": 24000
+    }
+  ],
+  "ownedRecords": [
+    {
+      "tier": "near",
+      "id": 1,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "far",
+      "id": 4,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "far",
+      "id": 3,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "near",
+      "id": 5,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "near",
+      "id": 6,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "far",
+      "id": 7,
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "tier": "shared",
+      "id": "cache-owner",
+      "releases": 1,
+      "geometry": 1,
+      "material": 1,
+      "texture": 3,
+      "templateSkeleton": 1,
+      "expected": [
+        1,
+        1,
+        3,
+        1
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "tier": "near",
+      "aborted": false
+    },
+    {
+      "id": 2,
+      "tier": "far",
+      "aborted": false
+    },
+    {
+      "id": 3,
+      "tier": "far",
+      "aborted": true
+    },
+    {
+      "id": 4,
+      "tier": "far",
+      "aborted": false
+    },
+    {
+      "id": 5,
+      "tier": "near",
+      "aborted": false
+    },
+    {
+      "id": 6,
+      "tier": "near",
+      "aborted": false
+    },
+    {
+      "id": 7,
+      "tier": "far",
+      "aborted": true
+    }
+  ],
+  "phaseAtFarRequest": 0.9020000000000002,
+  "phaseAtFarCommit": 1.4964000000000002,
+  "phaseAtNearReturn": 0.3874000000000004,
+  "maxWorldBoneAngleRad": 5.960464477539063e-8,
+  "maxWorldBoneDelta": 2.7755575615628914e-17,
+  "maxJointMatrixDelta": 3.3306690738754696e-16,
+  "lateOlderResolvedAfterFarCommit": true,
+  "childAddedObserverAdvancedPhase": true,
+  "sharedLeaseCount": 2,
+  "sharedReturnCount": 2,
+  "gpu": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+}

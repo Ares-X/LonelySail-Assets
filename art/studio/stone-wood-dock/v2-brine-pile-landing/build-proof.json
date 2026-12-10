@@ -1,0 +1,53 @@
+{
+  "sourceSHA": "0505e882902681139b23bb8ae9f7b073a182eb9fa929cd87a1d2fca72381bb53",
+  "uvTexelsBeforeGutter": 821190,
+  "scopedPlaceholderToTimber": true,
+  "retainedDeckProjection": {
+    "sourcePlanarDeckFaces": 49739,
+    "candidateRemappedFaces": 5479,
+    "newUvSeamVertices": 5114,
+    "copiedFaceVerticesUnchanged": true,
+    "topSourceCoverageTexels": 586332,
+    "atlasDimensions": [
+      [
+        2048,
+        1024
+      ],
+      [
+        2048,
+        1024
+      ],
+      [
+        1024,
+        512
+      ]
+    ]
+  },
+  "detail": {
+    "triangles": 32000,
+    "vertices": 28855,
+    "bytes": 1910692,
+    "bounds": [
+      [
+        -0.5000744462013245,
+        -0.1420619636774063,
+        -0.33188489079475403
+      ],
+      [
+        0.49988988041877747,
+        0.14165525138378143,
+        0.3317680358886719
+      ]
+    ],
+    "sha256": "09a7e54695ed82b5afd49378e35e3b19952ac980737a379c28263c2caa026547",
+    "seat": [
+      0.458,
+      0.043,
+      0.135
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "opaque": true,
+    "lights": 0
+  }
+}

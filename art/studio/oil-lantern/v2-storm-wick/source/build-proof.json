@@ -1,0 +1,47 @@
+{
+  "source_sha256": "48b4e9cca2a3d952aee87c3e18b370de0f0453fabd4904188ba6b74e5f8bfe2b",
+  "sha256": "828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08",
+  "bytes": [
+    13369544,
+    860808
+  ],
+  "bytesSaved": 12508736,
+  "sourceTriangles": 11316,
+  "housingTriangles": 10746,
+  "glassTriangles": 570,
+  "wickTriangles": 752,
+  "flameTriangles": 444,
+  "triangles": 12512,
+  "source_shell_positions_preserved": true,
+  "meshoptRequiredAfter": false,
+  "workingTextureSizes": [
+    1024,
+    512,
+    512
+  ],
+  "defaultOn": false,
+  "namedNodes": [
+    "LanternHousing",
+    "LanternGlass",
+    "LanternWick",
+    "LanternFlame",
+    "WickAnchor"
+  ],
+  "collarFitRayCount": 72,
+  "collarRadiusRange": [
+    0.14804389318775873,
+    0.16311379288286684
+  ],
+  "sourceBounds": [
+    [
+      -0.247314453125,
+      -0.48919677734375,
+      -0.26934814453125
+    ],
+    [
+      0.2476348876953125,
+      0.490386962890625,
+      0.270111083984375
+    ]
+  ]
+}

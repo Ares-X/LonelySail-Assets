@@ -1,0 +1,215 @@
+{
+  "originalSource": {
+    "datum": [
+      0.0,
+      -0.2072601318359375,
+      0.0
+    ],
+    "lowestSourceY": -0.241668701171875,
+    "closedSolidCertification": false,
+    "startLocalX": -0.33,
+    "endLocalX": 0.33,
+    "startLocalZ": -0.28,
+    "endLocalZ": 0.28,
+    "sourceFootHeights9x9": [
+      [
+        -0.207268,
+        -0.2072454,
+        -0.2072449,
+        -0.2072601,
+        -0.2072451,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        null
+      ],
+      [
+        -0.2072561,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        null
+      ],
+      [
+        -0.2072595,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072749,
+        null
+      ],
+      [
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        null
+      ],
+      [
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2072449,
+        -0.2072494,
+        -0.2072601,
+        -0.2072601,
+        -0.2072601,
+        -0.2071236
+      ],
+      [
+        -0.2072296,
+        -0.2072349,
+        -0.2072298,
+        -0.2072296,
+        -0.2072197,
+        -0.2072183,
+        -0.2072144,
+        -0.2072144,
+        -0.2071991
+      ],
+      [
+        -0.2071991,
+        -0.207208,
+        -0.2072123,
+        -0.2072063,
+        -0.2071991,
+        -0.2071991,
+        -0.2071838,
+        -0.2071616,
+        -0.2071533
+      ],
+      [
+        -0.1947051,
+        -0.1949567,
+        -0.1944743,
+        -0.1950698,
+        -0.194179,
+        -0.1941591,
+        -0.1944562,
+        -0.1943497,
+        null
+      ],
+      [
+        -0.2078141,
+        -0.2074994,
+        -0.2090892,
+        -0.2120071,
+        -0.212464,
+        -0.2118177,
+        -0.2110196,
+        -0.2112109,
+        null
+      ]
+    ],
+    "cutSubstrateRemainsNative": true
+  },
+  "depth": {
+    "underside": {
+      "probeCount": 81,
+      "sourceHits": 75,
+      "tiers": {
+        "detail": {
+          "pairedHits": 75,
+          "extraHits": 0,
+          "p95": 4.329256509789102e-05,
+          "max": 0.00011145081403166057,
+          "excursionsBeyond.025": 0
+        },
+        "distance": {
+          "pairedHits": 75,
+          "extraHits": 0,
+          "p95": 0.0002293113366192172,
+          "max": 0.0006108686323278156,
+          "excursionsBeyond.025": 0
+        }
+      }
+    },
+    "upper stones and open paths": {
+      "probeCount": 896,
+      "sourceHits": 732,
+      "tiers": {
+        "detail": {
+          "pairedHits": 732,
+          "extraHits": 0,
+          "p95": 0.00025878615627039625,
+          "max": 0.012627213627774747,
+          "excursionsBeyond.025": 0
+        },
+        "distance": {
+          "pairedHits": 731,
+          "extraHits": 0,
+          "p95": 0.00111361762137753,
+          "max": 0.11642191664986616,
+          "excursionsBeyond.025": 4
+        }
+      }
+    },
+    "positive z pillar depth": {
+      "probeCount": 513,
+      "sourceHits": 313,
+      "tiers": {
+        "detail": {
+          "pairedHits": 312,
+          "extraHits": 1,
+          "p95": 0.008252247969603561,
+          "max": 0.014540093903724238,
+          "excursionsBeyond.025": 0
+        },
+        "distance": {
+          "pairedHits": 311,
+          "extraHits": 3,
+          "p95": 0.009183621347050225,
+          "max": 0.014343436172659818,
+          "excursionsBeyond.025": 0
+        }
+      }
+    },
+    "negative x stone depth": {
+      "probeCount": 475,
+      "sourceHits": 363,
+      "tiers": {
+        "detail": {
+          "pairedHits": 363,
+          "extraHits": 1,
+          "p95": 0.010576492482928782,
+          "max": 0.016396516962927044,
+          "excursionsBeyond.025": 0
+        },
+        "distance": {
+          "pairedHits": 363,
+          "extraHits": 1,
+          "p95": 0.008730437114028903,
+          "max": 0.013784614602379508,
+          "excursionsBeyond.025": 0
+        }
+      }
+    },
+    "scopedPlaneEdits": {
+      "detail": {
+        "displaced": 182,
+        "nonCropVerticesDisplaced": 0,
+        "largestDisplacement": 0.018227845430374146,
+        "faceWindingFlips": 0,
+        "zeroArea": 0
+      },
+      "distance": {
+        "displaced": 141,
+        "nonCropVerticesDisplaced": 0,
+        "largestDisplacement": 0.014915257692337036,
+        "faceWindingFlips": 0,
+        "zeroArea": 0
+      }
+    }
+  }
+}

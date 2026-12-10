@@ -1,0 +1,53 @@
+{
+  "sourceGeometry": "far-static.blend",
+  "triangles": 11667,
+  "points": 5996,
+  "zeroAreaFacesRemoved": 333,
+  "crown": {
+    "selectedWeldedVertices": 543,
+    "eligibleWeldedVertices": 553,
+    "seedPoint": [
+      0.008742088451981544,
+      0.09951156377792358,
+      -0.29322102665901184
+    ],
+    "geodesicBoundaryVertices": 38,
+    "maxGeodesicDistance": 0.4576972922153127,
+    "peakDisplacementSourceUnits": 0.08170535730961863,
+    "movedVertices": 517
+  },
+  "originalNonAdjacentPairsInActiveArea": 1,
+  "activeTriangles": 1044,
+  "sampledPoses": 152,
+  "attempts": [
+    {
+      "amplitudeScale": 1.0,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.8144723553465528,
+      "maxEdgeRatio": 1.4151136550570909
+    },
+    {
+      "amplitudeScale": 0.88,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.8339203557248589,
+      "maxEdgeRatio": 1.362369188794421
+    },
+    {
+      "amplitudeScale": 0.76,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.8542602061016927,
+      "maxEdgeRatio": 1.3102256159639432
+    },
+    {
+      "amplitudeScale": 0.66,
+      "newIntersectionPoseCount": 0,
+      "newIntersectionExamples": [],
+      "minEdgeRatio": 0.8718441543876972,
+      "maxEdgeRatio": 1.2672881801536824
+    }
+  ],
+  "selected": 0.66
+}

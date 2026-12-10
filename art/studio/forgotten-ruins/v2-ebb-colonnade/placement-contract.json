@@ -1,0 +1,15 @@
+{
+  "space": "same original local glTF +Y-up metres; free instance scale, not canonical world scale",
+  "seatNode": "ForgottenRuinsSeat",
+  "seatLocal": [0, -0.2072601318359375, 0],
+  "build": "visual only, no physics volume, blocked-surface routing, generated terrain, navigation or gameplay",
+  "orientation": {
+    "harborFacingApron": "+X",
+    "mainLandwardJoin": "-X",
+    "templateShoulders": ["-Z", "+Z between x=-.11 and x=.12, not along the entire terrace"]
+  },
+  "minimumInstallationInspection": "With the camera facing the open steps (+X vicinity), inspect original cut faces on the left/back and upright shoulder. Connect them to a continuous shore landmass and keep apron surfaces visible. Repeat for side camera. Verify floor/water/approach independently before enabling any gameplay.",
+  "terrainInsetOnly": true,
+  "doNotUseAsStandAloneIsland": true,
+  "scenePreviewTerrainNotIncluded": true
+}

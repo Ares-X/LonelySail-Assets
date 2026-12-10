@@ -1,0 +1,83 @@
+{
+  "triangles": 55999,
+  "faces": 55999,
+  "vertices": 39757,
+  "bytes": 2382892,
+  "sha256": "b50c744865bb7e856f3868ca08e07af4ae00c379fff3a6b54da3a170da118c7d",
+  "materialPrimitives": 1,
+  "textured": true,
+  "images": [
+    {
+      "name": "Salt washed brick and opaque lantern glazing",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Chalk pores normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Wet rubble roughness",
+      "width": 512,
+      "height": 512,
+      "format": "JPEG"
+    }
+  ],
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "vertex-color"
+  ],
+  "size_m": {
+    "width": 0.7645380198955536,
+    "height": 0.9993016123771667,
+    "depth": 0.7450161576271057
+  },
+  "gltf": "2.0, Y-up, metres, self-contained",
+  "anchor": [
+    0.0,
+    -0.49932861328125,
+    0.0
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "lods": [
+    {
+      "level": "distance",
+      "file": "lod-distance.glb",
+      "triangles": 10499,
+      "vertices": 10817,
+      "bytes": 567176,
+      "bounds": [
+        [
+          -0.38183528184890747,
+          -0.49973157048225403,
+          -0.3754582703113556
+        ],
+        [
+          0.38153961300849915,
+          0.49936434626579285,
+          0.3698109984397888
+        ]
+      ],
+      "sha256": "b7e17a0535bed0f4579649a5b34789fc02eb7aff37c793ca8395b1b95088c326",
+      "seat": [
+        0.0,
+        -0.49932861328125,
+        0.0
+      ],
+      "primitives": 1,
+      "removedZeroArea": 0,
+      "opaque": true,
+      "lights": 0
+    }
+  ],
+  "sourceSha256": "dce822fec7892e698560493cbc06cea7edc7e0829491984db72117546d5e0dd6",
+  "staticOnly": true,
+  "lights": 0
+}

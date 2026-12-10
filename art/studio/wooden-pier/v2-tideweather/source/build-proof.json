@@ -1,0 +1,72 @@
+{
+  "sourceSHA": "1450d70c469a58413045d056a68201172d988766b7a4a982597547b040c59e41",
+  "sha": "b9c4384c12f88ceae8592af8c5150bc9ac2e5a345002551cf8384fc6c636e566",
+  "sourceBytes": 12727336,
+  "bytes": 1083680,
+  "sourceTriangles": 1980032,
+  "triangles": 8354,
+  "meshes": 1,
+  "bounds": [
+    [
+      -0.2893970867463118,
+      -0.21572876,
+      -0.4922659830124736
+    ],
+    [
+      0.2891368966272463,
+      0.21536,
+      0.49074814481943496
+    ]
+  ],
+  "sourceLocalDeckApprox": [
+    -0.17806675,
+    -0.46177155,
+    0.17919354,
+    0.46113348
+  ],
+  "deck": {
+    "y": -0.1128,
+    "width": 0.356,
+    "z": [
+      -0.4616,
+      0.4609
+    ],
+    "postsPerSide": 5,
+    "railPosts": 4,
+    "lanterns": 2,
+    "stockCount": 30,
+    "ropeRows": 2,
+    "endOpeningY": [
+      -0.1806,
+      -0.1469
+    ],
+    "tileGap": 0.0022634587910621284,
+    "centerWidth": 0.172,
+    "maxFlatGap": 0.004905672462146932
+  },
+  "usableSections": [
+    "Deck_A",
+    "Deck_B",
+    "Frame",
+    "Piles",
+    "Fasteners",
+    "Edging",
+    "Rail",
+    "Ropes",
+    "Lanterns"
+  ],
+  "hangerContacts": [
+    {
+      "stationZ": -0.397,
+      "ringToHookCenterlineM": 0.0005172261940194285,
+      "combinedTubeRadiiM": 0.00245,
+      "ringNodesInsideCap": 9
+    },
+    {
+      "stationZ": 0.425,
+      "ringToHookCenterlineM": 0.0005172261940194285,
+      "combinedTubeRadiiM": 0.00245,
+      "ringNodesInsideCap": 9
+    }
+  ]
+}
