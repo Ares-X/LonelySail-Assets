@@ -7,6 +7,10 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const {buildStudio,publishedDrafts}=require('../build-assets.cjs');
 const {glbJSON}=require('./asset-data.cjs');
+const {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP}=require('./ost-covers.cjs');
+const coverManifest=require('../../'+ostCoverManifest);
+const {ostTrackManifest,ostAudioPrefix,ostAudioFiles,checkOstMP3}=require('./ost-audio.cjs');
+const tracks=require('../../'+ostTrackManifest);
 test('Studio builds real catalog assets into an independent fingerprinted static site',async t=>{
   const directory=fs.mkdtempSync(path.join(os.tmpdir(),'lonelysail-studio-'));
   t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));
@@ -43,6 +47,34 @@ test('Studio builds real catalog assets into an independent fingerprinted static
       assert.equal(crypto.createHash('sha256').update(media).digest('hex'),file.sha256);
     }
   }
+  const publication=JSON.parse(fs.readFileSync(path.join(directory,'publication.json'),'utf8'));
+  const covers=ostCoverFiles(coverManifest,require('../../objects.json'));
+  assert.deepEqual(Object.keys(publication.files).filter(url=>url.startsWith(ostCoverPrefix)),
+    covers.map(cover=>cover.url).sort());
+  const headers=fs.readFileSync(path.join(directory,'_headers'),'utf8');
+  for (const cover of covers) {
+    const bytes=fs.readFileSync(path.join(directory,cover.url));
+    assert.equal(bytes.length,cover.bytes);
+    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),cover.sha256);
+    assert.equal(publication.files[cover.url],cover.sha256);
+    assert.ok(headers.includes('/'+cover.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
+    assert.ok(!JSON.stringify(manifest).includes(cover.url));
+  }
+  const audio=ostAudioFiles(tracks,require('../../objects.json'));
+  assert.equal(audio.length,14);
+  assert.deepEqual(Object.keys(publication.files).filter(url=>url.startsWith(ostAudioPrefix)),
+    audio.map(track=>track.url).sort());
+  for (const track of audio) {
+    const content=fs.readFileSync(path.join(directory,track.url));
+    assert.equal(content.length,track.bytes);
+    assert.equal(crypto.createHash('sha256').update(content).digest('hex'),track.sha256);
+    assert.ok(headers.includes('/'+track.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
+    assert.ok(!JSON.stringify(manifest).includes(track.url));
+  }
+  const routes=JSON.parse(fs.readFileSync(path.join(directory,'_routes.json'),'utf8'));
+  assert.deepEqual(routes,{version:1,include:['/'+ostAudioPrefix+'*'],exclude:[]});
+  assert.equal(fs.readFileSync(path.join(directory,'_worker.js'),'utf8'),
+    fs.readFileSync(path.join(__dirname,'ost-ranges.mjs'),'utf8'));
   assert.ok(fs.existsSync(path.join(directory,'404.html')));
   const html=fs.readFileSync(path.join(directory,'index.html'),'utf8');
   const entry=html.match(/src="(static\/studio-[\w-]+\.js)"/);
@@ -88,4 +120,104 @@ test('published version records join evidence, explicit LOD and reviews only for
   assert.equal(asset.lods[0].level,'lod-1');
   assert.equal(asset.reviews.length,1);
   assert.equal(paths.length,2);
+});
+
+const coverEntries=()=>[coverManifest.hero,...Object.values(coverManifest.tracks)];
+const indexedCovers=()=>Object.fromEntries(coverEntries().map(({path,sha256,bytes})=>
+  [path,{key:'sha256/'+sha256+'.webp',sha256,bytes,mime:'image/webp'}]));
+
+test('OST covers require the complete first edition and use full-hash public paths',()=>{
+  const covers=ostCoverFiles(coverManifest,indexedCovers());
+  assert.equal(covers.length,14);
+  assert.equal(covers[0].path,coverManifest.hero.path);
+  for (const cover of covers) {
+    assert.equal(cover.url,ostCoverPrefix+cover.sha256+'.webp');
+    assert.equal(cover.mime,'image/webp');
+  }
+  for (const invalid of [
+    ({tracks})=>delete tracks['the-quiet-latitude'],
+    ({tracks})=>tracks.extra=tracks['the-quiet-latitude'],
+    ({tracks})=>tracks['the-quiet-latitude'].sha256=coverManifest.hero.sha256,
+    ({hero})=>hero.path='assets/audio/album-hero.mp3'
+  ]) {
+    const bad=structuredClone(coverManifest);
+    invalid(bad);
+    assert.throws(()=>ostCoverFiles(bad,indexedCovers()),/OST cover/);
+  }
+});
+
+test('OST covers reject missing or mismatched WebP object metadata and invalid bytes',()=>{
+  for (const invalidate of [
+    (objects,path)=>delete objects[path],
+    (objects,path)=>objects[path].mime='image/png',
+    (objects,path)=>objects[path].sha256='0'.repeat(64),
+    (objects,path)=>objects[path].bytes++,
+    (objects,path)=>objects[path].key=objects[path].key.replace(/\.webp$/,'.jpg')
+  ]) {
+    const objects=indexedCovers();
+    invalidate(objects,coverManifest.hero.path);
+    assert.throws(()=>ostCoverFiles(coverManifest,objects),/mismatched OST cover object/);
+  }
+  const webp=Buffer.from('UklGRhwAAABXRUJQVlA4TA8AAAAvAAAAAAcQ0f/+ByKi/wEA','base64');
+  assert.doesNotThrow(()=>checkOstWebP(webp,'test'));
+  assert.throws(()=>checkOstWebP(webp.subarray(0,22),'test'),/Invalid WebP OST cover/);
+  assert.throws(()=>checkOstWebP(Buffer.from('not a real image'),'test'),/Invalid WebP OST cover/);
+});
+
+
+test('the complete approved album publishes immutable audio without adding Studio or game entries',()=>{
+  const i=require('../../objects.json');
+  const a=ostAudioFiles(tracks,i);
+  assert.deepEqual(a.slice(0,3).map(x=>x.path.split('/').at(-1)),[
+    'Sail_On_Lone_Sail.mp3','Sail_On_Lone_Sail_Instrumental.mp3','The_Restless_Main.mp3']);
+  assert.equal(new Set(a.map(x=>x.sha256)).size,14);
+  assert.deepEqual(ostAudioFiles({...tracks,publish:false},i),[]);
+  assert.throws(()=>ostAudioFiles({...tracks,tracks:tracks.tracks.slice(1)},i),/OST album/);
+  for (const patch of [
+    t=>t[1].motif=t[1].id, t=>t[1].cover_id=t[1].id, t=>t[1].lyrics=[['not a vocal recording']],
+    t=>t[1].file='audio/unapproved.mp3',t=>t[1].sha256=t[0].sha256,
+  ]) {
+    const rows=structuredClone(tracks);patch(rows.tracks);
+    assert.throws(()=>ostAudioFiles(rows,i),/Invalid OST track/);
+  }
+  const missing=structuredClone(i);delete missing[a[1].path];
+  assert.throws(()=>ostAudioFiles(tracks,missing),/OST audio object/);
+  assert.throws(()=>checkOstMP3(Buffer.from('<html>404</html>'),'invalid'),/Invalid OST MP3/);
+});
+
+
+test('OST Pages handler returns exact audio ranges and ignores unrelated paths',async()=>{
+  const {default:worker}=await import('./ost-ranges.mjs');
+  const url='https://assets.example/ost/audio/v1/'+'0'.repeat(64)+'.mp3';
+  const bytes=Buffer.from([73,68,51,3,4,5,6,7,8,9]);
+  const fixture={
+    last:undefined,
+    fetch(req) {
+      this.last=req;
+      if (new URL(req.url).pathname.endsWith('f.mp3')) return new Response(null,{status:404});
+      return new Response(req.method==='HEAD'?null:bytes,{status:200,headers:{
+        'content-type':'audio/mpeg',
+        'cache-control':'public, max-age=31536000, immutable','etag':'"strong-tag"',
+        'access-control-allow-origin':'*'
+      }});
+    }
+  };
+  const get=(range,more={},to=url)=>worker.fetch(new Request(to,{headers:{range,...more}}),{ASSETS:fixture});
+  for (const [range,expect] of [['bytes=3-5',[3,4,5]],['bytes=7-',[7,8,9]],['bytes=-2',[8,9]],['bytes=8-999',[8,9]],['bytes=0-',[...bytes]]]) {
+    const result=await get(range);assert.equal(result.status,206);
+    assert.equal(result.headers.get('content-range'),'bytes '+(expect[0]===73?0:expect[0])+'-'+expect.at(-1)+'/10');
+    assert.equal(result.headers.get('content-length'),String(expect.length));
+    assert.equal(result.headers.get('access-control-allow-origin'),'*');
+    assert.deepEqual([...new Uint8Array(await result.arrayBuffer())],expect);
+    assert.equal(fixture.last.headers.has('range'),false);
+  }
+  assert.equal((await worker.fetch(new Request(url),{ASSETS:fixture})).headers.get('x-lonelysail-ost-range'),'full');
+  const out=await get('bytes=10-');assert.equal(out.status,416);assert.equal(out.headers.get('content-range'),'bytes */10');
+  assert.equal(out.headers.get('cache-control'),'no-store');
+  assert.equal((await get('bytes=2-3',{'if-range':'"wrong"'})).status,200);
+  assert.equal((await get('bytes=2-3',{'if-range':'"strong-tag"'})).status,206);
+  assert.equal((await get('bytes=1-2,6-7')).status,200);
+  assert.equal((await get('bytes=1-2',{},url.replace('0.mp3','f.mp3'))).status,404);
+  assert.equal((await get('bytes=1-2',{},'https://assets.example/media/unchanged.glb')).status,200);
+  assert.equal(fixture.last.headers.get('range'),'bytes=1-2');
 });
