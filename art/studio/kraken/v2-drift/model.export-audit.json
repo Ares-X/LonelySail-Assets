@@ -1,0 +1,25 @@
+{
+  "SHA256": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
+  "bytes": 2895264,
+  "triangles": 35988,
+  "positions": 24395,
+  "posesChecked": 250,
+  "restPairs": 0,
+  "newNonAdjacentPairsPoses": [],
+  "edgeRatioRange": [
+    0.8715990502266351,
+    1.1736272854071546
+  ],
+  "duplicateSeamVertices": 6365,
+  "maxSeamOffsetDiffM": 0.0,
+  "fixedHeadSamples": 2102,
+  "peakMeshDeltasM": [
+    0.0511771805259768,
+    0.05801456511837011
+  ],
+  "morphNames": [
+    "UpperCurl",
+    "LowerHook"
+  ],
+  "durationSeconds": 8
+}

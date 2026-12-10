@@ -1,0 +1,13 @@
+{
+  "samples": 375,
+  "neighborProps": [
+    "coiled-rope",
+    "landing-net",
+    "produce-crate",
+    "oak-barrel",
+    "old-oak-bucket",
+    "rope-handled-chest"
+  ],
+  "contacts": {},
+  "minMovingPartAboveDeckM": 0.2590271830558777
+}

@@ -1,0 +1,8 @@
+Independent Meshopt source decode, three-tolerance connectivity audit, precisely split source flag/body, Blender 4.3.2 -t 2 weld/decimate/export, fitted rope rebuild and texture packing.
+source-geometry.glb: byte-identical
+source-hull.glb: byte-identical
+source-flag.glb: byte-identical
+hull-geometry.glb: byte-identical
+flag-geometry.glb: byte-identical
+model.glb: byte-identical
+e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c  model.glb

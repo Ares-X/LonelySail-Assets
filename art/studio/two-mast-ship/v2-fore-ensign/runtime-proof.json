@@ -1,0 +1,203 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "hash": {
+    "original": "d16ce8b5f0eaea606bb09c30a70ba5fc57c2e97cdba577dc678893ed4254f588",
+    "detail": "e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c"
+  },
+  "load": {
+    "original": {
+      "meshes": 1,
+      "triangles": 1000312,
+      "bounds": [
+        [
+          -0.5,
+          -0.465454102,
+          -0.286621094
+        ],
+        [
+          0.5,
+          0.465454102,
+          0.286621094
+        ]
+      ]
+    },
+    "detail": {
+      "meshes": 3,
+      "triangles": 74547,
+      "bounds": [
+        [
+          -0.4999706447124481,
+          -0.46542778611183167,
+          -0.28656917810440063
+        ],
+        [
+          0.4999906122684479,
+          0.4654832184314728,
+          0.2866314649581909
+        ]
+      ]
+    },
+    "canEditDyeIndependently": true,
+    "textureOwnership": [
+      0,
+      1
+    ],
+    "pivot": [
+      0.142913818359375,
+      0.311065673828125,
+      -0.017320632934570312
+    ],
+    "withoutCandidateDecoder": true
+  },
+  "motion": {
+    "states": 105,
+    "pinnedChecks": 13335,
+    "movedChecks": 109061,
+    "maxDisplacement": 0.017205484845943562,
+    "normalRange": [
+      0.9999999348958888,
+      1.0000000980506347
+    ],
+    "fixedPivot": [
+      0.142913818359375,
+      0.311065673828125,
+      -0.017320632934570312
+    ],
+    "calmRestoresBytes": true,
+    "sameTimeAndWindDeterministic": true,
+    "noHullMovement": true,
+    "restorableMaterial": true,
+    "rangeX": [
+      0.1390606015920639,
+      0.25472238659858704
+    ],
+    "rangeZ": [
+      -0.07796981930732727,
+      -0.010191060602664948
+    ]
+  },
+  "scenes": {
+    "broad": {
+      "original": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 1000312
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 3,
+        "triangles": 74547
+      },
+      "masks": {
+        "intersection": 145609,
+        "union": 146088,
+        "originalPixels": 145811,
+        "candidatePixels": 145886,
+        "iou": 0.9967211543727068
+      }
+    },
+    "reverse": {
+      "original": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 1000312
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 3,
+        "triangles": 74547
+      },
+      "masks": {
+        "intersection": 157896,
+        "union": 158414,
+        "originalPixels": 158109,
+        "candidatePixels": 158201,
+        "iou": 0.9967300869872612
+      }
+    },
+    "quarter": {
+      "original": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 1000312
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 3,
+        "triangles": 74547
+      },
+      "masks": {
+        "intersection": 158427,
+        "union": 158741,
+        "originalPixels": 158552,
+        "candidatePixels": 158616,
+        "iou": 0.9980219351018326
+      }
+    },
+    "dusk": {
+      "original": {
+        "gl": 0,
+        "calls": 2,
+        "triangles": 1000314
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 4,
+        "triangles": 74549
+      },
+      "masks": {
+        "intersection": 114275,
+        "union": 114589,
+        "originalPixels": 114402,
+        "candidatePixels": 114462,
+        "iou": 0.9972597718803725
+      }
+    },
+    "hoist": {
+      "original": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 1000312
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 3,
+        "triangles": 74547
+      },
+      "masks": {
+        "intersection": 124052,
+        "union": 124791,
+        "originalPixels": 124171,
+        "candidatePixels": 124672,
+        "iou": 0.9940780985808272
+      }
+    },
+    "hoistBack": {
+      "original": {
+        "gl": 0,
+        "calls": 1,
+        "triangles": 1000312
+      },
+      "detail": {
+        "gl": 0,
+        "calls": 3,
+        "triangles": 74547
+      },
+      "masks": {
+        "intersection": 109251,
+        "union": 109699,
+        "originalPixels": 109372,
+        "candidatePixels": 109578,
+        "iou": 0.9959160976854848
+      }
+    }
+  },
+  "requests": [
+    "/",
+    "/review.js",
+    "/original.glb",
+    "/model.glb",
+    "/model.glb"
+  ],
+  "errors": []
+}

@@ -1,0 +1,12 @@
+{
+  "role": "detached optional L platform, not live map replacement or existing segmented pier",
+  "glTF": "+Y up and source origin unchanged, no canon scale",
+  "shoreSocket": { "node": "StoneWoodDockShoreEntry", "deckDatum": [0.458, 0.043, 0.135], "designFacing": "+X shore side", "meaning": "visual and measurement reference, not an installed game entry or walking collider" },
+  "nativeStoneFootCentersXZ": [
+    [-0.443, -0.275], [-0.046, -0.273], [-0.042, 0.009], [-0.439, 0.011],
+    [0.420, 0.014], [0.421, 0.258], [-0.040, 0.260], [-0.446, 0.266]
+  ],
+  "longBranchObstruction": "Profile original native elevated brace/rail. Do not assume a passage into the platform.",
+  "physicsSupport": "Measured mock bed with low tide only; stage fixture not present in the GLB",
+  "useAsGameplayCollisionOrNavigationProxy": false
+}

@@ -1,0 +1,731 @@
+[
+  {
+    "extraPairs": [],
+    "mm": 0.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 0.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 0.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 0.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 1.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 1.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 1.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 1.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 8.333100000000593e-05,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 2.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.00033333100000000615,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 2.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0005833310000000064,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 2.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0008333310000000066,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 2.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0010833310000000068,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 3.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.001333331000000007,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 3.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0015833310000000073,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 3.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0018333310000000075,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 3.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0020833310000000077,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 4.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.002333331000000008,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 4.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.002583331000000008,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 4.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0028333310000000084,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 4.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0030833310000000086,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 5.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.003333331000000009,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 5.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.003583331000000009,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 5.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0038333310000000093,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 5.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0040833310000000095,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 6.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.00433333100000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 6.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.00458333100000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 6.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.00483333100000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 6.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.00508333100000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 7.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.005333331000000011,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 7.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.005583331000000011,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 7.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.005833330999999997,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 7.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.006083330999999997,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 8.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.006333330999999998,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 8.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.006583330999999998,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 8.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.006833330999999998,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 8.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.007083330999999998,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 9.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.0073333309999999985,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 9.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.007583330999999999,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 9.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.007833330999999999,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 9.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.008083331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 10.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.008333331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 10.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.008583331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 10.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.008833331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 10.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.009083331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 11.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.009333331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 11.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.009583331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 11.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.009833331,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 11.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.010083331000000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 12.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.010333331000000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 12.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.010583331000000001,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 12.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.010833331000000002,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 12.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.011083331000000002,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 13.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.011333331000000002,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 13.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.011583331000000002,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 13.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.011833331000000002,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 13.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.012083331000000003,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 14.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.012333331000000003,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 14.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.012583331000000003,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 14.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.012833331000000003,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 14.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.013083331000000004,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 15.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.013333331000000004,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 15.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.013583331000000004,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 15.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.013833331000000004,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 15.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.014083331000000004,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 16.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.014333331000000005,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 16.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.014583331000000005,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 16.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.014833331000000005,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 16.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.015083331000000005,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 17.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.015333331000000006,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 17.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.015583331000000006,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 17.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.015833331000000006,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 17.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.016083331000000006,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 18.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.016333331000000006,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 18.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.016583331000000007,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 18.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.016833331000000007,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 18.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.017083331000000007,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 19.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.017333331000000007,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 19.25,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.017583331000000008,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 19.5,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.017833331000000008,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 19.75,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.018083331000000008,
+    "sleeveSpansHousingFront": true
+  },
+  {
+    "extraPairs": [],
+    "mm": 20.0,
+    "sleeveHits": 0,
+    "olderContactCount": 0,
+    "newFormerTriangleContacts": 0,
+    "axialGapIfNoSleeveM": 0.018333331000000008,
+    "sleeveSpansHousingFront": true
+  }
+]

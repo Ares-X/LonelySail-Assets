@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "as": [
+      {
+        "kind": "closed",
+        "gl": 0,
+        "calls": 12,
+        "triangles": 18580,
+        "casterGroups": 7
+      }
+    ],
+    "release": true
+  },
+  "new": {
+    "as": [
+      {
+        "kind": "closed",
+        "gl": 0,
+        "calls": 13,
+        "triangles": 18756,
+        "casterGroups": 7
+      },
+      {
+        "kind": "up",
+        "gl": 0,
+        "calls": 13,
+        "triangles": 18756,
+        "casterGroups": 7
+      },
+      {
+        "kind": "slide",
+        "gl": 0,
+        "calls": 13,
+        "triangles": 18756,
+        "casterGroups": 7
+      },
+      {
+        "kind": "restore",
+        "gl": 0,
+        "calls": 13,
+        "triangles": 18756,
+        "casterGroups": 7
+      }
+    ],
+    "release": true
+  }
+}

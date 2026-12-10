@@ -1,0 +1,378 @@
+{
+  "source_sha256": "86883fb06d693fe74f08589491e33fc23f77aa71da88449583d0a550354e825d",
+  "output_sha256": "310360112faabe4b17942688405360bef9ecd22c6ec9c56659269e8346f708ff",
+  "sourceBytes": 5589500,
+  "bytes": 83256,
+  "sourceTriangles": 989908,
+  "triangles": 2324,
+  "vertices": 1496,
+  "primitive": 1,
+  "textureSize": 256,
+  "lod": "far",
+  "sourceBounds": [
+    [
+      -0.089630126953125,
+      -0.337127685546875,
+      -0.5
+    ],
+    [
+      0.089630126953125,
+      0.337127685546875,
+      0.5
+    ]
+  ],
+  "targetBounds": [
+    [
+      -0.089630126953125,
+      -0.34014570713043213,
+      -0.49644190073013306
+    ],
+    [
+      0.05880194157361984,
+      0.3390055298805237,
+      0.5023894906044006
+    ]
+  ],
+  "stations": [
+    {
+      "station": 0,
+      "pixel": [
+        78,
+        566
+      ],
+      "variant": "v",
+      "height": 0.06110791116952896,
+      "tris": 60
+    },
+    {
+      "station": 1,
+      "pixel": [
+        82,
+        515
+      ],
+      "variant": "v",
+      "height": 0.04260242357850075,
+      "tris": 60
+    },
+    {
+      "station": 2,
+      "pixel": [
+        119,
+        595
+      ],
+      "variant": "s",
+      "height": 0.04003123193979263,
+      "tris": 60
+    },
+    {
+      "station": 3,
+      "pixel": [
+        137,
+        479
+      ],
+      "variant": "v",
+      "height": 0.054672546684741974,
+      "tris": 60
+    },
+    {
+      "station": 4,
+      "pixel": [
+        166,
+        555
+      ],
+      "variant": "v",
+      "height": 0.07028783112764359,
+      "tris": 60
+    },
+    {
+      "station": 5,
+      "pixel": [
+        207,
+        477
+      ],
+      "variant": "v",
+      "height": 0.0861467570066452,
+      "tris": 82
+    },
+    {
+      "station": 6,
+      "pixel": [
+        200,
+        412
+      ],
+      "variant": "v",
+      "height": 0.09258543699979782,
+      "tris": 82
+    },
+    {
+      "station": 7,
+      "pixel": [
+        238,
+        370
+      ],
+      "variant": "v",
+      "height": 0.06416532397270203,
+      "tris": 82
+    },
+    {
+      "station": 8,
+      "pixel": [
+        229,
+        303
+      ],
+      "variant": "s",
+      "height": 0.045752838253974915,
+      "tris": 60
+    },
+    {
+      "station": 9,
+      "pixel": [
+        269,
+        425
+      ],
+      "variant": "s",
+      "height": 0.05234585702419281,
+      "tris": 60
+    },
+    {
+      "station": 10,
+      "pixel": [
+        300,
+        434
+      ],
+      "variant": "v",
+      "height": 0.08461102843284607,
+      "tris": 82
+    },
+    {
+      "station": 11,
+      "pixel": [
+        283,
+        494
+      ],
+      "variant": "v",
+      "height": 0.05369158089160919,
+      "tris": 60
+    },
+    {
+      "station": 12,
+      "pixel": [
+        344,
+        397
+      ],
+      "variant": "v",
+      "height": 0.06076682358980179,
+      "tris": 60
+    },
+    {
+      "station": 13,
+      "pixel": [
+        386,
+        388
+      ],
+      "variant": "v",
+      "height": 0.045658521354198456,
+      "tris": 60
+    },
+    {
+      "station": 14,
+      "pixel": [
+        417,
+        452
+      ],
+      "variant": "v",
+      "height": 0.0948130190372467,
+      "tris": 82
+    },
+    {
+      "station": 15,
+      "pixel": [
+        392,
+        519
+      ],
+      "variant": "s",
+      "height": 0.0703965276479721,
+      "tris": 60
+    },
+    {
+      "station": 16,
+      "pixel": [
+        372,
+        324
+      ],
+      "variant": "v",
+      "height": 0.06476543098688126,
+      "tris": 60
+    },
+    {
+      "station": 17,
+      "pixel": [
+        427,
+        325
+      ],
+      "variant": "o",
+      "height": 0.06363193690776825,
+      "tris": 70
+    },
+    {
+      "station": 18,
+      "pixel": [
+        326,
+        253
+      ],
+      "variant": "v",
+      "height": 0.11711598187685013,
+      "tris": 82
+    },
+    {
+      "station": 19,
+      "pixel": [
+        383,
+        155
+      ],
+      "variant": "v",
+      "height": 0.11454371362924576,
+      "tris": 82
+    },
+    {
+      "station": 20,
+      "pixel": [
+        428,
+        211
+      ],
+      "variant": "v",
+      "height": 0.05492161214351654,
+      "tris": 60
+    },
+    {
+      "station": 21,
+      "pixel": [
+        484,
+        347
+      ],
+      "variant": "o",
+      "height": 0.06009389087557793,
+      "tris": 70
+    },
+    {
+      "station": 22,
+      "pixel": [
+        503,
+        398
+      ],
+      "variant": "v",
+      "height": 0.09721476584672928,
+      "tris": 82
+    },
+    {
+      "station": 23,
+      "pixel": [
+        560,
+        411
+      ],
+      "variant": "v",
+      "height": 0.06140856072306633,
+      "tris": 82
+    },
+    {
+      "station": 24,
+      "pixel": [
+        547,
+        487
+      ],
+      "variant": "v",
+      "height": 0.12593451142311096,
+      "tris": 82
+    },
+    {
+      "station": 25,
+      "pixel": [
+        508,
+        274
+      ],
+      "variant": "o",
+      "height": 0.060320984572172165,
+      "tris": 60
+    },
+    {
+      "station": 26,
+      "pixel": [
+        551,
+        241
+      ],
+      "variant": "v",
+      "height": 0.07346317917108536,
+      "tris": 60
+    },
+    {
+      "station": 27,
+      "pixel": [
+        582,
+        303
+      ],
+      "variant": "v",
+      "height": 0.06817689538002014,
+      "tris": 60
+    },
+    {
+      "station": 28,
+      "pixel": [
+        615,
+        347
+      ],
+      "variant": "v",
+      "height": 0.04235387220978737,
+      "tris": 60
+    },
+    {
+      "station": 29,
+      "pixel": [
+        577,
+        176
+      ],
+      "variant": "v",
+      "height": 0.0802633985877037,
+      "tris": 82
+    },
+    {
+      "station": 30,
+      "pixel": [
+        653,
+        180
+      ],
+      "variant": "v",
+      "height": 0.13671022653579712,
+      "tris": 82
+    },
+    {
+      "station": 31,
+      "pixel": [
+        620,
+        237
+      ],
+      "variant": "v",
+      "height": 0.045064713805913925,
+      "tris": 60
+    },
+    {
+      "station": 32,
+      "pixel": [
+        651,
+        271
+      ],
+      "variant": "s",
+      "height": 0.0379825085401535,
+      "tris": 60
+    },
+    {
+      "station": 33,
+      "pixel": [
+        759,
+        194
+      ],
+      "variant": "v",
+      "height": 0.08242995291948318,
+      "tris": 60
+    }
+  ]
+}

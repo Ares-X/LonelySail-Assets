@@ -1,0 +1,99 @@
+{
+  "sourceInfo": {
+    "length": 0.9865737419474974
+  },
+  "compare": {
+    "side": {
+      "near": {
+        "iou": 0.995917221669346,
+        "countA": 39103,
+        "countB": 39115
+      },
+      "low": {
+        "iou": 0.9858807994108535,
+        "countA": 39103,
+        "countB": 39099
+      },
+      "sourceTriangles": 1955296,
+      "nearTriangles": 24000,
+      "lowTriangles": 7000,
+      "nearDrawCalls": 1,
+      "lowDrawCalls": 1
+    },
+    "angled": {
+      "near": {
+        "iou": 0.9956014013234722,
+        "countA": 51245,
+        "countB": 51289
+      },
+      "low": {
+        "iou": 0.9845015304738657,
+        "countA": 51245,
+        "countB": 51191
+      },
+      "sourceTriangles": 1955296,
+      "nearTriangles": 24000,
+      "lowTriangles": 7000,
+      "nearDrawCalls": 1,
+      "lowDrawCalls": 1
+    },
+    "top": {
+      "near": {
+        "iou": 0.9971567952593302,
+        "countA": 66718,
+        "countB": 66744
+      },
+      "low": {
+        "iou": 0.9902212151928925,
+        "countA": 66718,
+        "countB": 66794
+      },
+      "sourceTriangles": 1955296,
+      "nearTriangles": 24000,
+      "lowTriangles": 7000,
+      "nearDrawCalls": 1,
+      "lowDrawCalls": 1
+    }
+  },
+  "nearMotion": {
+    "headVertices": 4058,
+    "tailVertices": 1379,
+    "finVertices": 441,
+    "headDrift": 1.0539178682982119e-08,
+    "tailDelta": 0.1187116531733534,
+    "finDelta": 0.015740934854845078,
+    "maxEdgeStretch": 1.3251304821651861,
+    "minEdgeStretch": 0.674658546246189,
+    "boundsFinite": true,
+    "closed": 0,
+    "trackClosure": 0,
+    "sliverSkipped": 0,
+    "maxSeamGap": 0,
+    "seamPairs": 7129
+  },
+  "lowMotion": {
+    "headVertices": 1569,
+    "tailVertices": 641,
+    "finVertices": 169,
+    "headDrift": 1.0546605601832132e-08,
+    "tailDelta": 0.11823541709070144,
+    "finDelta": 0.015808651726360153,
+    "maxEdgeStretch": 1.2816373289451612,
+    "minEdgeStretch": 0.7200162133572499,
+    "boundsFinite": true,
+    "closed": 0,
+    "trackClosure": 0,
+    "sliverSkipped": 0,
+    "maxSeamGap": 0,
+    "seamPairs": 4085
+  },
+  "independent": {
+    "uniqueBones": true,
+    "sameB": true,
+    "separatePhase": 0.05492591907423536,
+    "bAliveAfterAReleased": true
+  },
+  "rendererErrors": 0,
+  "renderer": "WebKit WebGL",
+  "errors": []
+}

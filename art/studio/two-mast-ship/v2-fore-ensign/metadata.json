@@ -1,0 +1,41 @@
+{
+  "triangles": 74547,
+  "vertices": 51471,
+  "faces": 74547,
+  "bytes": 3019656,
+  "sha256": "e5e08627fbdcfcceb8bf45bb4d366b3e918bb937728aa580baa2583c367f4e3c",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "metal"
+  ],
+  "images": [
+    {
+      "name": "Original timber trim and flags",
+      "width": 1536,
+      "height": 1536,
+      "format": "JPEG"
+    },
+    {
+      "name": "Original relief",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Original hull metallic and roughness",
+      "width": 512,
+      "height": 512,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "optionalProceduralAnimation": "fore-ensign.mjs",
+  "gltf": "standard +Y-up no required extension",
+  "primitives": 3,
+  "note": "Only fore flag moves. No waterline/ladder/human interaction, no integrations. White canvas, rudder and ship body remain original fused model."
+}

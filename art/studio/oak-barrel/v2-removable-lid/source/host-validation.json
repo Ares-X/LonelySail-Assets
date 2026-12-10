@@ -1,0 +1,14 @@
+{
+  "harbourLoaderCommit": "f5d45a6712081e57783db361a9e8338385ac3323",
+  "originalPlacement": [
+    -1.48,
+    0.012,
+    -1.31
+  ],
+  "yaw": 0.44,
+  "actualLoaderSlots": 7,
+  "restoreExact": true,
+  "bodyAndLidDraws": 2,
+  "worksShadowCacheRequiresExplicitInvalidation": true,
+  "actualWorksShadowRendered": false
+}

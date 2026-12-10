@@ -1,0 +1,40 @@
+{
+  "triangles": 68000,
+  "faces": 68000,
+  "vertices": 44708,
+  "sha256": "4508f80f37c38017f3ba26582234261f620401cb9da64bf08d7e9c341d987d5e",
+  "bytes": 2611844,
+  "textured": true,
+  "primitives": 1,
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "maps": [
+    "base",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Stone and original vine colors",
+      "width": 2048,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Native stone joints and relief",
+      "width": 2048,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Tide-dark feet and damp sun-worn copings",
+      "width": 1024,
+      "height": 512,
+      "format": "JPEG"
+    }
+  ],
+  "gltf": "standard +Y-up local meters, no required external decoder",
+  "visualOnly": true,
+  "notes": "Static compact roofed recess; fixed backing, existing stairs, no route/collision, no official geographical role."
+}

@@ -1,0 +1,67 @@
+{
+  "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "sha256": {
+    "detail": "4daa4c85b1e718bd58dd04ae5e4cb81b15bcb1b50b1f2703e1f7bfad25917266",
+    "distance": "5c97d1a070fab3661d230dc3f499a3214af0e1663b1d33a50737e572f1f469f5"
+  },
+  "result": {
+    "tris": [
+      52000,
+      52000,
+      10000
+    ],
+    "maps": [
+      [
+        1024,
+        1024,
+        512
+      ],
+      [
+        1024,
+        1024,
+        512
+      ],
+      [
+        512,
+        0,
+        0
+      ]
+    ],
+    "seat": [
+      0,
+      -0.33935546875,
+      0
+    ],
+    "packed": [
+      {
+        "count": 52000,
+        "color": [
+          0.12156862745098039,
+          0.41568627450980394
+        ]
+      },
+      {
+        "count": 10000,
+        "color": [
+          0.12156862745098039,
+          0.41568627450980394
+        ]
+      }
+    ],
+    "disposals": [
+      1,
+      1,
+      1
+    ],
+    "decoderSupplied": false
+  },
+  "requests": [
+    "/",
+    "/loader.js",
+    "/near.glb",
+    "/near.glb",
+    "/far.glb",
+    "/far.glb"
+  ],
+  "errs": []
+}

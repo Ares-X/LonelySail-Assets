@@ -1,0 +1,40 @@
+{
+  "triangles": 98000,
+  "faces": 98000,
+  "vertices": 57922,
+  "sha256": "7e1d9bc6eee2c7f22c00bc83d78a2fb465889c10db6fc4b37ebc45f21b249a43",
+  "bytes": 3622124,
+  "textured": true,
+  "primitives": 1,
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "maps": [
+    "base",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Slate and native tablet",
+      "width": 2560,
+      "height": 1536,
+      "format": "JPEG"
+    },
+    {
+      "name": "Fine stone pore only",
+      "width": 1706,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Wet at low tide; dry statue",
+      "width": 640,
+      "height": 384,
+      "format": "JPEG"
+    }
+  ],
+  "gltf": "standard +Y-up local meters, stone tablet forward +Z, no required external decoder",
+  "visualOnly": true,
+  "notes": "Static carved tablet and oval plinth prop. A nominal 1m node; no installation or collision advertised."
+}

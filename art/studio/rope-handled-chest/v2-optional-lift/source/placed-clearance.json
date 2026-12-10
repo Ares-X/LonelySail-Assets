@@ -1,0 +1,12 @@
+{
+  "testedCargoProps": [
+    "delivery-crate",
+    "coiled-rope",
+    "landing-net",
+    "produce-crate",
+    "oak-barrel",
+    "old-oak-bucket"
+  ],
+  "poses": 289,
+  "contactSequences": {}
+}

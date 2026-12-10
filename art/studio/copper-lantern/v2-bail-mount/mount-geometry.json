@@ -1,0 +1,82 @@
+{
+  "sha256": "e762accfd30402b04a095887511e604e64168d3cb200a17c618f2bb0379f0d7a",
+  "originalGeometryStreamsIdentical": true,
+  "triangles": 10340,
+  "positions": 7678,
+  "width": 0.69873046875,
+  "height": 0.9786376953125,
+  "depth": 0.69915771484375,
+  "pin": {
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "xSpan": [
+      -0.59,
+      0.132
+    ],
+    "ySeat": 0.44307214039394627,
+    "zCenter": 0.006,
+    "radius": 0.016,
+    "facetCount": 64
+  },
+  "bracket": {
+    "plate": [
+      [
+        -0.61,
+        -0.564
+      ],
+      [
+        0.214,
+        0.572
+      ],
+      [
+        -0.113,
+        0.125
+      ]
+    ],
+    "braceStart": [
+      -0.577,
+      0.265,
+      0.006
+    ],
+    "braceEnd": [
+      -0.214,
+      0.44207214039394627,
+      0.006
+    ],
+    "braceRadius": 0.014,
+    "capStart": [
+      0.115,
+      0.44307214039394627,
+      0.006
+    ],
+    "capEnd": [
+      0.146,
+      0.44307214039394627,
+      0.006
+    ],
+    "capRadius": 0.022
+  },
+  "insertionPoses": 121,
+  "insertY": 0.431,
+  "intersectionsDuringInsertion": 0,
+  "loadedClearanceM": 5.50000135041695e-05,
+  "bodyIntersectionsAtSeat": 0,
+  "intersectProbeAboveSeatPairCount": 14,
+  "intersectProbeCrownBounds": [
+    [
+      -0.011528968811035156,
+      0.458770751953125,
+      -0.048000335693359375
+    ],
+    [
+      0.007000446319580078,
+      0.46484375,
+      0.042407989501953125
+    ]
+  ],
+  "bailTopConnectedComponentCount": 1,
+  "connectedBailToFootMinY": -0.48907470703125
+}

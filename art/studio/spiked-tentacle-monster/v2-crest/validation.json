@@ -1,0 +1,346 @@
+{
+  "source": {
+    "path": "art/studio/spiked-tentacle-monster/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "c0760b50e40fa4ef802c3ab3b83cd5f22c222450d68aef7230a87a5a71d8fdde",
+    "bytes": 5969496,
+    "triangles": 804218
+  },
+  "blender": "4.3.2 / glTF I/O 4.3.47",
+  "browserEnvironment": "Chromium 158.0.8127.0, Three r187, ANGLE SwiftShader software WebGL2, 768x768",
+  "gameIntegration": false,
+  "fullReproductionIdentical": true,
+  "geometry": {
+    "model.glb": {
+      "exportedGLB": {
+        "SHA256": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
+        "bytes": 2451688,
+        "triangles": 35667,
+        "positions": 23949,
+        "posesChecked": 292,
+        "restPairsInAnimatedSurface": 0,
+        "newNonAdjacentPairsPoses": [],
+        "edgeRatioRange": [
+          0.8361645039655932,
+          1.2552528041701214
+        ],
+        "crownEdgeRatioRange": [
+          0.9909659774564722,
+          1.008495201568249
+        ],
+        "faceFlipPoses": [],
+        "minimumNormalCosine": 0.874312344824323,
+        "zeroAreaFaces": 0,
+        "duplicateSeamVertices": 6117,
+        "maxSeamOffsetDiffM": 0.0,
+        "fixedCoreSamples": 17742,
+        "peakCrownDeltaM": 0.05405013337761083,
+        "peakMeshDeltaM": 0.05405013337761083,
+        "morphNames": [
+          "SpineCrest"
+        ],
+        "durationSeconds": 7
+      },
+      "preExportGeometry": {
+        "sourceGeometry": "near-static.blend",
+        "triangles": 35667,
+        "points": 17996,
+        "zeroAreaFacesRemoved": 333,
+        "crown": {
+          "selectedWeldedVertices": 1715,
+          "eligibleWeldedVertices": 1749,
+          "seedPoint": [
+            0.012940595857799053,
+            0.09466351568698883,
+            -0.29095950722694397
+          ],
+          "geodesicBoundaryVertices": 69,
+          "maxGeodesicDistance": 0.4687408332960024,
+          "peakDisplacementSourceUnits": 0.08189415047650526,
+          "movedVertices": 1655
+        },
+        "originalNonAdjacentPairsInActiveArea": 0,
+        "activeTriangles": 3355,
+        "sampledPoses": 152,
+        "attempts": [
+          {
+            "amplitudeScale": 1.0,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.7791079789824272,
+            "maxEdgeRatio": 1.396170637707418
+          },
+          {
+            "amplitudeScale": 0.88,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.796657461304523,
+            "maxEdgeRatio": 1.3455283161335292
+          },
+          {
+            "amplitudeScale": 0.76,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8170872825709439,
+            "maxEdgeRatio": 1.2960415319744183
+          },
+          {
+            "amplitudeScale": 0.66,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8361645547571351,
+            "maxEdgeRatio": 1.2552527202511168
+          }
+        ],
+        "selected": 0.66
+      }
+    },
+    "lod-2.glb": {
+      "exportedGLB": {
+        "SHA256": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
+        "bytes": 932600,
+        "triangles": 11667,
+        "positions": 9583,
+        "posesChecked": 292,
+        "restPairsInAnimatedSurface": 1,
+        "newNonAdjacentPairsPoses": [],
+        "edgeRatioRange": [
+          0.8718441639352381,
+          1.267288120321026
+        ],
+        "crownEdgeRatioRange": [
+          0.9909683758418132,
+          1.008494343221558
+        ],
+        "faceFlipPoses": [],
+        "minimumNormalCosine": 0.9184325547844364,
+        "zeroAreaFaces": 0,
+        "duplicateSeamVertices": 3751,
+        "maxSeamOffsetDiffM": 0.0,
+        "fixedCoreSamples": 7041,
+        "peakCrownDeltaM": 0.053925532644808004,
+        "peakMeshDeltaM": 0.053925532644808004,
+        "morphNames": [
+          "SpineCrest"
+        ],
+        "durationSeconds": 7
+      },
+      "preExportGeometry": {
+        "sourceGeometry": "far-static.blend",
+        "triangles": 11667,
+        "points": 5996,
+        "zeroAreaFacesRemoved": 333,
+        "crown": {
+          "selectedWeldedVertices": 543,
+          "eligibleWeldedVertices": 553,
+          "seedPoint": [
+            0.008742088451981544,
+            0.09951156377792358,
+            -0.29322102665901184
+          ],
+          "geodesicBoundaryVertices": 38,
+          "maxGeodesicDistance": 0.4576972922153127,
+          "peakDisplacementSourceUnits": 0.08170535730961863,
+          "movedVertices": 517
+        },
+        "originalNonAdjacentPairsInActiveArea": 1,
+        "activeTriangles": 1044,
+        "sampledPoses": 152,
+        "attempts": [
+          {
+            "amplitudeScale": 1.0,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8144723553465528,
+            "maxEdgeRatio": 1.4151136550570909
+          },
+          {
+            "amplitudeScale": 0.88,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8339203557248589,
+            "maxEdgeRatio": 1.362369188794421
+          },
+          {
+            "amplitudeScale": 0.76,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8542602061016927,
+            "maxEdgeRatio": 1.3102256159639432
+          },
+          {
+            "amplitudeScale": 0.66,
+            "newIntersectionPoseCount": 0,
+            "newIntersectionExamples": [],
+            "minEdgeRatio": 0.8718441543876972,
+            "maxEdgeRatio": 1.2672881801536824
+          }
+        ],
+        "selected": 0.66
+      }
+    }
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 0.9964712862629985,
+          "minMargin": 89,
+          "meanArtChannelDelta": 4.839569622897733
+        },
+        "far": {
+          "iou": 0.9905142519476884,
+          "minMargin": 88,
+          "meanArtChannelDelta": 8.537843226525583
+        },
+        "triangles": [
+          804218,
+          35667,
+          11667
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 0.9967398317843761,
+          "minMargin": 95,
+          "meanArtChannelDelta": 4.573675104958111
+        },
+        "far": {
+          "iou": 0.991387581411624,
+          "minMargin": 95,
+          "meanArtChannelDelta": 8.503172795931535
+        },
+        "triangles": [
+          804218,
+          35667,
+          11667
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 0.9981310501261941,
+          "minMargin": 128,
+          "meanArtChannelDelta": 3.969470006134806
+        },
+        "far": {
+          "iou": 0.9937705126979575,
+          "minMargin": 128,
+          "meanArtChannelDelta": 7.2624235136940545
+        },
+        "triangles": [
+          804218,
+          35667,
+          11667
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 0.9962802509710188,
+          "minMargin": 101,
+          "meanArtChannelDelta": 3.397369959964613
+        },
+        "far": {
+          "iou": 0.9902309719885035,
+          "minMargin": 101,
+          "meanArtChannelDelta": 5.837045391884102
+        },
+        "triangles": [
+          804218,
+          35667,
+          11667
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 0.9968047963955231,
+          "minMargin": 89,
+          "meanArtChannelDelta": 3.2183814900520136
+        },
+        "far": {
+          "iou": 0.9912579747492372,
+          "minMargin": 88,
+          "meanArtChannelDelta": 5.7277746685682995
+        },
+        "triangles": [
+          804218,
+          35667,
+          11667
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "error": 0,
+    "nearMotion": {
+      "peak": 0.05350963255929696,
+      "core": 0,
+      "rise": 0.027610329953567714,
+      "fall": -0.0057146756003656485
+    },
+    "farMotion": {
+      "peak": 0.05338627783263388,
+      "core": 0,
+      "rise": 0.027644776223173295,
+      "fall": -0.005721805151398529
+    },
+    "phase": [
+      0,
+      0.613158324577165,
+      0.9900000095367432,
+      -0.2199999760862636
+    ],
+    "silhouettePhasePixelDiff": 5617,
+    "onceOK": true,
+    "own": true,
+    "independent": true,
+    "activeAfterRelease": true,
+    "releaseIdempotent": true,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "loopOK": true,
+    "pauseOK": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 3
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "4d46a1a882855dfe74e69d14e28b32ad1e4333d1889824d34d45a5331b04827e",
+        "bytes": 2451688,
+        "triangles": 35667
+      },
+      "/lod-2.glb": {
+        "hash": "d997f2f4d26a700784c66d4dd2ebabbdb7e269db5a6772f24875c0d2ef1201ac",
+        "bytes": 932600,
+        "triangles": 11667
+      }
+    }
+  }
+}

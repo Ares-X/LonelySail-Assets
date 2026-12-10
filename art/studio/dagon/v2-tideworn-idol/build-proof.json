@@ -1,0 +1,74 @@
+{
+  "sourceSHA": "aaaf6758e31d012a67668a985177d915472708ed58d49fc288815186a3ab41e1",
+  "uvCoveragePixelsBeforeGutter": 508448,
+  "detail": {
+    "triangles": 47957,
+    "vertices": 38331,
+    "bytes": 2147112,
+    "sha256": "a25e712479fb6b0747cbef71a89cbff132928abf9ce837e4c53f4a1dd386cd3d",
+    "bounds": [
+      [
+        -0.5001509785652161,
+        -0.4806140959262848,
+        -0.3026915192604065
+      ],
+      [
+        0.5001201033592224,
+        0.48139435052871704,
+        0.30347740650177
+      ]
+    ],
+    "seat": [
+      -0.25933837890625,
+      -0.48077392578125,
+      0.0021431446075439453
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "legacyDetachedMouthFragmentsRemoved": 43,
+    "extensionsRequired": [],
+    "maps": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ]
+  },
+  "distance": {
+    "triangles": 11297,
+    "vertices": 10195,
+    "bytes": 524756,
+    "sha256": "3f6679633c2bdce6e36f7fa93478f1d480b1db18717b5f8dfd0ba21a3066dabb",
+    "bounds": [
+      [
+        -0.49988263845443726,
+        -0.4807754158973694,
+        -0.30594539642333984
+      ],
+      [
+        0.5027792453765869,
+        0.481167733669281,
+        0.3031380772590637
+      ]
+    ],
+    "seat": [
+      -0.25933837890625,
+      -0.48077392578125,
+      0.0021431446075439453
+    ],
+    "primitives": 1,
+    "removedZeroArea": 0,
+    "legacyDetachedMouthFragmentsRemoved": 2,
+    "extensionsRequired": [],
+    "maps": [
+      [
+        512,
+        512
+      ]
+    ]
+  }
+}

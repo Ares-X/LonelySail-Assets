@@ -1,0 +1,33 @@
+{
+  "SHA256": "99b2ef42bdfd0780ee355e8b2723d16db7dd1c8def207be0c89a2766f311e2f6",
+  "bytes": 359220,
+  "triangles": 4800,
+  "positions": 3697,
+  "posesChecked": 355,
+  "restPairsInAnimatedArea": 0,
+  "newNonAdjacentPairsPoses": [],
+  "edgeRatioRange": [
+    0.7592093056820766,
+    1.2457617801907501
+  ],
+  "faceAreaRatioRange": [
+    0.7187684620385907,
+    1.332525959390051
+  ],
+  "minimumNormalCosine": 0.9302062271584096,
+  "faceFlips": 0,
+  "movedVertices": 53,
+  "duplicateSeamVertices": 1306,
+  "maxSeamOffsetMeters": 0.0,
+  "fixedOutsidePatch": 3644,
+  "centerVertices": 11,
+  "peakMeshDeltasM": [
+    0.009391233977212848,
+    0.0078035007355027105
+  ],
+  "morphNames": [
+    "CorneaYaw",
+    "CorneaPitch"
+  ],
+  "durationSeconds": 9
+}

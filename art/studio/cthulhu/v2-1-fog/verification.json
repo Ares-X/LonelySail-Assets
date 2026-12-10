@@ -1,0 +1,149 @@
+{
+  "repoRevision": "b270e3a6c52b9add60f51040ef9847a43adde294",
+  "parserSHA": "e9383a4b57e31410303c7a9d33725907482ace9c9050c5f0e903a4c5f1ace057",
+  "modelHashes": {
+    "model.glb": "3eb1b8116ba6f6df7ddf3523fe69a01fd68eff6ab81440f02a24af60a5b8ac13",
+    "lod-0.glb": "1c38286a97ed7d9c4d0dd0df8ab3812db86b2dfa8c85a7e3ae7aca06a64d7c87",
+    "lod-2.glb": "a34a7e3a11d82137edf9b47cee083866abb8e277ac3049657143cfec8d270dd3"
+  },
+  "softwareBrowser": "158.0.8127.0",
+  "runtime": {
+    "threeRevision": "187",
+    "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "tiers": {
+      "standard": {
+        "morphTargets": 10,
+        "visiblePixels": 18603,
+        "pixelsChanged": 15815,
+        "triangles": 10767,
+        "drawCalls": 1,
+        "headYaw": [
+          -0.5134555433814902,
+          0.5129846375417625
+        ]
+      },
+      "high": {
+        "morphTargets": 29,
+        "visiblePixels": 18568,
+        "pixelsChanged": 15558,
+        "triangles": 10767,
+        "drawCalls": 1,
+        "headYaw": [
+          -0.513039317132182,
+          0.513039432078799
+        ]
+      },
+      "low": {
+        "morphTargets": 6,
+        "visiblePixels": 18579,
+        "pixelsChanged": 12852,
+        "triangles": 10767,
+        "drawCalls": 1,
+        "headYaw": [
+          -0.5130394350337775,
+          0.5130394350386084
+        ]
+      }
+    },
+    "switches": [
+      {
+        "transition": 1,
+        "to": "high",
+        "phase": 45,
+        "head": [
+          0.5129846375417625,
+          -0.09373644997107222
+        ],
+        "oldDisposeEvents": {
+          "geometry": 1,
+          "material": 1,
+          "texture": 2,
+          "bitmapsTracked": 2,
+          "bitmapsClosed": 2
+        }
+      },
+      {
+        "transition": 2,
+        "to": "low",
+        "phase": 90,
+        "head": [
+          0.513039432078799,
+          -0.09372835770524854
+        ],
+        "oldDisposeEvents": {
+          "geometry": 1,
+          "material": 1,
+          "texture": 2,
+          "bitmapsTracked": 2,
+          "bitmapsClosed": 2
+        }
+      },
+      {
+        "transition": 3,
+        "to": "standard",
+        "phase": 39,
+        "head": [
+          0.5130394350386084,
+          -0.0937283583243505
+        ],
+        "oldDisposeEvents": {
+          "geometry": 1,
+          "material": 1,
+          "texture": 2,
+          "bitmapsTracked": 2,
+          "bitmapsClosed": 2
+        }
+      }
+    ],
+    "life": {
+      "activeDispose": {
+        "geometry": 1,
+        "material": 1,
+        "texture": 2,
+        "bitmapsTracked": 2,
+        "bitmapsClosed": 2
+      },
+      "serializedRace": {
+        "actualRequests": [
+          "model.glb",
+          "lod-0.glb",
+          "lod-2.glb"
+        ],
+        "maxInFlight": 1,
+        "lastTier": "low",
+        "staleDisposeEvents": {
+          "geometry": 1,
+          "material": 1,
+          "texture": 2,
+          "bitmapsTracked": 2,
+          "bitmapsClosed": 2
+        }
+      },
+      "borrowed": {
+        "cacheSceneRetained": true,
+        "disposalsFromConsumer": {
+          "geometry": 0,
+          "material": 0,
+          "texture": 0,
+          "bitmapsTracked": 2,
+          "bitmapsClosed": 0
+        },
+        "sharedGeometry": true,
+        "independentMaterialsAndMorphs": true
+      }
+    }
+  },
+  "scope": "Loopback fixture, real pinned GLTF parser and software WebGL2 renderer; not the game, hardware performance, or weather.",
+  "independentRerun": {
+    "freshDetachedSparseCheckout": true,
+    "relocatedConsumer": true,
+    "exactRepeat": true
+  },
+  "beforeBitmapCleanup": {
+    "geometry": 1,
+    "material": 1,
+    "texture": 2,
+    "bitmapsTracked": 2,
+    "bitmapsClosed": 0
+  }
+}

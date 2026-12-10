@@ -1,0 +1,7 @@
+Second complete source decode, independent Blender 4.3.2 seam weld and two exports (-t 2), and independent Python/NumPy/Pillow PBR bake. Original provided from immutable pinned path.
+detail Blender intermediate: byte-identical
+distance Blender intermediate: byte-identical
+model.glb: byte-identical
+lod-distance.glb: byte-identical
+38fe0bd8f33c3095b7dcc960775408064f3f99ced65041bffad5e8cb554e52d8  model.glb
+746b575db2be1867f3f3d259aa66a43e7c5086c31b82c206656d88c0e094f4e9  lod-distance.glb

@@ -1,0 +1,9 @@
+{
+  "poses": 401,
+  "minLugPairs": [
+    6,
+    6
+  ],
+  "maxBody": 0,
+  "neighbors": []
+}

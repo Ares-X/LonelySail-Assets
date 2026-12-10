@@ -1,0 +1,21 @@
+{
+  "images": [
+    [
+      "image/jpeg",
+      "2dea2d686b79bc2bc06c419a78eb6e4675efb5826d85fd4bcd964da6a140e2f7"
+    ],
+    [
+      "image/jpeg",
+      "5b70beb66b19fc458245b4cf85396d31fc7417cb01516eb972ec6de53d3f077c"
+    ],
+    [
+      "image/jpeg",
+      "d3f1781f88837139ef1f349280fb5d71d55ce96c98fb4c7d7eb6b0e265591704"
+    ]
+  ],
+  "pbrSemanticIdentity": true,
+  "positionUVTriangles": 1936,
+  "appleTriangles": 50,
+  "liftPoses": 201,
+  "maxIntersectingPairs": 0
+}

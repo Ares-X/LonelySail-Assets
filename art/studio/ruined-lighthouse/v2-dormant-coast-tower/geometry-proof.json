@@ -1,0 +1,82 @@
+{
+  "slab_underside": {
+    "model.glb": {
+      "paired": 49,
+      "rawSourceHits": 49,
+      "targetExtraHits": 0,
+      "rms": 1.3421669429375832e-05,
+      "p95": 2.3727275468532474e-05,
+      "max": 2.7373832082067118e-05,
+      "depthExcursionsOver.03": 0
+    },
+    "model-lod.glb": {
+      "paired": 49,
+      "rawSourceHits": 49,
+      "targetExtraHits": 0,
+      "rms": 1.9415022118454806e-05,
+      "p95": 3.076749430025448e-05,
+      "max": 7.60969389813071e-05,
+      "depthExcursionsOver.03": 0
+    }
+  },
+  "opaque_crown_walls": {
+    "model.glb": {
+      "paired": 25,
+      "rawSourceHits": 25,
+      "targetExtraHits": 0,
+      "rms": 0.00011127127800136805,
+      "p95": 0.00019833740952890366,
+      "max": 0.0004048272967338562,
+      "depthExcursionsOver.03": 0
+    },
+    "model-lod.glb": {
+      "paired": 25,
+      "rawSourceHits": 25,
+      "targetExtraHits": 0,
+      "rms": 0.0005541857681237161,
+      "p95": 0.0011504959547892213,
+      "max": 0.0014431625604629517,
+      "depthExcursionsOver.03": 0
+    }
+  },
+  "radial_tower_and_lime_spalls_X": {
+    "model.glb": {
+      "paired": 310,
+      "rawSourceHits": 310,
+      "targetExtraHits": 0,
+      "rms": 0.0001885796398805592,
+      "p95": 0.0003053302464796723,
+      "max": 0.0019178477269379268,
+      "depthExcursionsOver.03": 0
+    },
+    "model-lod.glb": {
+      "paired": 309,
+      "rawSourceHits": 310,
+      "targetExtraHits": 2,
+      "rms": 0.018649613123851327,
+      "p95": 0.0035354691840959163,
+      "max": 0.29552069846432194,
+      "depthExcursionsOver.03": 4
+    }
+  },
+  "radial_tower_and_lime_spalls_Z": {
+    "model.glb": {
+      "paired": 310,
+      "rawSourceHits": 310,
+      "targetExtraHits": 0,
+      "rms": 0.00014657263827240978,
+      "p95": 0.00029499225806255483,
+      "max": 0.001067450316586921,
+      "depthExcursionsOver.03": 0
+    },
+    "model-lod.glb": {
+      "paired": 310,
+      "rawSourceHits": 310,
+      "targetExtraHits": 2,
+      "rms": 0.01626891010383671,
+      "p95": 0.004586750380451531,
+      "max": 0.1612885873967466,
+      "depthExcursionsOver.03": 8
+    }
+  }
+}

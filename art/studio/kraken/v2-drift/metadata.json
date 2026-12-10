@@ -1,0 +1,140 @@
+{
+  "version": "v2-drift",
+  "source": {
+    "path": "art/studio/kraken/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "80d6cb9ed83901f474e1e3c62cdc85a857bc4a581701d47cf71cf84d4bf56448",
+    "bytes": 6473800,
+    "triangles": 1000044
+  },
+  "triangles": 35988,
+  "vertices": 24395,
+  "faces": 35988,
+  "bytes": 2895264,
+  "sha256": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
+  "textured": true,
+  "maps": [
+    "base",
+    "metal",
+    "normal",
+    "rough"
+  ],
+  "images": [
+    {
+      "name": "Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Color",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "ORM",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 1,
+  "gltf": "Y-up, +Z forward, metres, self-contained; no decoder required",
+  "size_m": {
+    "width": 1.0,
+    "height": 0.938,
+    "depth": 0.768,
+    "space": "glTF Y-up"
+  },
+  "motion": {
+    "clip": "Drift",
+    "loopSeconds": 8,
+    "morphs": [
+      "UpperCurl",
+      "LowerHook"
+    ],
+    "nonAnimated": "face, eyes, mantle, other tentacles",
+    "lodPhaseCompatible": true
+  },
+  "lods": {
+    "model.glb": {
+      "sha256": "53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65",
+      "bytes": 2895264,
+      "triangles": 35988,
+      "vertices": 24395,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "boundsMinXYZ": [
+        -0.49988168478012085,
+        -0.46888959407806396,
+        -0.38366255164146423
+      ],
+      "boundsMaxXYZ": [
+        0.5000621676445007,
+        0.46913689374923706,
+        0.38399478793144226
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 1024,
+          "height": 1024,
+          "format": "JPEG"
+        }
+      ]
+    },
+    "lod-2.glb": {
+      "sha256": "12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f",
+      "bytes": 1110408,
+      "triangles": 10978,
+      "vertices": 9291,
+      "materialPrimitives": 1,
+      "materialCount": 1,
+      "boundsMinXYZ": [
+        -0.49902480840682983,
+        -0.4692015051841736,
+        -0.38442665338516235
+      ],
+      "boundsMaxXYZ": [
+        0.5004864931106567,
+        0.4686957597732544,
+        0.3841578960418701
+      ],
+      "images": [
+        {
+          "name": "Normal",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "Color",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        },
+        {
+          "name": "ORM",
+          "width": 512,
+          "height": 512,
+          "format": "JPEG"
+        }
+      ]
+    }
+  }
+}

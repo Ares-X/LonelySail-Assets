@@ -1,0 +1,38 @@
+{
+  "version": "v2-static-exterior",
+  "source": {
+    "path": "art/studio/three-mast-ship/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "005c9995e1b887e28f6833788c4504734e3da9c9ddfcd3fc400941b9080d5058",
+    "bytes": 6462284,
+    "triangles": 931450
+  },
+  "triangles": 109982,
+  "faces": 109982,
+  "vertices": 75056,
+  "bytes": 4119616,
+  "sha256": "cbca11d438ef9d53dccdef118fca0c58165c89cc2846025f5836e1a6620bdf56",
+  "textured": true,
+  "maps": [
+    "base"
+  ],
+  "images": [
+    {
+      "name": "Color",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    }
+  ],
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "Y-up, +Z bow, unchanged source origin, metres, decoder-free static GLB",
+  "size_m": {
+    "width": 0.37623898684978485,
+    "height": 0.892361968755722,
+    "length": 0.978495717048645
+  },
+  "materialPrimitives": 1,
+  "roles": "ambient exterior reference; no canon ship, accessible areas, rig, waterline or gameplay"
+}

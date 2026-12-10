@@ -1,0 +1,10 @@
+{
+  "coarseTriangles": 377611,
+  "outputTriangles": 109982,
+  "weldedPositionLockCount": 30255,
+  "removedDegenerateFaces": 0,
+  "removedDuplicateFaces": 17,
+  "blenderValidationCleaned": false,
+  "blenderValidationFacesRemoved": 0,
+  "builderVertices": 58658
+}

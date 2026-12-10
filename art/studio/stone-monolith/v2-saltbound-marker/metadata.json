@@ -1,0 +1,81 @@
+{
+  "triangles": 41990,
+  "faces": 41990,
+  "vertices": 29506,
+  "bytes": 1878484,
+  "sha256": "0ecadcaa62facf2c00a076bdec2b4122e6c9f460a8a6fbe6425560460e3df26b",
+  "textured": true,
+  "maps": [
+    "base",
+    "normal",
+    "rough",
+    "vertex-color-fallback"
+  ],
+  "images": [
+    {
+      "name": "Weathered Basalt",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Chisel and Pores Normal",
+      "width": 1024,
+      "height": 1024,
+      "format": "JPEG"
+    },
+    {
+      "name": "Wet weather roughness",
+      "width": 512,
+      "height": 512,
+      "format": "JPEG"
+    }
+  ],
+  "materialPrimitives": 1,
+  "uv_layers": 1,
+  "armatures": 0,
+  "actions": 0,
+  "gltf": "2.0, metre, Y-up, self-contained",
+  "size_m": {
+    "width": 0.6022188067436218,
+    "height": 0.9994816482067108,
+    "depth": 0.5636350214481354
+  },
+  "lods": [
+    {
+      "level": "distance",
+      "file": "lod-distance.glb",
+      "triangles": 6174,
+      "vertices": 6527,
+      "bytes": 359364,
+      "sha256": "a72d7c200e08f3e2d895a44dfd7318fe8e37b84d61b28667aa11847725feaa75",
+      "bounds": [
+        [
+          -0.2989949882030487,
+          -0.49806469678878784,
+          -0.2822873890399933
+        ],
+        [
+          0.29981333017349243,
+          0.4991154968738556,
+          0.28222569823265076
+        ]
+      ],
+      "seat": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "primitives": 1,
+      "removedZeroArea": 0,
+      "extensionsRequired": [],
+      "maps": [
+        [
+          512,
+          512
+        ]
+      ]
+    }
+  ],
+  "sourceSha256": "c8e8602933a90d50252ed13c3d6f0b9d063cea9c41eca7996adc72193c78ee69"
+}

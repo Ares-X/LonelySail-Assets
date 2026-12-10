@@ -1,0 +1,73 @@
+{
+  "runtimeResolution": {
+    "explicitRootOutsideCheckout": true,
+    "cwdProjectAutoDiscovery": true
+  },
+  "testedFromRelocatedSourceAssetRuntimeAndReceipts": true,
+  "sourceCommit": "e5b132d4e2042373e1200f9b35128f7bc3280015",
+  "sourceSHA256": "828eae517336a201a79fd06bc52ef4354c6b921ad6da7c95803bc02e21919d08",
+  "files": {
+    "README.md": {
+      "bytes": 2765,
+      "sha256": "bd8eec4162bc9bfdb10145565eba88f5c65098356ffafbf6cb701d83ba04e682"
+    },
+    "build-lod-cage.mjs": {
+      "bytes": 7421,
+      "sha256": "018b6531b94f815843a9661cb12b576f21087238b44210cb595317bbb797db82"
+    },
+    "compare.py": {
+      "bytes": 3670,
+      "sha256": "77ce4fc57fe2dca2834b37536127a4e242426595302069d98a2e4de1fdf4c9fc"
+    },
+    "render-ab.cjs": {
+      "bytes": 7604,
+      "sha256": "3f08c1e3d804fb073f3b987c175d00d11fb4cf897092a84e1641c86d47217d64"
+    },
+    "runtime-config.cjs": {
+      "bytes": 1332,
+      "sha256": "15eac54703c66b0a68bf2ece60f6db9fc00a2c7dd34e5b7d55e4c3be5c8d3e33"
+    },
+    "test-game-loader-lod.cjs": {
+      "bytes": 6205,
+      "sha256": "f534f0b191325b8cbd45803f2708a88c2e88e64fab9110973222164e40e38004"
+    }
+  },
+  "outputs": {
+    "variant.glb": {
+      "against": "storm-wick-cage-lod.glb",
+      "sha256": "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e",
+      "bytes": 256632,
+      "byteIdentical": true
+    },
+    "variant-auto.glb": {
+      "against": "storm-wick-cage-lod.glb",
+      "sha256": "fd913a12a09556724944a9243e271fda2e58ab40980e233dd4a08e69261e822e",
+      "bytes": 256632,
+      "byteIdentical": true
+    },
+    "browser-proof.json": {
+      "against": "browser-proof.json",
+      "sha256": "aefdba2c9d83187f4e5ceaeb29c26fba1bd4f8b12385a7cdce929683f571af5b",
+      "bytes": 18966,
+      "byteIdentical": true
+    },
+    "game-loader-proof.json": {
+      "against": "game-loader-proof.json",
+      "sha256": "ce7574978e2b34374fcf8612be786b31d3785edf319671300c3e695f6ca56296",
+      "bytes": 787,
+      "byteIdentical": true
+    },
+    "pixel-proof.json": {
+      "against": "pixel-proof.json",
+      "sha256": "a0d6455b1aa2d551e4582e57a6cd14b57b856d4e5054f3c46c3a864fc7457a74",
+      "bytes": 3525,
+      "byteIdentical": true
+    },
+    "Storm-Wick-Lightweight-AB.jpg": {
+      "against": "Storm-Wick-Lightweight-AB.jpg",
+      "sha256": "8c944fe26095c35fd791e943916ef4960003b77d2d04c7a8df1ef8d22c6652df",
+      "bytes": 132490,
+      "byteIdentical": true
+    }
+  }
+}

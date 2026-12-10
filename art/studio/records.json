@@ -190,5 +190,239 @@
     "version": "v1",
     "publish": true,
     "thumbnail": "art/studio/treasure-chest/v1/preview.webp"
+  },
+  {
+    "assetId": "sea-castle",
+    "version": "v3-drowned-refuge",
+    "publish": false,
+    "thumbnail": "art/studio/sea-castle/v3-drowned-refuge/preview-tide.webp"
+  },
+  {
+    "assetId": "deep-sea-fish",
+    "version": "v2-swim",
+    "publish": false,
+    "thumbnail": "art/studio/deep-sea-fish/v2-swim/preview.webp"
+  },
+  {
+    "assetId": "starter-sloop",
+    "version": "v1-weathered",
+    "publish": false,
+    "thumbnail": "art/studio/starter-sloop/v1-weathered/preview.webp"
+  },
+  {
+    "assetId": "starter-sloop",
+    "version": "v2-canvas-repairs",
+    "publish": false,
+    "thumbnail": "art/studio/starter-sloop/v2-canvas-repairs/preview.webp"
+  },
+  {
+    "assetId": "oil-lantern",
+    "version": "v2-storm-wick",
+    "publish": false,
+    "thumbnail": "art/studio/oil-lantern/v2-storm-wick/preview-ab-day.webp"
+  },
+  {
+    "assetId": "humpback-whale",
+    "version": "v2-swim",
+    "publish": false,
+    "thumbnail": "art/studio/humpback-whale/v2-swim/preview.webp"
+  },
+  {
+    "assetId": "barnacles",
+    "version": "v2-tide-colony",
+    "publish": false,
+    "thumbnail": "art/studio/barnacles/v2-tide-colony/preview-colony.webp"
+  },
+  {
+    "assetId": "wooden-pier",
+    "version": "v2-tideweather",
+    "publish": false,
+    "thumbnail": "art/studio/wooden-pier/v2-tideweather/preview-structure.webp"
+  },
+  {
+    "assetId": "dagon",
+    "version": "v2-tideworn-idol",
+    "publish": false,
+    "thumbnail": "art/studio/dagon/v2-tideworn-idol/preview.webp"
+  },
+  {
+    "assetId": "stone-monolith",
+    "version": "v2-saltbound-marker",
+    "publish": false,
+    "thumbnail": "art/studio/stone-monolith/v2-saltbound-marker/preview.webp"
+  },
+  {
+    "assetId": "ancient-altar",
+    "version": "v2-tidal-cliff-shrine",
+    "publish": false,
+    "thumbnail": "art/studio/ancient-altar/v2-tidal-cliff-shrine/preview.webp"
+  },
+  {
+    "assetId": "compass",
+    "version": "v2-weathered-bearing",
+    "publish": false,
+    "thumbnail": "art/studio/compass/v2-weathered-bearing/preview.webp"
+  },
+  {
+    "assetId": "sextant",
+    "version": "v2-compact-static",
+    "publish": false,
+    "thumbnail": "art/studio/sextant/v2-compact-static/preview.webp"
+  },
+  {
+    "assetId": "treasure-chest",
+    "version": "v2-saltworn-static",
+    "publish": false,
+    "thumbnail": "art/studio/treasure-chest/v2-saltworn-static/preview.webp"
+  },
+  {
+    "assetId": "ruined-lighthouse",
+    "version": "v2-dormant-coast-tower",
+    "publish": false,
+    "thumbnail": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/preview.webp"
+  },
+  {
+    "assetId": "kraken",
+    "version": "v2-drift",
+    "publish": false,
+    "thumbnail": "art/studio/kraken/v2-drift/preview.webp"
+  },
+  {
+    "assetId": "forgotten-ruins",
+    "version": "v2-ebb-colonnade",
+    "publish": false,
+    "thumbnail": "art/studio/forgotten-ruins/v2-ebb-colonnade/preview.webp"
+  },
+  {
+    "assetId": "gothic-church",
+    "version": "v2-weathered-slate",
+    "publish": false,
+    "thumbnail": "art/studio/gothic-church/v2-weathered-slate/preview.webp"
+  },
+  {
+    "assetId": "one-eyed-aberration",
+    "version": "v2-gaze",
+    "publish": false,
+    "thumbnail": "art/studio/one-eyed-aberration/v2-gaze/preview.webp"
+  },
+  {
+    "assetId": "spiked-tentacle-monster",
+    "version": "v2-crest",
+    "publish": false,
+    "thumbnail": "art/studio/spiked-tentacle-monster/v2-crest/preview.webp"
+  },
+  {
+    "assetId": "two-mast-ship",
+    "version": "v2-fore-ensign",
+    "publish": false,
+    "thumbnail": "art/studio/two-mast-ship/v2-fore-ensign/preview.webp"
+  },
+  {
+    "assetId": "symmetrical-whale",
+    "version": "v2-glide-trim",
+    "publish": false,
+    "thumbnail": "art/studio/symmetrical-whale/v2-glide-trim/preview.webp"
+  },
+  {
+    "assetId": "stone-wood-dock",
+    "version": "v2-brine-pile-landing",
+    "publish": false,
+    "thumbnail": "art/studio/stone-wood-dock/v2-brine-pile-landing/preview.webp"
+  },
+  {
+    "assetId": "tentacle-statue",
+    "version": "v2-salt-edge",
+    "publish": false,
+    "thumbnail": "art/studio/tentacle-statue/v2-salt-edge/preview.webp"
+  },
+  {
+    "assetId": "stone-temple-ruins",
+    "version": "v2-low-tide-votive",
+    "publish": false,
+    "thumbnail": "art/studio/stone-temple-ruins/v2-low-tide-votive/preview.webp"
+  },
+  {
+    "assetId": "skull",
+    "version": "v2-browser-lod",
+    "publish": false,
+    "thumbnail": "art/studio/skull/v2-browser-lod/preview.webp"
+  },
+  {
+    "assetId": "cthulhu-statue",
+    "version": "v2-salt-tablet-idol",
+    "publish": false,
+    "thumbnail": "art/studio/cthulhu-statue/v2-salt-tablet-idol/preview.webp"
+  },
+  {
+    "assetId": "copper-lantern",
+    "version": "v2-bail-mount",
+    "publish": false,
+    "thumbnail": "art/studio/copper-lantern/v2-bail-mount/preview.webp"
+  },
+  {
+    "assetId": "three-mast-ship",
+    "version": "v2-static-exterior",
+    "publish": false,
+    "thumbnail": "art/studio/three-mast-ship/v2-static-exterior/preview.webp"
+  },
+  {
+    "assetId": "three-mast-ship",
+    "version": "v3-seated-pennant",
+    "publish": false,
+    "thumbnail": "art/studio/three-mast-ship/v3-seated-pennant/preview-compare-whole.png"
+  },
+  {
+    "assetId": "rope-handled-chest",
+    "version": "v2-optional-lift",
+    "publish": false,
+    "thumbnail": "art/studio/rope-handled-chest/v2-optional-lift/preview.webp"
+  },
+  {
+    "assetId": "landing-net",
+    "version": "v2-pouch-motion",
+    "publish": false,
+    "thumbnail": "art/studio/landing-net/v2-pouch-motion/preview.webp"
+  },
+  {
+    "assetId": "cabin-spyglass",
+    "version": "v2-sliding-drawtube",
+    "publish": false,
+    "thumbnail": "art/studio/cabin-spyglass/v2-sliding-drawtube/preview.webp"
+  },
+  {
+    "assetId": "delivery-crate",
+    "version": "v2-linked-latch",
+    "publish": false,
+    "thumbnail": "art/studio/delivery-crate/v2-linked-latch/preview.webp"
+  },
+  {
+    "assetId": "old-oak-bucket",
+    "version": "v2-swinging-bail",
+    "publish": false,
+    "thumbnail": "art/studio/old-oak-bucket/v2-swinging-bail/preview.webp"
+  },
+  {
+    "assetId": "oak-barrel",
+    "version": "v2-removable-lid",
+    "publish": false,
+    "thumbnail": "art/studio/oak-barrel/v2-removable-lid/preview.webp"
+  },
+  {
+    "assetId": "produce-crate",
+    "version": "v2-pickable-apple",
+    "publish": false,
+    "thumbnail": "art/studio/produce-crate/v2-pickable-apple/preview.webp"
+  },
+  {
+    "assetId": "cabin-spyglass",
+    "version": "v2-liftable-lens",
+    "publish": false,
+    "thumbnail": "art/studio/cabin-spyglass/v2-liftable-lens/preview.webp"
+  },
+  {
+    "assetId": "delivery-crate",
+    "version": "v2-lockable-lid",
+    "publish": false,
+    "thumbnail": "art/studio/delivery-crate/v2-lockable-lid/preview.webp"
   }
 ]

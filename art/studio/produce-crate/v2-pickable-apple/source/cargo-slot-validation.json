@@ -1,0 +1,120 @@
+{
+  "base": "f5d45a6712081e57783db361a9e8338385ac3323",
+  "scope": "actual harbour cargo factory in a stand-alone Chromium fixture, not the full game",
+  "states": {
+    "original": {
+      "state": "ready",
+      "slots": 7,
+      "frames": {
+        "closed": {
+          "gl": 0,
+          "calls": 7,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21
+        },
+        "wide": {
+          "gl": 0,
+          "calls": 13,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21
+        }
+      },
+      "applePresent": false
+    },
+    "candidate": {
+      "state": "ready",
+      "slots": 7,
+      "frames": {
+        "closed": {
+          "gl": 0,
+          "calls": 8,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21,
+          "appleY": 0.20479617390160554
+        },
+        "lift": {
+          "gl": 0,
+          "calls": 8,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21,
+          "appleY": 0.40479617390160555
+        },
+        "restored": {
+          "gl": 0,
+          "calls": 8,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21,
+          "appleY": 0.20479617390160554
+        },
+        "wide": {
+          "gl": 0,
+          "calls": 14,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21,
+          "appleY": 0.20479617390160554
+        },
+        "liftwide": {
+          "gl": 0,
+          "calls": 14,
+          "casting": 7,
+          "slot": [
+            1.49,
+            0.012,
+            4.45
+          ],
+          "yaw": -0.21,
+          "appleY": 0.40479617390160555
+        }
+      },
+      "applePresent": true
+    }
+  },
+  "parity": {
+    "original-closed / candidate-closed": {
+      "changedPixels": 0,
+      "maximum8bit": 0
+    },
+    "original-wide / candidate-wide": {
+      "changedPixels": 0,
+      "maximum8bit": 0
+    },
+    "candidate-closed / candidate-restored": {
+      "changedPixels": 0,
+      "maximum8bit": 0
+    },
+    "candidate-closed / candidate-lift": {
+      "changedPixels": 1470,
+      "maximum8bit": 117
+    }
+  }
+}

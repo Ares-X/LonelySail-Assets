@@ -1,0 +1,67 @@
+{
+  "variants": [
+    {
+      "file": "/active-lod.glb",
+      "frames": [
+        {
+          "visible": 5991
+        },
+        {
+          "visible": 5978
+        }
+      ],
+      "a0": {
+        "tier": "near",
+        "phase": 0.31000000000000005,
+        "peer": 1.1
+      },
+      "whilePending": {
+        "tier": "near",
+        "phase": 0.67,
+        "peer": 1.29
+      },
+      "farSnap": {
+        "tier": "far",
+        "phase": 0.6699999999999999,
+        "peer": 1.29
+      },
+      "hyster": {
+        "tier": "far",
+        "phase": 0.6699999999999999,
+        "peer": 1.29
+      },
+      "back": {
+        "tier": "far",
+        "phase": 0.6699999999999999,
+        "peer": 1.29
+      },
+      "nearAgain": {
+        "tier": "near",
+        "phase": 0.6699999999999999,
+        "peer": 1.29
+      },
+      "reversed": {
+        "tier": "near",
+        "phase": 0.6699999999999999,
+        "peer": 1.29
+      },
+      "leases": [
+        "near",
+        "near",
+        "far",
+        "near",
+        "far"
+      ],
+      "drops": [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      "roundTripQuaternionMaxDelta": 1.1102230246251565e-16,
+      "quaternionMaxDelta": 1.1102230246251565e-16
+    }
+  ],
+  "errors": []
+}

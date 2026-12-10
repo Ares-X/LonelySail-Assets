@@ -1,0 +1,15 @@
+{
+  "poses": 330,
+  "actualNearbyProps": [
+    "delivery-crate",
+    "coiled-rope",
+    "produce-crate",
+    "oak-barrel",
+    "old-oak-bucket",
+    "rope-handled-chest"
+  ],
+  "newContactPoses": {},
+  "lowestPositionAboveDeckM": 0.012000000104308128,
+  "testIndividualSlot": true,
+  "neutralPlacementFixed": true
+}

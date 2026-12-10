@@ -1,0 +1,386 @@
+{
+  "source": {
+    "path": "art/studio/symmetrical-whale/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "ac10ae45691a01a63305030a82cffd89244b827d28bfbaf6d58c23db2af24a9a",
+    "bytes": 1623716,
+    "triangles": 112170
+  },
+  "blender": "4.3.2 / glTF I/O 4.3.47",
+  "browserEnvironment": "Chromium 158.0.8127.0, Three r187, ANGLE SwiftShader software WebGL2, 768x768",
+  "gameIntegration": false,
+  "fullReproductionIdentical": true,
+  "geometry": {
+    "model.glb": {
+      "exportedGLB": {
+        "SHA256": "ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5",
+        "bytes": 1218348,
+        "triangles": 20000,
+        "positions": 12253,
+        "posesChecked": 309,
+        "restPairsInAnimatedRegion": 1,
+        "newPairsPoses": [],
+        "faceFlipPoses": [],
+        "edgeRatioRange": [
+          0.9312800623261768,
+          1.0965769094627773
+        ],
+        "minimumNormalCosine": 0.9690065652777189,
+        "zeroAreaFaces": 0,
+        "fixedHeadSamples": 3030,
+        "fixedBodySamples": 6872,
+        "duplicateSeamVertices": 2271,
+        "maxSeamOffsetM": 0.0,
+        "peakMeshDeltasM": [
+          0.03566704882283888,
+          0.01986296126851519,
+          0.019874376029029982
+        ],
+        "morphNames": [
+          "FlukePitch",
+          "PortTrim",
+          "StarboardTrim"
+        ],
+        "durationSeconds": 10
+      }
+    },
+    "lod-2.glb": {
+      "exportedGLB": {
+        "SHA256": "dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f",
+        "bytes": 477908,
+        "triangles": 7200,
+        "positions": 5089,
+        "posesChecked": 309,
+        "restPairsInAnimatedRegion": 0,
+        "newPairsPoses": [],
+        "faceFlipPoses": [],
+        "edgeRatioRange": [
+          0.9312224463831765,
+          1.0910081804048148
+        ],
+        "minimumNormalCosine": 0.9644532765893042,
+        "zeroAreaFaces": 0,
+        "fixedHeadSamples": 1197,
+        "fixedBodySamples": 2995,
+        "duplicateSeamVertices": 1507,
+        "maxSeamOffsetM": 0.0,
+        "peakMeshDeltasM": [
+          0.035710825841513624,
+          0.019874551746253855,
+          0.019876073831787102
+        ],
+        "morphNames": [
+          "FlukePitch",
+          "PortTrim",
+          "StarboardTrim"
+        ],
+        "durationSeconds": 10
+      }
+    }
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 0.9979387514723204,
+          "minMargin": 266,
+          "meanArtChannelDelta": 2.7100422936952886
+        },
+        "far": {
+          "iou": 0.9947089947089947,
+          "minMargin": 266,
+          "meanArtChannelDelta": 5.070757814552141
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 0.998774474045111,
+          "minMargin": 102,
+          "meanArtChannelDelta": 2.452189663735429
+        },
+        "far": {
+          "iou": 0.9967065955524468,
+          "minMargin": 102,
+          "meanArtChannelDelta": 4.745677135115114
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 0.998847892233612,
+          "minMargin": 88,
+          "meanArtChannelDelta": 2.3441381757955755
+        },
+        "far": {
+          "iou": 0.9976385158071848,
+          "minMargin": 88,
+          "meanArtChannelDelta": 4.56001025732067
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 0.999166458281237,
+          "minMargin": 262,
+          "meanArtChannelDelta": 2.5046578237535106
+        },
+        "far": {
+          "iou": 0.9979173608797067,
+          "minMargin": 262,
+          "meanArtChannelDelta": 4.410579625455658
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 0.9985304466614232,
+          "minMargin": 88,
+          "meanArtChannelDelta": 2.2387012969066324
+        },
+        "far": {
+          "iou": 0.9973935708079931,
+          "minMargin": 88,
+          "meanArtChannelDelta": 4.393652176317682
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "underside": {
+        "near": {
+          "iou": 0.998361675653256,
+          "minMargin": 89,
+          "meanArtChannelDelta": 1.2995921702221944
+        },
+        "far": {
+          "iou": 0.9966645258861795,
+          "minMargin": 89,
+          "meanArtChannelDelta": 2.4767814084975472
+        },
+        "triangles": [
+          112170,
+          20000,
+          7200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "error": 0,
+    "mNear": {
+      "pitchPositive": {
+        "tail": 0.025650885493459924,
+        "port": 0.014463005214367459,
+        "star": 0.01451206436461681,
+        "head": 0,
+        "averageY": [
+          0.022494709326252228,
+          0.011199291804382219,
+          0.011268855761647222
+        ]
+      },
+      "pitchNegative": {
+        "tail": 0.025448433810508514,
+        "port": 0.014369148141491626,
+        "star": 0.014377221701390799,
+        "head": 0,
+        "averageY": [
+          -0.022317168018301563,
+          -0.01112661446440607,
+          -0.011164148224233365
+        ]
+      },
+      "bankPositive": {
+        "tail": 0.00011493991116789007,
+        "port": 0.011335651120483443,
+        "star": 0.011212292841032027,
+        "head": 0,
+        "averageY": [
+          -0.00010079729576454555,
+          -0.008777654630508872,
+          0.00870652910629342
+        ]
+      },
+      "bankNegative": {
+        "tail": 5.191354123369467e-07,
+        "port": 0.011219553314003105,
+        "star": 0.011226587498407445,
+        "head": 0,
+        "averageY": [
+          -4.5525914511703585e-07,
+          0.008687755388038136,
+          -0.008717629141965697
+        ]
+      },
+      "neutral": {
+        "tail": 7.117136680325797e-13,
+        "port": 1.5381548560129038e-08,
+        "star": 1.5391192138712405e-08,
+        "head": 0,
+        "averageY": [
+          -6.241414915635273e-13,
+          1.1910557189503182e-08,
+          -1.1951512883903845e-08
+        ]
+      }
+    },
+    "mFar": {
+      "pitchPositive": {
+        "tail": 0.02559566520437248,
+        "port": 0.014442894308953444,
+        "star": 0.014444000412918273,
+        "head": 0,
+        "averageY": [
+          0.02246339819906212,
+          0.011280198492525728,
+          0.01126644542693058
+        ]
+      },
+      "pitchNegative": {
+        "tail": 0.025480060310696925,
+        "port": 0.014377661807761453,
+        "star": 0.014378762915918197,
+        "head": 0,
+        "averageY": [
+          -0.022361940442849927,
+          -0.0112292505629855,
+          -0.01121555961422433
+        ]
+      },
+      "bankPositive": {
+        "tail": 0.00011508275481591467,
+        "port": 0.011342266306338706,
+        "star": 0.011213249256673186,
+        "head": 0,
+        "averageY": [
+          -0.00010099951404401514,
+          -0.008858544039283926,
+          0.008746431542323236
+        ]
+      },
+      "bankNegative": {
+        "tail": 5.19780577220577e-07,
+        "port": 0.011226100169173189,
+        "star": 0.011227546555340097,
+        "head": 0,
+        "averageY": [
+          -4.5617248034414656e-07,
+          0.008767815889004193,
+          -0.00875758355911766
+        ]
+      },
+      "neutral": {
+        "tail": 7.125939662318999e-13,
+        "port": 1.5390524024086132e-08,
+        "star": 1.539250696944478e-08,
+        "head": 0,
+        "averageY": [
+          -6.253937890472787e-13,
+          1.2020316861041224e-08,
+          -1.2006288755407619e-08
+        ]
+      }
+    },
+    "phase": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0.8199999928474426,
+        0.6100000143051147,
+        0.6100000143051147
+      ],
+      [
+        0.5799999833106995,
+        -0.49000000953674316,
+        0.7400000095367432
+      ],
+      [
+        0.3999999991578111,
+        0.7499999778916324,
+        -0.5699999700587756
+      ]
+    ],
+    "sideTrimPixelDiff": 3029,
+    "bankPixelDiff": 1140,
+    "orderError": 1.1102230246251565e-16,
+    "cutError": 0,
+    "own": true,
+    "independent": true,
+    "activeAfterRelease": true,
+    "releaseIdempotent": true,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "loopOK": true,
+    "pauseOK": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 1
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "ab1cfbc10286c7cda7ac84f115b7ae1153b4eaddb123950044d7e26f4a4a63d5",
+        "bytes": 1218348,
+        "triangles": 20000
+      },
+      "/lod-2.glb": {
+        "hash": "dd04f0483dcb4c9b9544fe5b3fe5797e384931803a76e7d1c63980c57f6e1e1f",
+        "bytes": 477908,
+        "triangles": 7200
+      }
+    }
+  }
+}

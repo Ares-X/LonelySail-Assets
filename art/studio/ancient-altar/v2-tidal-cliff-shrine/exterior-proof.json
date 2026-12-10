@@ -1,0 +1,17 @@
+{
+  "alteredSourceVertices": 122883,
+  "maximumExteriorDisplacement": 0.1197508349855881,
+  "perCropFaceSamples": [
+    33235,
+    25925,
+    31784,
+    31944
+  ],
+  "nonPlanarIncidenceVetoes": 2394,
+  "foliageAtlasVetoes": 243,
+  "unchangedSubvolume": {
+    "localXForwardStarts": 0.317,
+    "sourceForwardArch": true
+  },
+  "uvPerCornerPreserved": true
+}

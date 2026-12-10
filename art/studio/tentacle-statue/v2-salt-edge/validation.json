@@ -1,0 +1,302 @@
+{
+  "source": {
+    "path": "art/studio/tentacle-statue/v1/model.glb",
+    "commit": "b270e3a6c52b9add60f51040ef9847a43adde294",
+    "sha256": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee",
+    "triangles": 37219,
+    "bytes": 5290864
+  },
+  "gameIntegration": false,
+  "geometry": [
+    {
+      "zeroArea": 0,
+      "sha256": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee",
+      "normal": false,
+      "bytes": 5290864,
+      "triangles": 37219,
+      "boundsMin": [
+        -0.26927319169044495,
+        -0.5001424551010132,
+        -0.2721632719039917
+      ],
+      "boundsMax": [
+        0.2694515287876129,
+        0.49983033537864685,
+        0.2704654335975647
+      ],
+      "protectedCount": 1332,
+      "exactProtectedRetained": 1332,
+      "footprintHits": 441,
+      "footprintSampleCount": 441,
+      "footVsOriginal": {
+        "common": 441,
+        "p95": 0.0,
+        "max": 0.0,
+        "over1cm": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "reliefSampleCount": 1248,
+      "reliefVsOriginal": {
+        "common": 1146,
+        "p95": 0.0,
+        "max": 0.0,
+        "over1cm": 0,
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    {
+      "zeroArea": 0,
+      "sha256": "0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79",
+      "normal": true,
+      "bytes": 2528500,
+      "triangles": 24000,
+      "boundsMin": [
+        -0.26927319169044495,
+        -0.5001424551010132,
+        -0.27214673161506653
+      ],
+      "boundsMax": [
+        0.2694122791290283,
+        0.49983033537864685,
+        0.27053821086883545
+      ],
+      "protectedCount": 1332,
+      "exactProtectedRetained": 1332,
+      "footprintHits": 441,
+      "footprintSampleCount": 441,
+      "footVsOriginal": {
+        "common": 441,
+        "p95": 1.9073486328125e-06,
+        "max": 5.3942203521728516e-06,
+        "over1cm": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "reliefSampleCount": 1248,
+      "reliefVsOriginal": {
+        "common": 1146,
+        "p95": 3.577768802642822e-05,
+        "max": 0.0002980232238769531,
+        "over1cm": 0,
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    {
+      "zeroArea": 0,
+      "sha256": "f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22",
+      "normal": true,
+      "bytes": 1065080,
+      "triangles": 9200,
+      "boundsMin": [
+        -0.26950302720069885,
+        -0.5001424551010132,
+        -0.272103875875473
+      ],
+      "boundsMax": [
+        0.2694076895713806,
+        0.4997851252555847,
+        0.2705184817314148
+      ],
+      "protectedCount": 1332,
+      "exactProtectedRetained": 1332,
+      "footprintHits": 441,
+      "footprintSampleCount": 441,
+      "footVsOriginal": {
+        "common": 441,
+        "p95": 1.9073486328125e-06,
+        "max": 5.3942203521728516e-06,
+        "over1cm": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "reliefSampleCount": 1248,
+      "reliefVsOriginal": {
+        "common": 1146,
+        "p95": 0.0007638558745384216,
+        "max": 0.0458034873008728,
+        "over1cm": 1,
+        "lost": 0,
+        "gained": 4
+      }
+    }
+  ],
+  "authoredMaterial": {
+    "coveredUVTexels": 1898493,
+    "renderedUVTriangles": 37215,
+    "authoredSaltTexels": 175053,
+    "selectedRainTexels": 52824,
+    "changedColorTexels": 281334,
+    "atlasPixels": 4194304,
+    "tintAlphaMax": 0.3142085373401642,
+    "sourceSha": "f2dfe32b4689632d763e9f879252e340a2a5af089f11c70ec9fdab0cb87dd3ee"
+  },
+  "browser": {
+    "metrics": {
+      "front": {
+        "near": {
+          "iou": 0.9999054051497437,
+          "meanRGBDelta": 4.543552435732486
+        },
+        "far": {
+          "iou": 0.9987709877476932,
+          "meanRGBDelta": 9.286242104133931
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "quarter": {
+        "near": {
+          "iou": 0.9999378664906218,
+          "meanRGBDelta": 3.862334656341507
+        },
+        "far": {
+          "iou": 0.9989597807776803,
+          "meanRGBDelta": 7.961650542021214
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "side": {
+        "near": {
+          "iou": 0.9999304126529679,
+          "meanRGBDelta": 3.285831692946003
+        },
+        "far": {
+          "iou": 0.9987680079483359,
+          "meanRGBDelta": 6.794285392170517
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "rear": {
+        "near": {
+          "iou": 0.999886490474659,
+          "meanRGBDelta": 2.248109536513222
+        },
+        "far": {
+          "iou": 0.9987237904369364,
+          "meanRGBDelta": 4.106357334645881
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "other": {
+        "near": {
+          "iou": 0.9999690706503669,
+          "meanRGBDelta": 3.7406313391018355
+        },
+        "far": {
+          "iou": 0.9990107121326882,
+          "meanRGBDelta": 7.747293526641807
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      },
+      "top": {
+        "near": {
+          "iou": 0.99991630098167,
+          "meanRGBDelta": 5.862933377976546
+        },
+        "far": {
+          "iou": 0.9989121599005404,
+          "meanRGBDelta": 9.805363746245257
+        },
+        "triangles": [
+          37219,
+          24000,
+          9200
+        ],
+        "calls": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "changed": {
+      "rim": 1958,
+      "trails": 4870,
+      "glyph": 0,
+      "crown": 0,
+      "rest": 0,
+      "paint": 6828
+    },
+    "shapeUnchanged": true,
+    "error": 0,
+    "abort": {
+      "preAbort": true,
+      "fetchedAbort": true
+    },
+    "independent": true,
+    "activeAfterRelease": true,
+    "release": {
+      "geom": 1,
+      "material": 1,
+      "textures": 3
+    },
+    "errors": [],
+    "assets": {
+      "/model.glb": {
+        "hash": "0b156f5a233806019aa26ebce83617d4dc097bfb004113c83b2a0f975e464e79",
+        "bytes": 2528500,
+        "triangles": 24000
+      },
+      "/lod-2.glb": {
+        "hash": "f5dbb8383be1ab79458fbc5144e4d1e8b7301285506feead0723572f3724ec22",
+        "bytes": 1065080,
+        "triangles": 9200
+      },
+      "/neutral.glb": {
+        "hash": "ac00729e877ec5852151854f6f31712d31363b049839f19ff795fa2ca90b94ac",
+        "bytes": 2517052,
+        "triangles": 24000
+      }
+    }
+  },
+  "browserEnvironment": "Chromium 158.0.8127.0 / Three r187 / ANGLE SwiftShader software WebGL2 at 768²",
+  "authoringVersions": "Blender 4.3.2 / glTF I/O 4.3.47 / Pillow 13.0.0",
+  "fullReproductionIdentical": true
+}

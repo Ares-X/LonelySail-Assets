@@ -1,0 +1,3 @@
+Independent full repeated build: identical bytes at both detail levels.
+53614a601894bee1acb30f280fed923cd21cc302e78c627d3ba6023b60f97c65  model.glb
+12bf19c7af353c7efb52a428b768cb7fb501dc4bb1a46bd8e42735cf6fcad64f  lod-2.glb
