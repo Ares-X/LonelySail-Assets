@@ -49,4 +49,4 @@ function checkOstWebP(bytes, url) {
   }
 }
 
-module.exports = {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP};
+module.exports = {trackIds,ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP};

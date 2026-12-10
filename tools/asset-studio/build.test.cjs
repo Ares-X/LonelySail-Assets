@@ -9,6 +9,8 @@ const {buildStudio,publishedDrafts}=require('../build-assets.cjs');
 const {glbJSON}=require('./asset-data.cjs');
 const {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP}=require('./ost-covers.cjs');
 const coverManifest=require('../../'+ostCoverManifest);
+const {ostTrackManifest,ostAudioPrefix,ostAudioFiles,checkOstMP3}=require('./ost-audio.cjs');
+const tracks=require('../../'+ostTrackManifest);
 test('Studio builds real catalog assets into an independent fingerprinted static site',async t=>{
   const directory=fs.mkdtempSync(path.join(os.tmpdir(),'lonelysail-studio-'));
   t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));
@@ -57,6 +59,17 @@ test('Studio builds real catalog assets into an independent fingerprinted static
     assert.equal(publication.files[cover.url],cover.sha256);
     assert.ok(headers.includes('/'+cover.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
     assert.ok(!JSON.stringify(manifest).includes(cover.url));
+  }
+  const audio=ostAudioFiles(tracks,require('../../objects.json'));
+  assert.equal(audio.length,14);
+  assert.deepEqual(Object.keys(publication.files).filter(url=>url.startsWith(ostAudioPrefix)),
+    audio.map(track=>track.url).sort());
+  for (const track of audio) {
+    const content=fs.readFileSync(path.join(directory,track.url));
+    assert.equal(content.length,track.bytes);
+    assert.equal(crypto.createHash('sha256').update(content).digest('hex'),track.sha256);
+    assert.ok(headers.includes('/'+track.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
+    assert.ok(!JSON.stringify(manifest).includes(track.url));
   }
   assert.ok(fs.existsSync(path.join(directory,'404.html')));
   const html=fs.readFileSync(path.join(directory,'index.html'),'utf8');
@@ -145,4 +158,25 @@ test('OST covers reject missing or mismatched WebP object metadata and invalid b
   assert.doesNotThrow(()=>checkOstWebP(webp,'test'));
   assert.throws(()=>checkOstWebP(webp.subarray(0,22),'test'),/Invalid WebP OST cover/);
   assert.throws(()=>checkOstWebP(Buffer.from('not a real image'),'test'),/Invalid WebP OST cover/);
+});
+
+
+test('the complete approved album publishes immutable audio without adding Studio or game entries',()=>{
+  const i=require('../../objects.json');
+  const a=ostAudioFiles(tracks,i);
+  assert.deepEqual(a.slice(0,3).map(x=>x.path.split('/').at(-1)),[
+    'Sail_On_Lone_Sail.mp3','Sail_On_Lone_Sail_Instrumental.mp3','The_Restless_Main.mp3']);
+  assert.equal(new Set(a.map(x=>x.sha256)).size,14);
+  assert.deepEqual(ostAudioFiles({...tracks,publish:false},i),[]);
+  assert.throws(()=>ostAudioFiles({...tracks,tracks:tracks.tracks.slice(1)},i),/OST album/);
+  for (const patch of [
+    t=>t[1].motif=t[1].id, t=>t[1].cover_id=t[1].id, t=>t[1].lyrics=[['not a vocal recording']],
+    t=>t[1].file='audio/unapproved.mp3',t=>t[1].sha256=t[0].sha256,
+  ]) {
+    const rows=structuredClone(tracks);patch(rows.tracks);
+    assert.throws(()=>ostAudioFiles(rows,i),/Invalid OST track/);
+  }
+  const missing=structuredClone(i);delete missing[a[1].path];
+  assert.throws(()=>ostAudioFiles(tracks,missing),/OST audio object/);
+  assert.throws(()=>checkOstMP3(Buffer.from('<html>404</html>'),'invalid'),/Invalid OST MP3/);
 });

@@ -299,10 +299,16 @@
     "bytes": 4297284,
     "mime": "audio/mpeg"
   },
-  "art/studio/soundtrack/v1-first-edition/audio/sail-on-lone-sail.mp3": {
+  "art/studio/soundtrack/v1-first-edition/audio/Sail_On_Lone_Sail.mp3": {
     "key": "sha256/0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca.mp3",
     "sha256": "0d979cea09adc031e621dd1c716bea6a99351bcac8aae29fc7b52d9910f026ca",
     "bytes": 4944720,
+    "mime": "audio/mpeg"
+  },
+  "art/studio/soundtrack/v1-first-edition/audio/Sail_On_Lone_Sail_Instrumental.mp3": {
+    "key": "sha256/1b9de323a237630ac5fe5b1e92d58db3d1603c1ad57fd293b5b6c2fb85a98559.mp3",
+    "sha256": "1b9de323a237630ac5fe5b1e92d58db3d1603c1ad57fd293b5b6c2fb85a98559",
+    "bytes": 5298288,
     "mime": "audio/mpeg"
   },
   "art/studio/soundtrack/v1-first-edition/audio/sails-against-the-horizon.mp3": {
@@ -353,7 +359,7 @@
     "bytes": 4245875,
     "mime": "audio/mpeg"
   },
-  "art/studio/soundtrack/v1-first-edition/audio/the-restless-main.mp3": {
+  "art/studio/soundtrack/v1-first-edition/audio/The_Restless_Main.mp3": {
     "key": "sha256/0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f.mp3",
     "sha256": "0292222ac4e55f9b588b231e5dbdc74fa78d6d41df572548a70876bf66cad18f",
     "bytes": 3466488,

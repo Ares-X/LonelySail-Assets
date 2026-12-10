@@ -8,6 +8,8 @@ const {assetPath,mediaURL,readReleases,hash,jsonBytes} = require('./asset-studio
 const {glbJSON,publishedDrafts,applyRecords} = require('./asset-studio/asset-data.cjs');
 const {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP} = require('./asset-studio/ost-covers.cjs');
 
+const {ostTrackManifest,ostAudioPrefix,ostAudioFiles,checkOstMP3} = require('./asset-studio/ost-audio.cjs');
+
 const root = path.resolve(__dirname,'..');
 const out = path.join(root,'dist-assets');
 const maxPagesSize = 25 * 1024 * 1024;
@@ -68,6 +70,10 @@ function publicationInputs() {
     archived.set(cover.sha256,cover);
     addMedia(cover.path,cover);
   }
+  for (const track of ostAudioFiles(readJSON(ostTrackManifest),index)) {
+    archived.set(track.sha256,track);
+    addMedia(track.path,track);
+  }
   return {assets,releases,paths,archived,media};
 }
 
@@ -97,6 +103,7 @@ async function buildStudio({directory = out} = {}) {
     if (data.length!==bytes || hash(data)!==sha256) throw Error('Publication media differs from its digest: '+url);
     if (url.endsWith('.glb')) glbJSON(data);
     if (url.startsWith(ostCoverPrefix)) checkOstWebP(data,url);
+    if (url.startsWith(ostAudioPrefix)) checkOstMP3(data,url);
     write(url,data,sha256);
   }
   for (const release of inputs.releases) write('releases/'+release.name,release.bytes);
@@ -111,9 +118,9 @@ async function buildStudio({directory = out} = {}) {
   write('index.html',Buffer.from(template.replace('STUDIO_ENTRY',relative(entry[0]))));
   write('404.html',Buffer.from('<!doctype html><meta charset="utf-8"><title>404</title><p>找不到这个文件。<a href="/">返回素材站</a></p>\n'));
   write('robots.txt',Buffer.from('User-agent: *\nDisallow: /\n'));
-  const immutableCovers = [...inputs.media.keys()].filter(url=>url.startsWith(ostCoverPrefix))
+  const immutableOST = [...inputs.media.keys()].filter(url=>url.startsWith(ostCoverPrefix)||url.startsWith(ostAudioPrefix))
     .map(url=>'/' + url + '\n  Cache-Control: public, max-age=31536000, immutable\n').join('');
-  write('_headers',Buffer.from('/\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex, nofollow\n/manifest.json\n  Cache-Control: no-cache\n/publication.json\n  Cache-Control: no-cache\n'+immutableCovers));
+  write('_headers',Buffer.from('/\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex, nofollow\n/manifest.json\n  Cache-Control: no-cache\n/publication.json\n  Cache-Control: no-cache\n'+immutableOST));
   const git=args=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
   const commit=process.env.GITHUB_SHA||git(['rev-parse','HEAD']);
   const manifest={commit,updatedAt:git(['show','-s','--format=%cI',commit]),assets:inputs.assets};
