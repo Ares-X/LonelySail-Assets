@@ -7,6 +7,8 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const {buildStudio,publishedDrafts}=require('../build-assets.cjs');
 const {glbJSON}=require('./asset-data.cjs');
+const {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP}=require('./ost-covers.cjs');
+const coverManifest=require('../../'+ostCoverManifest);
 test('Studio builds real catalog assets into an independent fingerprinted static site',async t=>{
   const directory=fs.mkdtempSync(path.join(os.tmpdir(),'lonelysail-studio-'));
   t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));
@@ -42,6 +44,19 @@ test('Studio builds real catalog assets into an independent fingerprinted static
       assert.equal(media.length,file.bytes);
       assert.equal(crypto.createHash('sha256').update(media).digest('hex'),file.sha256);
     }
+  }
+  const publication=JSON.parse(fs.readFileSync(path.join(directory,'publication.json'),'utf8'));
+  const covers=ostCoverFiles(coverManifest,require('../../objects.json'));
+  assert.deepEqual(Object.keys(publication.files).filter(url=>url.startsWith(ostCoverPrefix)),
+    covers.map(cover=>cover.url).sort());
+  const headers=fs.readFileSync(path.join(directory,'_headers'),'utf8');
+  for (const cover of covers) {
+    const bytes=fs.readFileSync(path.join(directory,cover.url));
+    assert.equal(bytes.length,cover.bytes);
+    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),cover.sha256);
+    assert.equal(publication.files[cover.url],cover.sha256);
+    assert.ok(headers.includes('/'+cover.url+'\n  Cache-Control: public, max-age=31536000, immutable\n'));
+    assert.ok(!JSON.stringify(manifest).includes(cover.url));
   }
   assert.ok(fs.existsSync(path.join(directory,'404.html')));
   const html=fs.readFileSync(path.join(directory,'index.html'),'utf8');
@@ -88,4 +103,46 @@ test('published version records join evidence, explicit LOD and reviews only for
   assert.equal(asset.lods[0].level,'lod-1');
   assert.equal(asset.reviews.length,1);
   assert.equal(paths.length,2);
+});
+
+const coverEntries=()=>[coverManifest.hero,...Object.values(coverManifest.tracks)];
+const indexedCovers=()=>Object.fromEntries(coverEntries().map(({path,sha256,bytes})=>
+  [path,{key:'sha256/'+sha256+'.webp',sha256,bytes,mime:'image/webp'}]));
+
+test('OST covers require the complete first edition and use full-hash public paths',()=>{
+  const covers=ostCoverFiles(coverManifest,indexedCovers());
+  assert.equal(covers.length,14);
+  assert.equal(covers[0].path,coverManifest.hero.path);
+  for (const cover of covers) {
+    assert.equal(cover.url,ostCoverPrefix+cover.sha256+'.webp');
+    assert.equal(cover.mime,'image/webp');
+  }
+  for (const invalid of [
+    ({tracks})=>delete tracks['the-quiet-latitude'],
+    ({tracks})=>tracks.extra=tracks['the-quiet-latitude'],
+    ({tracks})=>tracks['the-quiet-latitude'].sha256=coverManifest.hero.sha256,
+    ({hero})=>hero.path='assets/audio/album-hero.mp3'
+  ]) {
+    const bad=structuredClone(coverManifest);
+    invalid(bad);
+    assert.throws(()=>ostCoverFiles(bad,indexedCovers()),/OST cover/);
+  }
+});
+
+test('OST covers reject missing or mismatched WebP object metadata and invalid bytes',()=>{
+  for (const invalidate of [
+    (objects,path)=>delete objects[path],
+    (objects,path)=>objects[path].mime='image/png',
+    (objects,path)=>objects[path].sha256='0'.repeat(64),
+    (objects,path)=>objects[path].bytes++,
+    (objects,path)=>objects[path].key=objects[path].key.replace(/\.webp$/,'.jpg')
+  ]) {
+    const objects=indexedCovers();
+    invalidate(objects,coverManifest.hero.path);
+    assert.throws(()=>ostCoverFiles(coverManifest,objects),/mismatched OST cover object/);
+  }
+  const webp=Buffer.from('UklGRhwAAABXRUJQVlA4TA8AAAAvAAAAAAcQ0f/+ByKi/wEA','base64');
+  assert.doesNotThrow(()=>checkOstWebP(webp,'test'));
+  assert.throws(()=>checkOstWebP(webp.subarray(0,22),'test'),/Invalid WebP OST cover/);
+  assert.throws(()=>checkOstWebP(Buffer.from('not a real image'),'test'),/Invalid WebP OST cover/);
 });
