@@ -14,11 +14,15 @@
 
 输入是仓库已存在的 `art/studio/deep-sea-fish/v1/model.glb`（SHA-256 `aeb919dab6b6f11b9906e28c01911bce93200b85393c1410cd6b848ffe9ac99f`）；旧版保留，不重复提交高模，也没有引入新第三方模型或参考图。材质保留原始造型和配色，纹理降采样，近/远均按原始网格等比例减面。单连续网格不能按三角岛拆出鱼鳍，因此使用共享网格连续权重加独立鳍骨。
 
-在仓库根目录 `npm ci --ignore-scripts --no-audit --no-fund` 后，进入本文件所在目录执行（Blender 4.3.2、Three r187；Pillow 用于预览和打包，Chrome/Chromium 用于独立回归）：
+从独立素材仓根目录执行。输入 GLB 在本仓 `objects.json` 登记的私有 R2，不在当前 Git 树；`b270e3a6…` 是游戏验收基线，不是素材下载地址。首次恢复需要本仓的 R2 读取权限；原件已在本地且哈希匹配时，恢复命令会复用它。需要 Blender 4.3.2、Three r187；Pillow 用于预览和打包，Chrome/Chromium 用于独立回归。
 
 ```sh
+npm ci --ignore-scripts --no-audit --no-fund
+node tools/asset-objects.cjs restore art/studio/deep-sea-fish/v1/model.glb
+cd art/studio/deep-sea-fish/v2-swim
 mkdir -p work
-git show b270e3a6c52b9add60f51040ef9847a43adde294:art/studio/deep-sea-fish/v1/model.glb > work/source.glb
+cp ../v1/model.glb work/source.glb
+node --input-type=commonjs -e 'const fs=require("node:fs"), crypto=require("node:crypto"); const b=fs.readFileSync("work/source.glb"), m=JSON.parse(fs.readFileSync("metadata.json")).original_input; if(b.length!==m.bytes || crypto.createHash("sha256").update(b).digest("hex")!==m.sha256) throw Error("v1 model hash/size mismatch");'
 node source/unpack.mjs work/source.glb work/source-expanded.glb
 blender -t 3 -b --python-exit-code 1 --python source/build.py -- work/source-expanded.glb work/near.glb --triangles 24000 --texture-size 1024
 blender -t 3 -b --python-exit-code 1 --python source/build.py -- work/source-expanded.glb work/far.glb --triangles 7000 --texture-size 512
