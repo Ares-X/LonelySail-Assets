@@ -424,5 +424,10 @@
     "version": "v2-lockable-lid",
     "publish": false,
     "thumbnail": "art/studio/delivery-crate/v2-lockable-lid/preview.webp"
+  },
+  {
+    "assetId": "starter-sloop",
+    "version": "v3-prologue-wreck",
+    "publish": false
   }
 ]
