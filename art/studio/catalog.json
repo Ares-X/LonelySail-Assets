@@ -1881,5 +1881,17 @@
         "kind": "preview"
       }
     ]
+  },
+  {
+    "id": "starter-sloop",
+    "version": "v3-prologue-wreck",
+    "title": "序章破木船 · G3",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "issue": 677,
+    "description": "只作暴雨序章的开篇船候选，不是正式可获得的低级船。标准 GLB 自带旧木与甲板贴图，保留原网格、舵旋转节点和既有挂点。未切游戏默认。",
+    "model": "art/studio/starter-sloop/v3-prologue-wreck/model.glb",
+    "images": []
   }
 ]
