@@ -1361,6 +1361,36 @@
     "bytes": 375748,
     "mime": "model/gltf-binary"
   },
+  "art/studio/starter-sloop/v4-prologue-wreck/model.glb": {
+    "key": "sha256/e9d3cf2a837baf0c692647d28e589731455ec67749766fc783a8356e45796b5c.glb",
+    "sha256": "e9d3cf2a837baf0c692647d28e589731455ec67749766fc783a8356e45796b5c",
+    "bytes": 1044452,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-counted-rib.webp": {
+    "key": "sha256/0c9c294b87f6bfdd9e74ef8a738f125ad8077cb39a5f8263649220d834b0d34c.webp",
+    "sha256": "0c9c294b87f6bfdd9e74ef8a738f125ad8077cb39a5f8263649220d834b0d34c",
+    "bytes": 17690,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-deck-sandwich.webp": {
+    "key": "sha256/c7189400a019041bdf17897bbddb6e72c8a496d09540385951764fe2fc16071c.webp",
+    "sha256": "c7189400a019041bdf17897bbddb6e72c8a496d09540385951764fe2fc16071c",
+    "bytes": 32642,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-helm.webp": {
+    "key": "sha256/9d063534e58a758a2ce692aaebdcd091b69af38741417e877db7fbf1ea287d69.webp",
+    "sha256": "9d063534e58a758a2ce692aaebdcd091b69af38741417e877db7fbf1ea287d69",
+    "bytes": 39444,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-sheet.webp": {
+    "key": "sha256/619479fd31b4e12cb9baab9b14d040ffe71dbe98ff15ce268fbbf5d217e021b0.webp",
+    "sha256": "619479fd31b4e12cb9baab9b14d040ffe71dbe98ff15ce268fbbf5d217e021b0",
+    "bytes": 135970,
+    "mime": "image/webp"
+  },
   "art/studio/stone-monolith/v1/model.glb": {
     "key": "sha256/c8e8602933a90d50252ed13c3d6f0b9d063cea9c41eca7996adc72193c78ee69.glb",
     "sha256": "c8e8602933a90d50252ed13c3d6f0b9d063cea9c41eca7996adc72193c78ee69",
