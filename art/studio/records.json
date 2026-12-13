@@ -429,5 +429,11 @@
     "assetId": "starter-sloop",
     "version": "v3-prologue-wreck",
     "publish": false
+  },
+  {
+    "assetId": "starter-sloop",
+    "version": "v4-prologue-wreck",
+    "publish": false,
+    "thumbnail": "art/studio/starter-sloop/v4-prologue-wreck/preview-sheet.webp"
   }
 ]
