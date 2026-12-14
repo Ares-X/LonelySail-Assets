@@ -67,8 +67,16 @@ async function verify(deployment,full) {
       const local=fs.readFileSync(path.join(output,file));
       const start=Math.floor(local.length*0.60);
       const end=start+255;
-      const range=await fetch(new URL(file,base),{headers:{Range:'bytes='+start+'-'+end},
-        cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
+      // A fresh deployment serves static files before its range Worker is live; until then the
+      // audio route answers 404 without the Worker's marker header, so wait up to a minute for it.
+      let range;
+      for(let attempt=0;;attempt++){
+        range=await fetch(new URL(file,base),{headers:{Range:'bytes='+start+'-'+end},
+          cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
+        if(range.status!==404||range.headers.has('x-lonelysail-ost-range')||attempt===11)break;
+        await range.body?.cancel();
+        await new Promise(resolve=>setTimeout(resolve,5000));
+      }
       if (range.status!==206 || range.headers.get('content-range')!=='bytes '+start+'-'+end+'/'+local.length ||
           !range.headers.get('content-type')?.startsWith('audio/mpeg') ||
           !range.headers.get('cache-control')?.includes('immutable') ||
