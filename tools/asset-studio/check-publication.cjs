@@ -54,6 +54,15 @@ async function verify(deployment,full) {
   }
   checks.delete('index.html');
   checks.set('',state.files['index.html']);
+  // A fresh deployment serves static files before its audio Worker is live, and until then every
+  // OST audio path answers 404 without the Worker's marker header. Wait up to a minute for it once.
+  const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
+  for(let attempt=0;audio.length;attempt++){
+    const probe=await fetch(new URL(audio[0],base),{headers:{Range:'bytes=0-2'},cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
+    await probe.body?.cancel();
+    if(probe.headers.has('x-lonelysail-ost-range')||attempt===11)break;
+    await new Promise(resolve=>setTimeout(resolve,5000));
+  }
   const all=[...checks];
   for(let i=0;i<all.length;i+=4)
     await Promise.all(all.slice(i,i+4).map(async ([file,digest])=>{
@@ -61,22 +70,13 @@ async function verify(deployment,full) {
       if(await readFileHash(url)!==digest)throw Error('Published content differs: '+url);
     }));
   // Audio is streamed, so byte identity on a 200 is not enough: verify each CDN can serve a precise seek.
-  const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
   for(let i=0;i<audio.length;i+=4) {
     await Promise.all(audio.slice(i,i+4).map(async file=>{
       const local=fs.readFileSync(path.join(output,file));
       const start=Math.floor(local.length*0.60);
       const end=start+255;
-      // A fresh deployment serves static files before its range Worker is live; until then the
-      // audio route answers 404 without the Worker's marker header, so wait up to a minute for it.
-      let range;
-      for(let attempt=0;;attempt++){
-        range=await fetch(new URL(file,base),{headers:{Range:'bytes='+start+'-'+end},
-          cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
-        if(range.status!==404||range.headers.has('x-lonelysail-ost-range')||attempt===11)break;
-        await range.body?.cancel();
-        await new Promise(resolve=>setTimeout(resolve,5000));
-      }
+      const range=await fetch(new URL(file,base),{headers:{Range:'bytes='+start+'-'+end},
+        cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
       if (range.status!==206 || range.headers.get('content-range')!=='bytes '+start+'-'+end+'/'+local.length ||
           !range.headers.get('content-type')?.startsWith('audio/mpeg') ||
           !range.headers.get('cache-control')?.includes('immutable') ||
