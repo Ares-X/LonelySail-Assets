@@ -54,15 +54,18 @@ async function verify(deployment,full) {
   }
   checks.delete('index.html');
   checks.set('',state.files['index.html']);
-  // A fresh deployment serves static files before its audio Worker is live, and until then every
-  // OST audio path answers 404 without the Worker's marker header. Wait up to a minute for it once.
+  // On a fresh deployment each OST track reaches the audio Worker's asset store at its own time and
+  // answers 404 until then. Wait up to 90 seconds per track before checking content and seeks.
   const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
-  for(let attempt=0;audio.length;attempt++){
-    const probe=await fetch(new URL(audio[0],base),{headers:{Range:'bytes=0-2'},cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
-    await probe.body?.cancel();
-    if(probe.headers.has('x-lonelysail-ost-range')||attempt===11)break;
-    await new Promise(resolve=>setTimeout(resolve,5000));
-  }
+  await Promise.all(audio.map(async file=>{
+    for(let attempt=0;attempt<18;attempt++){
+      const probe=await fetch(new URL(file,base),{headers:{Range:'bytes=0-2'},cache:'no-store',redirect:'error',
+        signal:AbortSignal.timeout(20000)}).catch(()=>null);
+      await probe?.body?.cancel();
+      if(probe&&probe.status!==404)return;
+      await new Promise(resolve=>setTimeout(resolve,5000));
+    }
+  }));
   const all=[...checks];
   for(let i=0;i<all.length;i+=4)
     await Promise.all(all.slice(i,i+4).map(async ([file,digest])=>{
