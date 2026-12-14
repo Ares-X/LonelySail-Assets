@@ -7,7 +7,7 @@
 - `npm run asset:studio`：构建并在 http://127.0.0.1:4174/ 本地预览。
 - `npm run build:assets`：构建 dist-assets；`npm run check:assets` 校验真实文件、hash、manifest 和独立入口。
 - GitHub Actions 复用 Pages 项目 `lonelysail-assets` 和 `assets.lonelysail.app`，保持现有 Pages 生产标签 `release/next`。本仓从 `main` 独立构建，首次切换前用工作流的 preview 模式。在设置 `ASSET_STUDIO_DEPLOY_ENABLED=true` 前暂停旧仓发布。
-- 正式模型继续在 assets/catalog.json 登记，自动进入工作室「正式」分类，代表当前开发版资产库而非 main 已发布版本；不复制第二份记录。候选在 art/studio/catalog.json 维护，状态可为参考阶段、效果图、建模中、待审核、待集成。
+- 正式模型继续在 assets/catalog.json 登记，自动进入工作室「正式」分类，代表当前开发版资产库而非 main 已发布版本；不复制第二份记录。候选在 art/studio/catalog.json 维护，状态可为参考阶段、效果图、建模中、待审核、待集成、源文件、已停用。
 - 草稿记录使用稳定素材 id + 独立 version（小写字母、数字、连字符），另含 title/category/status/description，images 数组含 file/label，存在实际 GLB 时可加 model（art/studio/ 下的相对仓库路径）；可记录 author/license/source/issue。待集成必须有真实 GLB。同一正式 id 可有多个草稿版本，页面提供关联版本切换；版本 URL 如 ?asset=black-pearl--reference-01，原 ?asset=black-pearl 可解析当前匹配素材。正式版本由真实文件 SHA 标识。
 - 只有显式 `"publish": true` 的草稿才会进入公开素材站；缺失或 false 均不发布，也不复制其媒体。参考图可以独立发布。草稿/正式是游戏集成状态，不是权限；未公开媒体仅在私有 R2 或作者手中。索引与其他 Git 文本可公开访问。
 - 通过验收的候选先在本仓 assets/ 登记正式结果并发布锁定清单，再由游戏 PR 更新资产锁和接入代码，跑游戏回归；不以网页按钮直接改游戏状态。已采纳的候选版本可保留作对照，取消展示时设 publish:false。无需 Git submodule、后台写接口或持久素材分支。
