@@ -3,8 +3,8 @@
     "id": "black-pearl",
     "title": "黑珍珠号",
     "category": "vessels",
-    "status": "已停用",
-    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。现有游戏内程序化船只；新一代英雄资产待交付。下列是现有游戏画面，不是新模型或 AI 建模参考图。",
+    "status": "参考阶段",
+    "description": "现有游戏内程序化船只的画面参考。按 2026-12-13 定死的素材路线，新一代船只用 Three.js 几何代码生成，不交付 GLB。下列是现有游戏画面，不是新模型或 AI 建模参考图。",
     "images": [
       {
         "file": "assets/discover/pearl-dusk.webp",
@@ -33,7 +33,7 @@
       }
     ],
     "version": "reference-01",
-    "publish": false,
+    "publish": true,
     "issue": 271
   },
   {
