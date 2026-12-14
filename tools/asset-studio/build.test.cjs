@@ -18,9 +18,9 @@ test('Studio builds real catalog assets into an independent fingerprinted static
   const official=require('../../assets/catalog.json');
   assert.equal(manifest.assets.filter(a=>a.kind==='official').length,official.length);
   assert.ok(manifest.assets.filter(a=>a.kind==='official').every(a=>a.assetId===a.id&&a.version===a.model.sha256.slice(0,12)));
-  const pearl=manifest.assets.find(a=>a.assetId==='black-pearl'&&a.kind==='draft');
-  assert.ok(pearl.id.startsWith('black-pearl--'));
-  assert.ok(pearl.images.length || pearl.model);
+  const draft=manifest.assets.find(a=>a.kind==='draft');
+  assert.ok(draft.id.startsWith(draft.assetId+'--'));
+  assert.ok(draft.images.length || draft.model);
   for(const asset of manifest.assets)for(const file of [asset.model,asset.thumbnail,...asset.images,...asset.lods].filter(Boolean)){
     const bytes=fs.readFileSync(path.join(directory,file.url));
     assert.equal(bytes.length,file.bytes);
