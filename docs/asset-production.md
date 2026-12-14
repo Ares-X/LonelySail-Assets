@@ -118,7 +118,7 @@ art/studio/
 }
 ```
 
-- 可补充真实 author、license、source、issue。状态为「参考阶段」「效果图」「建模中」「待审核」「待集成」；待集成须有真实模型。图片 kind 为 reference/game/preview；实际游戏截图可补 commit。路径相对于仓库根目录。LOD 必须是真实可切换文件，注明实际差异（同拓扑但贴图/形变预算不同不宣称减面）。
+- 可补充真实 author、license、source、issue。状态为「参考阶段」「效果图」「建模中」「待审核」「待集成」「源文件」「已停用」；待集成须有真实模型。「源文件」是只作重新处理来源的原件，「已停用」是按定死素材路线或因重复而停止开发的版本，二者都设 publish:false，并在描述开头写明原因；存储中的媒体不删除。图片 kind 为 reference/game/preview；实际游戏截图可补 commit。路径相对于仓库根目录。LOD 必须是真实可切换文件，注明实际差异（同拓扑但贴图/形变预算不同不宣称减面）。
 - `publish: true` 才发布到工作室；默认 false，先核实展示许可。网页仅恢复并打包已公开的草稿媒体。索引、描述、源码和其他 Git 元数据均可公开浏览。
 - `records.json` 按 assetId + version 记录版本证据和 reviews。正式 version 为实际 GLB SHA-256 前 12 位；公开评审逐条设 publish:true，公开媒体记录也需 publish:true。不能把旧版验收写成新版实测。
 
