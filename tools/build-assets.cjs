@@ -5,7 +5,7 @@ const {execFileSync} = require('node:child_process');
 const {buildSync} = require('esbuild');
 const {readObjectIndex,restoreObjects,restoreBlobs} = require('./asset-objects.cjs');
 const {assetPath,mediaURL,readReleases,hash,jsonBytes} = require('./asset-studio/release.cjs');
-const {glbJSON,publishedDrafts,applyRecords} = require('./asset-studio/asset-data.cjs');
+const {glbJSON,assertDefaultSceneDrawable,publishedDrafts,applyRecords} = require('./asset-studio/asset-data.cjs');
 const {ostCoverManifest,ostCoverPrefix,ostCoverFiles,checkOstWebP} = require('./asset-studio/ost-covers.cjs');
 
 const {ostTrackManifest,ostAudioPrefix,ostAudioFiles,checkOstMP3} = require('./asset-studio/ost-audio.cjs');
@@ -88,6 +88,7 @@ async function prepareAssets(inputs = publicationInputs()) {
 async function buildStudio({directory = out} = {}) {
   const inputs=publicationInputs();
   await prepareAssets(inputs);
+  const currentModels=new Set(inputs.assets.flatMap(asset=>[asset.model,...asset.lods].filter(Boolean).map(model=>model.url)));
   fs.rmSync(directory,{recursive:true,force:true});
   fs.mkdirSync(directory,{recursive:true});
   const files=new Map();
@@ -101,7 +102,10 @@ async function buildStudio({directory = out} = {}) {
     const source=textFile||'.cache/asset-blobs/'+sha256;
     const data=fs.readFileSync(path.join(root,source));
     if (data.length!==bytes || hash(data)!==sha256) throw Error('Publication media differs from its digest: '+url);
-    if (url.endsWith('.glb')) glbJSON(data);
+    if (url.endsWith('.glb')) {
+      const model=glbJSON(data);
+      if(currentModels.has(url))assertDefaultSceneDrawable(model,url);
+    }
     if (url.startsWith(ostCoverPrefix)) checkOstWebP(data,url);
     if (url.startsWith(ostAudioPrefix)) checkOstMP3(data,url);
     write(url,data,sha256);
