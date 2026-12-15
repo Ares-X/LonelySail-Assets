@@ -60,3 +60,11 @@ Sebastian Platen 的 Stone Fire Pit 以近乎原始尺度放在营地火位。�
 | --- | --- | --- |
 | 值更砂漏 | 舱内计时或轮值陈设。两组材质，约 7,544 面，有独立玻璃，适合近景。 | [Grab3D Hourglass · CC0](https://grab3d.com/models/props/hourglass/) |
 | 梁秤 | 钱庄柜台上的银币秤。932 面、111 KB，已拆出横梁、抽屉和两侧秤盘上的砝码。采用 GLB 时记录作者和署名。 | [Polyfork Gold Balance Scale · CC BY 4.0](https://polyfork.dev/asset/gold-balance-scale-66497b) |
+
+## 港镇木构与栈桥
+
+[Weathered Brown Planks](https://polyhaven.com/a/weathered_brown_planks) · Poly Haven · CC0。摄影 Dimitrios Savva，处理 Rico Cilliers。沿用 V6 的 1K JPEG 原件，未转码。漫反射按 sRGB 解码，OpenGL 切线法线和粗糙度按线性数据读取。
+
+- [assets/harbour/wood-diff.jpg](https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg) · SHA-256 `94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29`
+- [assets/harbour/wood-nor_gl.jpg](https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg) · SHA-256 `8d38f02f121c0e58eaedc19cd668faea21381ae3ff4d5332cd90de75e6683393`
+- [assets/harbour/wood-rough.jpg](https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_rough_1k.jpg) · SHA-256 `b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9`
