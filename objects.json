@@ -2062,5 +2062,23 @@
     "sha256": "85777e0fc21ed93027c441512aab8bcb21c0bbcb6c5da7afd0c76e99c59570d9",
     "bytes": 58174,
     "mime": "image/webp"
+  },
+  "assets/harbour/wood-diff.jpg": {
+    "key": "sha256/94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29.jpg",
+    "sha256": "94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29",
+    "bytes": 226049,
+    "mime": "image/jpeg"
+  },
+  "assets/harbour/wood-nor_gl.jpg": {
+    "key": "sha256/8d38f02f121c0e58eaedc19cd668faea21381ae3ff4d5332cd90de75e6683393.jpg",
+    "sha256": "8d38f02f121c0e58eaedc19cd668faea21381ae3ff4d5332cd90de75e6683393",
+    "bytes": 223250,
+    "mime": "image/jpeg"
+  },
+  "assets/harbour/wood-rough.jpg": {
+    "key": "sha256/b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9.jpg",
+    "sha256": "b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9",
+    "bytes": 234672,
+    "mime": "image/jpeg"
   }
 }
