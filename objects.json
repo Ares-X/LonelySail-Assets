@@ -2080,5 +2080,17 @@
     "sha256": "b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9",
     "bytes": 234672,
     "mime": "image/jpeg"
+  },
+  "art/studio/starter-sloop/v3-prologue-wreck/authoring-source.blend": {
+    "key": "sha256/0387f394027ef1e5c582a88942877faa26c0555873db7c9b0f85367db53134b9.blend",
+    "sha256": "0387f394027ef1e5c582a88942877faa26c0555873db7c9b0f85367db53134b9",
+    "bytes": 3310128,
+    "mime": "application/octet-stream"
+  },
+  "art/studio/starter-sloop/v3-prologue-wreck/model.glb": {
+    "key": "sha256/e3350d5e7b65cf5ae7e330de6a9923ba59fb046b327415fc9365e9f9d61e9b00.glb",
+    "sha256": "e3350d5e7b65cf5ae7e330de6a9923ba59fb046b327415fc9365e9f9d61e9b00",
+    "bytes": 375748,
+    "mime": "model/gltf-binary"
   }
 }
