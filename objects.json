@@ -2080,5 +2080,47 @@
     "sha256": "b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9",
     "bytes": 234672,
     "mime": "image/jpeg"
+  },
+  "art/studio/starter-sloop/v3-prologue-wreck/authoring-source.blend": {
+    "key": "sha256/0387f394027ef1e5c582a88942877faa26c0555873db7c9b0f85367db53134b9.blend",
+    "sha256": "0387f394027ef1e5c582a88942877faa26c0555873db7c9b0f85367db53134b9",
+    "bytes": 3310128,
+    "mime": "application/octet-stream"
+  },
+  "art/studio/starter-sloop/v3-prologue-wreck/model.glb": {
+    "key": "sha256/e3350d5e7b65cf5ae7e330de6a9923ba59fb046b327415fc9365e9f9d61e9b00.glb",
+    "sha256": "e3350d5e7b65cf5ae7e330de6a9923ba59fb046b327415fc9365e9f9d61e9b00",
+    "bytes": 375748,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/model.glb": {
+    "key": "sha256/e9d3cf2a837baf0c692647d28e589731455ec67749766fc783a8356e45796b5c.glb",
+    "sha256": "e9d3cf2a837baf0c692647d28e589731455ec67749766fc783a8356e45796b5c",
+    "bytes": 1044452,
+    "mime": "model/gltf-binary"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-counted-rib.webp": {
+    "key": "sha256/0c9c294b87f6bfdd9e74ef8a738f125ad8077cb39a5f8263649220d834b0d34c.webp",
+    "sha256": "0c9c294b87f6bfdd9e74ef8a738f125ad8077cb39a5f8263649220d834b0d34c",
+    "bytes": 17690,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-deck-sandwich.webp": {
+    "key": "sha256/c7189400a019041bdf17897bbddb6e72c8a496d09540385951764fe2fc16071c.webp",
+    "sha256": "c7189400a019041bdf17897bbddb6e72c8a496d09540385951764fe2fc16071c",
+    "bytes": 32642,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-helm.webp": {
+    "key": "sha256/9d063534e58a758a2ce692aaebdcd091b69af38741417e877db7fbf1ea287d69.webp",
+    "sha256": "9d063534e58a758a2ce692aaebdcd091b69af38741417e877db7fbf1ea287d69",
+    "bytes": 39444,
+    "mime": "image/webp"
+  },
+  "art/studio/starter-sloop/v4-prologue-wreck/preview-sheet.webp": {
+    "key": "sha256/619479fd31b4e12cb9baab9b14d040ffe71dbe98ff15ce268fbbf5d217e021b0.webp",
+    "sha256": "619479fd31b4e12cb9baab9b14d040ffe71dbe98ff15ce268fbbf5d217e021b0",
+    "bytes": 135970,
+    "mime": "image/webp"
   }
 }

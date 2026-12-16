@@ -1881,5 +1881,50 @@
         "kind": "preview"
       }
     ]
+  },
+  {
+    "id": "starter-sloop",
+    "version": "v3-prologue-wreck",
+    "title": "序章破木船 · G3",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "issue": 677,
+    "description": "只作暴雨序章的开篇船候选，不是正式可获得的低级船。标准 GLB 自带旧木与甲板贴图，保留原网格、舵旋转节点和既有挂点。未切游戏默认。",
+    "model": "art/studio/starter-sloop/v3-prologue-wreck/model.glb",
+    "images": []
+  },
+  {
+    "id": "starter-sloop",
+    "version": "v4-prologue-wreck",
+    "title": "序章破木船 · G4",
+    "category": "vessels",
+    "status": "待审核",
+    "publish": false,
+    "issue": 677,
+    "description": "G3 船壳补齐混合方案八件：按船体公式重建的搭接外板、船舱、桅与斜桁/下桁、滑动舱盖与艏部夹层储物盖、艉灯罩、船肋（含四组计数刻痕）与旧榆木底板。材质按游戏船体材质编号导出，不带贴图。未切游戏默认。",
+    "model": "art/studio/starter-sloop/v4-prologue-wreck/model.glb",
+    "images": [
+      {
+        "file": "art/studio/starter-sloop/v4-prologue-wreck/preview-sheet.webp",
+        "label": "Blender 几何预览（非游戏画面）",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v4-prologue-wreck/preview-helm.webp",
+        "label": "艉部、舵与艉灯",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v4-prologue-wreck/preview-deck-sandwich.webp",
+        "label": "艏部夹层储物盖打开",
+        "kind": "preview"
+      },
+      {
+        "file": "art/studio/starter-sloop/v4-prologue-wreck/preview-counted-rib.webp",
+        "label": "船肋四组计数刻痕",
+        "kind": "preview"
+      }
+    ]
   }
 ]
