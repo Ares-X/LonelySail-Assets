@@ -1,7 +1,7 @@
 'use strict';
 
 const token = /^[a-z0-9][a-z0-9-]*$/;
-const draftStates = ['参考阶段','效果图','建模中','待审核','待集成'];
+const draftStates = ['参考阶段','效果图','建模中','待审核','待集成','源文件','已停用'];
 const reviewStates = ['通过','需修改','不通过','备注'];
 const draftModelPath = /^art\/studio\/[\w./-]+\.glb$/i;
 const modelPath = /^assets\/[\w./-]+\.glb$/i;

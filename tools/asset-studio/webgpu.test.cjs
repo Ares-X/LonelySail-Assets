@@ -115,7 +115,7 @@ test('real WebGPU gallery thumbnail, model inspection, comparison, LOD and snaps
   await page.locator('#play').click();
   assert.equal(await page.locator('#play').getAttribute('aria-pressed'),'true');
   // This published candidate requires EXT_meshopt_compression.
-  await page.goto('http://127.0.0.1:4174/?asset=gothic-church--v1');
+  await page.goto('http://127.0.0.1:4174/?asset=ritual-statue--v1');
   await page.waitForFunction(()=>document.querySelector('#hero').naturalWidth>0);
   await page.locator('#show-model').click();
   await page.locator('#model-controls').waitFor({state:'visible'});

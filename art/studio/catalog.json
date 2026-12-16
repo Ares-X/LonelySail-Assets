@@ -4,7 +4,7 @@
     "title": "黑珍珠号",
     "category": "vessels",
     "status": "参考阶段",
-    "description": "现有游戏内程序化船只；新一代英雄资产待交付。下列是现有游戏画面，不是新模型或 AI 建模参考图。",
+    "description": "现有游戏内程序化船只的画面参考。按 2026-12-13 定死的素材路线，新一代船只用 Three.js 几何代码生成，不交付 GLB。下列是现有游戏画面，不是新模型或 AI 建模参考图。",
     "images": [
       {
         "file": "assets/discover/pearl-dusk.webp",
@@ -87,9 +87,9 @@
     "version": "v1",
     "title": "海怪",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1000044 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1000044 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/kraken/v1/model.glb",
     "images": [
       {
@@ -104,9 +104,9 @@
     "version": "v1",
     "title": "三帆船",
     "category": "vessels",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。931450 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。候选，未接入。931450 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/three-mast-ship/v1/model.glb",
     "images": [
       {
@@ -121,9 +121,9 @@
     "version": "v1",
     "title": "二帆船",
     "category": "vessels",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1000312 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。候选，未接入。1000312 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/two-mast-ship/v1/model.glb",
     "images": [
       {
@@ -138,9 +138,9 @@
     "version": "v1",
     "title": "克苏鲁",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。764252 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。764252 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/cthulhu/v1/model.glb",
     "images": [
       {
@@ -155,9 +155,9 @@
     "version": "v1",
     "title": "古老祭坛",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。965038 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。965038 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/ancient-altar/v1/model.glb",
     "images": [
       {
@@ -172,9 +172,9 @@
     "version": "v1",
     "title": "哥特教堂",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。9887 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。候选，未接入。9887 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/gothic-church/v1/model.glb",
     "images": [
       {
@@ -189,9 +189,9 @@
     "version": "v1",
     "title": "头骨",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1001262 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1001262 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/skull/v1/model.glb",
     "images": [
       {
@@ -206,9 +206,9 @@
     "version": "v1",
     "title": "对称巨鲸",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。112170 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：与座头鲸重复，保留已能游动的座头鲸。候选，未接入。112170 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/symmetrical-whale/v1/model.glb",
     "images": [
       {
@@ -223,9 +223,9 @@
     "version": "v1",
     "title": "小克苏鲁雕像",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1465596 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1465596 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/cthulhu-statue/v1/model.glb",
     "images": [
       {
@@ -240,9 +240,9 @@
     "version": "v1",
     "title": "尖刺触须海怪",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。804218 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。804218 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/spiked-tentacle-monster/v1/model.glb",
     "images": [
       {
@@ -257,9 +257,9 @@
     "version": "v1",
     "title": "深海鱼",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1955296 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1955296 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/deep-sea-fish/v1/model.glb",
     "images": [
       {
@@ -274,9 +274,9 @@
     "version": "v1",
     "title": "木栈桥",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1980032 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。候选，未接入。1980032 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/wooden-pier/v1/model.glb",
     "images": [
       {
@@ -291,9 +291,9 @@
     "version": "v1",
     "title": "海盗船",
     "category": "vessels",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1000034 三角面，最长边约 1 米，无骨骼。 没有贴图。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。候选，未接入。1000034 三角面，最长边约 1 米，无骨骼。 没有贴图。",
     "model": "art/studio/pirate-ship/v1/model.glb",
     "images": [
       {
@@ -308,9 +308,9 @@
     "version": "v1",
     "title": "煤油灯",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。11316 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。候选，未接入。11316 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/oil-lantern/v1/model.glb",
     "images": [
       {
@@ -325,9 +325,9 @@
     "version": "v1",
     "title": "独眼触须异形",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。11986 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。11986 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/one-eyed-aberration/v1/model.glb",
     "images": [
       {
@@ -342,9 +342,9 @@
     "version": "v1",
     "title": "石庙废墟",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。939048 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。939048 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/stone-temple-ruins/v1/model.glb",
     "images": [
       {
@@ -359,9 +359,9 @@
     "version": "v1",
     "title": "石木码头",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。257642 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。候选，未接入。257642 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/stone-wood-dock/v1/model.glb",
     "images": [
       {
@@ -376,9 +376,9 @@
     "version": "v1",
     "title": "石碑",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1000098 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1000098 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/stone-monolith/v1/model.glb",
     "images": [
       {
@@ -393,9 +393,9 @@
     "version": "v1",
     "title": "破灯塔",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。935100 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。候选，未接入。935100 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/ruined-lighthouse/v1/model.glb",
     "images": [
       {
@@ -427,9 +427,9 @@
     "version": "v1",
     "title": "答贡",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1000030 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1000030 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/dagon/v1/model.glb",
     "images": [
       {
@@ -444,9 +444,9 @@
     "version": "v1",
     "title": "答贡雕像",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。10736 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：与大衮 v2-tideworn-idol 神像重复。候选，未接入。10736 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/dagon-statue/v1/model.glb",
     "images": [
       {
@@ -461,9 +461,9 @@
     "version": "v1",
     "title": "罗盘",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。79978 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。候选，未接入。79978 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/compass/v1/model.glb",
     "images": [
       {
@@ -478,9 +478,9 @@
     "version": "v1",
     "title": "藤壶",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。989908 三角面，最长边约 1 米，无骨骼。 没有贴图。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。989908 三角面，最长边约 1 米，无骨骼。 没有贴图。",
     "model": "art/studio/barnacles/v1/model.glb",
     "images": [
       {
@@ -495,9 +495,9 @@
     "version": "v1",
     "title": "触须石像",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。37219 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。37219 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/tentacle-statue/v1/model.glb",
     "images": [
       {
@@ -512,9 +512,9 @@
     "version": "v1",
     "title": "遗忘废墟",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。1851812 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。1851812 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/forgotten-ruins/v1/model.glb",
     "images": [
       {
@@ -529,9 +529,9 @@
     "version": "v1",
     "title": "铜船灯",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。10340 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。候选，未接入。10340 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/copper-lantern/v1/model.glb",
     "images": [
       {
@@ -546,9 +546,9 @@
     "version": "v1",
     "title": "座头鲸",
     "category": "creatures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。18960 三角面，最长边约 1 米，无骨骼。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。18960 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/humpback-whale/v1/model.glb",
     "images": [
       {
@@ -563,9 +563,9 @@
     "version": "v1",
     "title": "海堡",
     "category": "structures",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。44140 三角面，最长边约 1 米，无骨骼。没有贴图。",
+    "status": "源文件",
+    "publish": false,
+    "description": "源文件：原始高面数版本，只作重新处理的来源，不再维护或展示。候选，未接入。44140 三角面，最长边约 1 米，无骨骼。没有贴图。",
     "model": "art/studio/sea-castle/v1/model.glb",
     "images": [
       {
@@ -580,9 +580,9 @@
     "version": "v1",
     "title": "六分仪",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。23156 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。候选，未接入。23156 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/sextant/v1/model.glb",
     "images": [
       {
@@ -597,9 +597,9 @@
     "version": "v1",
     "title": "宝箱",
     "category": "props",
-    "status": "待审核",
-    "publish": true,
-    "description": "候选，未接入。98762 三角面，最长边约 1 米，无骨骼。",
+    "status": "已停用",
+    "publish": false,
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。候选，未接入。98762 三角面，最长边约 1 米，无骨骼。",
     "model": "art/studio/treasure-chest/v1/model.glb",
     "images": [
       {
@@ -686,10 +686,10 @@
     "version": "v1-weathered",
     "title": "开局破帆小船",
     "category": "vessels",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
     "issue": 445,
-    "description": "作者原小船的开局做旧候选。贯通裂帆、手缝补片、实装补板、独立换色和装卸旧桶；用当前项目加载器完成本地测试，尚未替换游戏开局船。",
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。作者原小船的开局做旧候选。贯通裂帆、手缝补片、实装补板、独立换色和装卸旧桶；用当前项目加载器完成本地测试，尚未替换游戏开局船。",
     "model": "art/studio/starter-sloop/v1-weathered/model.glb",
     "images": [
       {
@@ -729,10 +729,10 @@
     "version": "v2-canvas-repairs",
     "title": "开局破帆小船 · 补布随风修复",
     "category": "vessels",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
     "issue": 445,
-    "description": "沿用 v1 破帆和旧木外观。只修补布及针脚的双向受风形态，原主帆、破口、毛边和船体不变；不替换游戏开局船。",
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。沿用 v1 破帆和旧木外观。只修补布及针脚的双向受风形态，原主帆、破口、毛边和船体不变；不替换游戏开局船。",
     "model": "art/studio/starter-sloop/v2-canvas-repairs/model.glb",
     "images": [
       {
@@ -757,9 +757,9 @@
     "version": "v2-storm-wick",
     "title": "暴风油灯 · 可控灯芯",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "暗青铜、烟熏玻璃、实体灯芯与受控点亮。默认熄灭，解除 Meshopt 依赖，独立同光照及游戏装载器验证通过，未接入游戏。",
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。暗青铜、烟熏玻璃、实体灯芯与受控点亮。默认熄灭，解除 Meshopt 依赖，独立同光照及游戏装载器验证通过，未接入游戏。",
     "model": "art/studio/oil-lantern/v2-storm-wick/model.glb",
     "images": [
       {
@@ -867,9 +867,9 @@
     "version": "v2-tideweather",
     "title": "潮蚀木栈桥",
     "category": "structures",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "端架镂空、双悬链绳栏和闭合悬灯吊环的旧木栈桥。8354 面、1 个图元，实际装载与通行净空验证通过；未接入地图。",
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。端架镂空、双悬链绳栏和闭合悬灯吊环的旧木栈桥。8354 面、1 个图元，实际装载与通行净空验证通过；未接入地图。",
     "model": "art/studio/wooden-pier/v2-tideweather/model.glb",
     "images": [
       {
@@ -1042,10 +1042,10 @@
     "id": "compass",
     "version": "v2-weathered-bearing",
     "title": "风蚀铜罗盘 · 独立指针",
-    "status": "待审核",
+    "status": "已停用",
     "category": "props",
     "publish": false,
-    "description": "实体舱内航具，旧铜盒、氧化盖、清晰读数和有实际轴心的独立针。接受外部盘面读数，不替代 HUD 或导航。",
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。实体舱内航具，旧铜盒、氧化盖、清晰读数和有实际轴心的独立针。接受外部盘面读数，不替代 HUD 或导航。",
     "model": "art/studio/compass/v2-weathered-bearing/model.glb",
     "images": [
       {
@@ -1085,9 +1085,9 @@
     "version": "v2-compact-static",
     "title": "六分仪 · 保真轻量静态版",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保留原 23,156 面完整几何，仅压三张贴图。观测筒会干涉拟议指数臂，保持静态装饰；不接入导航，不把现有数字当真实角度。",
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。保留原 23,156 面完整几何，仅压三张贴图。观测筒会干涉拟议指数臂，保持静态装饰；不接入导航，不把现有数字当真实角度。",
     "model": "art/studio/sextant/v2-compact-static/model.glb",
     "images": [
       {
@@ -1117,9 +1117,9 @@
     "version": "v2-saltworn-static",
     "title": "宝箱 · 盐蚀船用静态版",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "封闭船用静态陈设，保留拱盖、锁扣及铆钉；盐蚀近景及远景两个档位。不带开箱动作或玩法。",
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。封闭船用静态陈设，保留拱盖、锁扣及铆钉；盐蚀近景及远景两个档位。不带开箱动作或玩法。",
     "model": "art/studio/treasure-chest/v2-saltworn-static/model.glb",
     "lods": [
       {
@@ -1150,9 +1150,9 @@
     "version": "v2-dormant-coast-tower",
     "title": "断潮哨塔 · 静态破灯塔",
     "category": "structures",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "原剥落灰泥、露砖、真窗洞和碎石保留。阴湿盐痕和不透光死灯房，只做静态远岸废弃塔，不替换灯岬或引航。",
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。原剥落灰泥、露砖、真窗洞和碎石保留。阴湿盐痕和不透光死灯房，只做静态远岸废弃塔，不替换灯岬或引航。",
     "model": "art/studio/ruined-lighthouse/v2-dormant-coast-tower/model.glb",
     "images": [
       {
@@ -1274,9 +1274,9 @@
     "version": "v2-weathered-slate",
     "title": "哥特教堂 · 岸雾礼拜堂",
     "category": "structures",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "冷灰湿板岩和斑驳盐石的静态礼拜堂。保留原窗拱、近远两档和墙脚锚；不是可进入建筑或正式地标。",
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。冷灰湿板岩和斑驳盐石的静态礼拜堂。保留原窗拱、近远两档和墙脚锚；不是可进入建筑或正式地标。",
     "model": "art/studio/gothic-church/v2-weathered-slate/model.glb",
     "images": [
       {
@@ -1388,9 +1388,9 @@
     "version": "v2-fore-ensign",
     "title": "二帆船 · 前桅旗",
     "category": "vessels",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "原有旗布独立，实绑索保留前缘，可按表观风摆动或单独改色，非白鹭或黑珍珠替换。",
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。原有旗布独立，实绑索保留前缘，可按表观风摆动或单独改色，非白鹭或黑珍珠替换。",
     "model": "art/studio/two-mast-ship/v2-fore-ensign/model.glb",
     "images": [
       {
@@ -1425,9 +1425,9 @@
     "version": "v2-glide-trim",
     "title": "对称巨鲸 · 滑行配平",
     "category": "creatures",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保留原蓝鲸轮廓和喉褶，尾鳍和两侧胸鳍独立调整滑行姿态。不是座头鲸游动或游戏浮力。",
+    "description": "已停用：与座头鲸重复，保留已能游动的座头鲸。保留原蓝鲸轮廓和喉褶，尾鳍和两侧胸鳍独立调整滑行姿态。不是座头鲸游动或游戏浮力。",
     "model": "art/studio/symmetrical-whale/v2-glide-trim/model.glb",
     "images": [
       {
@@ -1458,9 +1458,9 @@
     "version": "v2-brine-pile-landing",
     "title": "石木码头 · 盐潮登陆台",
     "category": "structures",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "真实石脚的 L 形旧木登陆台。复原灰色占位木板材质，保留原支撑和窄缝；不是可行走碰撞体。",
+    "description": "已停用：码头、灯塔、建筑属于硬表面，按素材路线由代码生成；岸上城镇走 World Kit（LonelySail#831）。真实石脚的 L 形旧木登陆台。复原灰色占位木板材质，保留原支撑和窄缝；不是可行走碰撞体。",
     "model": "art/studio/stone-wood-dock/v2-brine-pile-landing/model.glb",
     "images": [
       {
@@ -1630,9 +1630,9 @@
     "version": "v2-bail-mount",
     "title": "铜船灯 · 固定挂架",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保留原八角灯体和铜锈；附独立可拆的挂架源码，不是可点亮油灯替换。",
+    "description": "已停用：硬表面道具按素材路线由代码生成：罗盘是矢量 HUD，船灯是代码生成的船部件，舱内灯已有正式素材。保留原八角灯体和铜锈；附独立可拆的挂架源码，不是可点亮油灯替换。",
     "model": "art/studio/copper-lantern/v2-bail-mount/model.glb",
     "images": [
       {
@@ -1657,9 +1657,9 @@
     "version": "v2-static-exterior",
     "title": "浅帆三桅船 · 远景外观",
     "category": "vessels",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保持原浅色帆、桅杆和船壳轮廓，只作为远景静态船型；不含操帆、碰撞或可通行甲板。",
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。保持原浅色帆、桅杆和船壳轮廓，只作为远景静态船型；不含操帆、碰撞或可通行甲板。",
     "model": "art/studio/three-mast-ship/v2-static-exterior/model.glb",
     "images": [
       {
@@ -1684,9 +1684,9 @@
     "version": "v3-seated-pennant",
     "title": "浅帆三桅船 · 尾旗杆试装",
     "category": "vessels",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "在原船尾栏木上实装短旗杆与三道绑绳，保留原金尾旗、浅帆和船壳。静态外观候选；没有改原版本或接入游戏。",
+    "description": "已停用：船只按 2026-12-13 定死的素材路线改由 Three.js 几何代码生成，不再接收船只 GLB。在原船尾栏木上实装短旗杆与三道绑绳，保留原金尾旗、浅帆和船壳。静态外观候选；没有改原版本或接入游戏。",
     "model": "art/studio/three-mast-ship/v3-seated-pennant/model.glb",
     "images": [
       {
@@ -1706,9 +1706,9 @@
     "version": "v2-optional-lift",
     "title": "绳柄船箱 · 可抬取箱盖",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "原港口船箱的可抬取候选。保留原箱身，盖底加贴合支承。通过港口货具模块与邻件检测，未替换游戏素材。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。原港口船箱的可抬取候选。保留原箱身，盖底加贴合支承。通过港口货具模块与邻件检测，未替换游戏素材。",
     "author": "James Ray Cock / Jurita Burger",
     "license": "CC0-1.0",
     "source": "https://polyhaven.com/a/wooden_crate_02",
@@ -1731,9 +1731,9 @@
     "version": "v2-pouch-motion",
     "title": "港口抄网 · 可下垂的网袋",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "原版弯木和麻绳抄网的独立形变候选；原静止外观保留。尚未替换起航港或玩家实际抄网。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。原版弯木和麻绳抄网的独立形变候选；原静止外观保留。尚未替换起航港或玩家实际抄网。",
     "author": "Tevy",
     "license": "CC0-1.0",
     "source": "https://tevy.dev/models/fishing-landing-net",
@@ -1776,9 +1776,9 @@
     "version": "v2-linked-latch",
     "title": "起航港交接箱 · 先解扣再开盖",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保留原贴图和三件模型。铜扣先向外让开，再开盖，尚未接入游戏交互。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。保留原贴图和三件模型。铜扣先向外让开，再开盖，尚未接入游戏交互。",
     "author": "James Ray Cock / Poly Haven",
     "license": "CC0-1.0",
     "source": "https://polyhaven.com/a/wooden_crate_01",
@@ -1796,9 +1796,9 @@
     "version": "v2-swinging-bail",
     "title": "港口铁箍旧橡木桶 · 活动提手",
     "category": "props",
-    "status": "待审核",
+    "status": "已停用",
     "publish": false,
-    "description": "保留原桶身、铁箍和贴图，修提手两端并允许在原扣耳上双向摆动。尚未接入游戏。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。保留原桶身、铁箍和贴图，修提手两端并允许在原扣耳上双向摆动。尚未接入游戏。",
     "author": "Tevy",
     "license": "CC0-1.0",
     "source": "https://tevy.dev/models/old-oak-bucket",
@@ -1816,9 +1816,9 @@
     "version": "v2-removable-lid",
     "title": "橡木桶 · 可拆盖",
     "category": "props",
-    "status": "待集成",
+    "status": "已停用",
     "publish": false,
-    "description": "码头橡木桶原贴图保留；独立厚盖可上提，动态阴影待接线。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。码头橡木桶原贴图保留；独立厚盖可上提，动态阴影待接线。",
     "model": "art/studio/oak-barrel/v2-removable-lid/model.glb",
     "images": [
       {
@@ -1838,9 +1838,9 @@
     "version": "v2-pickable-apple",
     "title": "码头果箱 · 可拾取苹果",
     "category": "props",
-    "status": "待集成",
+    "status": "已停用",
     "publish": false,
-    "description": "顶层苹果单独抬起，原材质保留；正式拾取逻辑待接线。",
+    "description": "已停用：动作写在游戏代码里，当前没有对应玩法；需要时从 CC0 原件重新拆分。顶层苹果单独抬起，原材质保留；正式拾取逻辑待接线。",
     "model": "art/studio/produce-crate/v2-pickable-apple/model.glb",
     "images": [
       {
@@ -1865,9 +1865,9 @@
     "version": "v2-liftable-lens",
     "title": "丹霞舱内单筒望远镜 · 可分离镜筒",
     "category": "props",
-    "status": "待集成",
+    "status": "已停用",
     "publish": false,
-    "description": "独立镜筒与贴合木托，可抬升、可复位，保留原配色和比例。",
+    "description": "已停用：与 v2-sliding-drawtube 重复；后者保留到望远镜视角玩法定案。独立镜筒与贴合木托，可抬升、可复位，保留原配色和比例。",
     "model": "art/studio/cabin-spyglass/v2-liftable-lens/model.glb",
     "images": [
       {

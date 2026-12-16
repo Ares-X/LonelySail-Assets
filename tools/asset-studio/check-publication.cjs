@@ -54,6 +54,18 @@ async function verify(deployment,full) {
   }
   checks.delete('index.html');
   checks.set('',state.files['index.html']);
+  // On a fresh deployment each OST track reaches the audio Worker's asset store at its own time and
+  // answers 404 until then. Wait up to 90 seconds per track before checking content and seeks.
+  const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
+  await Promise.all(audio.map(async file=>{
+    for(let attempt=0;attempt<18;attempt++){
+      const probe=await fetch(new URL(file,base),{headers:{Range:'bytes=0-2'},cache:'no-store',redirect:'error',
+        signal:AbortSignal.timeout(20000)}).catch(()=>null);
+      await probe?.body?.cancel();
+      if(probe&&probe.status!==404)return;
+      await new Promise(resolve=>setTimeout(resolve,5000));
+    }
+  }));
   const all=[...checks];
   for(let i=0;i<all.length;i+=4)
     await Promise.all(all.slice(i,i+4).map(async ([file,digest])=>{
@@ -61,7 +73,6 @@ async function verify(deployment,full) {
       if(await readFileHash(url)!==digest)throw Error('Published content differs: '+url);
     }));
   // Audio is streamed, so byte identity on a 200 is not enough: verify each CDN can serve a precise seek.
-  const audio=Object.keys(state.files).filter(file=>/^ost\/audio\/v1\/[a-f0-9]{64}\.mp3$/.test(file));
   for(let i=0;i<audio.length;i+=4) {
     await Promise.all(audio.slice(i,i+4).map(async file=>{
       const local=fs.readFileSync(path.join(output,file));
