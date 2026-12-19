@@ -780,9 +780,9 @@
     "mime": "image/webp"
   },
   "assets/ui/chart-landmarks.webp": {
-    "key": "sha256/66913a67fac9f681659f04d8e3a11645e8ba93dd72a4b9ab55802fd40e7d465b.webp",
-    "sha256": "66913a67fac9f681659f04d8e3a11645e8ba93dd72a4b9ab55802fd40e7d465b",
-    "bytes": 200570,
+    "key": "sha256/9b8a324134d207df06a00a7eca162df8b8480ddb6ba93f7bd822149091ded247.webp",
+    "sha256": "9b8a324134d207df06a00a7eca162df8b8480ddb6ba93f7bd822149091ded247",
+    "bytes": 508264,
     "mime": "image/webp"
   },
   "assets/ui/chart-paper.webp": {
@@ -2080,5 +2080,17 @@
     "sha256": "b80c45969d8299ca5f21de969f0269138a5e3e78e51fc911af809683d99c5bc9",
     "bytes": 234672,
     "mime": "image/jpeg"
+  },
+  "art/studio/chart-engraving/v1/original/coasts.png": {
+    "key": "sha256/2acabc21b882f22dea8768a94c802b5df03e30fc86edea0572fd61a11545a6f6.png",
+    "sha256": "2acabc21b882f22dea8768a94c802b5df03e30fc86edea0572fd61a11545a6f6",
+    "bytes": 3326138,
+    "mime": "image/png"
+  },
+  "art/studio/chart-engraving/v1/original/seas.png": {
+    "key": "sha256/64ce600c9fdfaabc6f92a0ee05e74499fd7544d806d24a97bb54ab52b475cfc4.png",
+    "sha256": "64ce600c9fdfaabc6f92a0ee05e74499fd7544d806d24a97bb54ab52b475cfc4",
+    "bytes": 3488653,
+    "mime": "image/png"
   }
 }
