@@ -773,6 +773,12 @@
     "bytes": 280304,
     "mime": "model/gltf-binary"
   },
+  "assets/harbour/timber-hall.glb": {
+    "key": "sha256/101123be498dfca7f2d8a3f39081e8f18689c0c450e1454d8c9aec3ad4534a58.glb",
+    "sha256": "101123be498dfca7f2d8a3f39081e8f18689c0c450e1454d8c9aec3ad4534a58",
+    "bytes": 1396836,
+    "mime": "model/gltf-binary"
+  },
   "assets/ui/cargo-plates.webp": {
     "key": "sha256/d89ea4cc6aae6bb8340f6fb4e07500581f9a599bbcc655f545f779fbafdf9815.webp",
     "sha256": "d89ea4cc6aae6bb8340f6fb4e07500581f9a599bbcc655f545f779fbafdf9815",

@@ -318,5 +318,32 @@
     ],
     "lod": "One close-up detail requested when the player enters the junk shelter",
     "animation": "Static"
+  },
+  {
+    "id": "timber-hall",
+    "usage": "起航港木构旅店、临街山墙与渔具铺屋架",
+    "file": "harbour/timber-hall.glb",
+    "sha256": "101123be498dfca7f2d8a3f39081e8f18689c0c450e1454d8c9aec3ad4534a58",
+    "source": "https://tevy.dev/models/medieval-tavern",
+    "sourceAsset": "medieval-tavern",
+    "sourceVersion": "v1 LOD0; source SHA-256 eacbbf1f97fcd8111c21b5fca435f688729f4ae4ecedb7d625a4d8c7d3e01b67",
+    "author": "Tevy",
+    "license": "CC0-1.0",
+    "licenseEvidence": "https://tevy.dev/models/medieval-tavern",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attributionRequired": false,
+    "verifiedOn": "2026-12-20",
+    "changes": "Preserved LOD0 geometry, vertex colours, UVs and door and sign pivots. Grouped end walls and porch into separate index spans. Decoded Meshopt and transcoded embedded KTX2 base colour, normal and ORM into 256px JPEG layers. Recipe in tools/timber-hall/pack.mjs.",
+    "triangles": 22492,
+    "vertices": 29476,
+    "materialPrimitives": 17,
+    "bytes": 1396836,
+    "dimensionsMetersXYZ": [
+      15.22,
+      12.57,
+      12.31
+    ],
+    "lod": "LOD0 near shore",
+    "animation": "Static"
   }
 ]
