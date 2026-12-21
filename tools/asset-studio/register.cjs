@@ -2,7 +2,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {randomUUID}=require('node:crypto');
-const {validToken,glbJSON,versionKey,validateReview}=require('./asset-data.cjs');
+const {validToken,glbJSON,assertDefaultSceneDrawable,versionKey,validateReview}=require('./asset-data.cjs');
 const {commitObjects}=require('../asset-objects.cjs');
 const root=path.resolve(__dirname,'../..');
 const json=(file)=>JSON.parse(fs.readFileSync(file,'utf8'));
@@ -34,7 +34,7 @@ async function registerBatch(repo,folder,{category,publish=false,dryRun=false}={
         if(!item.isFile()||!(/^[\w-]+\.(?:glb|png|jpe?g|webp|avif)$/i.test(item.name)))continue;
         const file=dest+'/'+item.name,source=path.join(from,item.name);
         if(item.name.toLowerCase().endsWith('.glb')){
-          glbJSON(fs.readFileSync(source));
+          assertDefaultSceneDrawable(glbJSON(fs.readFileSync(source)), source);
           if(item.name==='model.glb')model=file;
           else if(/^lod-[a-z0-9-]+\.glb$/.test(item.name))lods.push({level:item.name.slice(0,-4),file});
           else throw Error('Use model.glb or lod-<level>.glb: '+source);

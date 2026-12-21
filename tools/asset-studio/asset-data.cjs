@@ -89,4 +89,25 @@ function applyRecords(assets,records,publish,officialFiles){
     }
   }
 }
-module.exports={validToken,versionKey,glbJSON,imagesFor,lodsFor,publishedDrafts,validateReview,applyRecords};
+
+function assertDefaultSceneDrawable(data, label) {
+  const pending=[...(data.scenes?.[data.scene ?? 0]?.nodes ?? [])], visited=new Set();
+  while(pending.length){
+    const index=pending.pop();
+    if(visited.has(index))continue;
+    visited.add(index);
+    const node=data.nodes?.[index];
+    if(!node)continue;
+    if(node.children)pending.push(...node.children);
+    const primitives=data.meshes?.[node.mesh]?.primitives ?? [];
+    if(primitives.some(p=>{
+      const minimum=[1,2,2,2,3,3,3][p.mode ?? 4];
+      const positions=data.accessors?.[p.attributes?.POSITION]?.count;
+      const count=p.indices===undefined?positions:data.accessors?.[p.indices]?.count;
+      return positions>0 && count>=minimum;
+    }))return;
+  }
+  throw Error('GLB default scene has no drawable primitive: '+label);
+}
+
+module.exports={assertDefaultSceneDrawable,validToken,versionKey,glbJSON,imagesFor,lodsFor,publishedDrafts,validateReview,applyRecords};
