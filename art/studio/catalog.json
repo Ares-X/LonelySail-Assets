@@ -1881,5 +1881,25 @@
         "kind": "preview"
       }
     ]
+  },
+  {
+    "id": "humpback-whale",
+    "version": "v3-breach",
+    "title": "座头鲸 · 游戏版",
+    "category": "creatures",
+    "status": "待集成",
+    "publish": false,
+    "description": "由 v1 拉直脊柱重新打包，成品是 assets/wildlife/humpback.glb。跃起、侧倒、砸水和下潜由游戏代码驱动。",
+    "images": []
+  },
+  {
+    "id": "cthulhu",
+    "version": "v3-game",
+    "title": "克苏鲁 · 游戏版",
+    "category": "creatures",
+    "status": "待集成",
+    "publish": false,
+    "description": "由 v2-1-fog 重新打包，成品是 assets/apparitions/cthulhu.glb。转头、触须、翼和呼吸由游戏着色器驱动。",
+    "images": []
   }
 ]
