@@ -369,6 +369,28 @@
     "animation": "Bent along the spine by the game"
   },
   {
+    "id": "common-dolphin",
+    "usage": "船头伴游的海豚",
+    "file": "wildlife/common-dolphin.glb",
+    "sha256": "013ce19b4e27490f9b33ec02865136b187e07ba84edf5df82e766a376fb2e2d6",
+    "source": "https://github.com/Ares-X/LonelySail-Assets/blob/main/art/studio/common-dolphin/v1/README.md",
+    "sourceAsset": "common-dolphin",
+    "sourceVersion": "v1 source/build.py",
+    "author": "Ares-X",
+    "license": "本仓脚本生成，版权归 Ares-X；不授予第三方许可",
+    "licenseEvidence": "https://github.com/Ares-X/LonelySail-Assets/blob/main/art/studio/common-dolphin/v1/README.md",
+    "licenseURL": "https://github.com/Ares-X/LonelySail-Assets/blob/main/art/studio/common-dolphin/v1/README.md",
+    "attributionRequired": false,
+    "verifiedOn": "2026-12-25",
+    "changes": "Lofted and painted by script from the proportions of Delphinus delphis, with a flipper weight per vertex. Colour 2048×1024.",
+    "triangles": 12870,
+    "vertices": 6591,
+    "materialPrimitives": 1,
+    "bytes": 371668,
+    "lod": "One level, fetched when the first pod comes",
+    "animation": "Bent along the spine by the game"
+  },
+  {
     "id": "cthulhu",
     "usage": "远海雾中的沉睡者",
     "file": "apparitions/cthulhu.glb",

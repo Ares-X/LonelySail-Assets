@@ -1901,5 +1901,15 @@
     "publish": false,
     "description": "由 v2-1-fog 重新打包，成品是 assets/apparitions/cthulhu.glb。转头、触须、翼和呼吸由游戏着色器驱动。",
     "images": []
+  },
+  {
+    "id": "common-dolphin",
+    "version": "v1",
+    "title": "真海豚 · 游戏版",
+    "category": "creatures",
+    "status": "待集成",
+    "publish": false,
+    "description": "脚本按真实轮廓放样并绘制沙漏形花纹，成品是 assets/wildlife/common-dolphin.glb。游动、跃出和入水由游戏代码驱动。",
+    "images": []
   }
 ]
