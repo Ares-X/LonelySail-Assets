@@ -2099,6 +2099,12 @@
     "bytes": 191612,
     "mime": "model/gltf-binary"
   },
+  "assets/wildlife/common-dolphin.glb": {
+    "key": "sha256/013ce19b4e27490f9b33ec02865136b187e07ba84edf5df82e766a376fb2e2d6.glb",
+    "sha256": "013ce19b4e27490f9b33ec02865136b187e07ba84edf5df82e766a376fb2e2d6",
+    "bytes": 371668,
+    "mime": "model/gltf-binary"
+  },
   "assets/wildlife/green-sea-turtle.glb": {
     "key": "sha256/d3dee429cf7eb77017bc4493d4b77b5bffa8e6961f015ac0d8af0f49ff905e86.glb",
     "sha256": "d3dee429cf7eb77017bc4493d4b77b5bffa8e6961f015ac0d8af0f49ff905e86",
