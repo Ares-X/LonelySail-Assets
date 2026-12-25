@@ -1,7 +1,7 @@
 # 座头鲸 · 游戏版 / v3-breach
 
 - 游戏用途、关联 Issue、基准游戏 commit：海面上的座头鲸、蓝鲸和灰鲸共用这一只，按鲸种换色、改胸鳍长度和体长。基准 `Ares-X/LonelySail@48080a05`。
-- 制作方式、作者、来源、许可：由本仓 `humpback-whale/v1` 重新打包，作者 Ares-X，原作者授权提交本仓库。
+- 制作方式、作者、来源、许可：由本仓 `humpback-whale/v1` 重新打包，作者自制，版权归 Ares-X；不授予第三方许可。
 - 交付文件、原始输入及必要 SHA-256：`assets/wildlife/humpback.glb`，SHA-256 `ff92aa65887a0648f48c156c3fef152f94c48b846fceaf6d60e80d23404c25fb`。输入是 `art/studio/humpback-whale/v1/model.glb`，SHA-256 `aa9b27eb682fbe79ef44c92007e4a514c6c86afa7c773eaa54fa9fa89d6a9266`，脚本会先核对。
 - 单位、XYZ 尺寸、原点、前向轴、游戏缩放比例：米制、+Y 向上，头朝 +Z。吻端到尾叶缺口 15 米，原点在身体中线中部。v1 是上扬的姿态，脚本沿脊柱中线把它拉直，所以平放时脊柱就是 Z 轴。游戏里不再缩放。
 - 可动节点/骨骼/clip，pivot、局部轴、参数单位与调用示例：没有骨骼和动画。顶点属性 `_FIN`（0 到 1）写明每个点跟随胸鳍的程度，左右由 X 的正负区分。身体由游戏按 16 个脊柱站位弯曲，见游戏仓 `src/wildlife/whale-body.js` 和 `src/shaders/wgsl/humpback.vert.wgsl`。
